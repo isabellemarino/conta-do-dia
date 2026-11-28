@@ -144,3 +144,7 @@ footer{margin-top:40px;border-top:4px double var(--rule);padding-top:10px;displa
 .artnav .btn{font:600 14px/1.2 var(--head);text-transform:uppercase;letter-spacing:.04em;background:var(--ink);color:var(--paper2);text-decoration:none;padding:11px 14px;max-width:48%}
 .artnav .btn:hover{background:var(--red)}
 @media (max-width:600px){.artnav .btn{max-width:100%;flex:1 1 100%}}
+.booklist.one{grid-template-columns:1fr}
+.booklist.one .book{border-bottom:0;padding:22px 26px}
+.booklist.one .book h3{font-size:clamp(28px,4vw,40px)}
+.booklist.one .book p{font-size:16px;max-width:60ch}
