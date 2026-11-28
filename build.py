@@ -27,19 +27,19 @@ def artigo_html(a, ant, prox):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{esc(a["titulo"])} · A Conta do Dia</title>
+<title>{esc(a["titulo"])} · The Queen's News</title>
 {FONTS}
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <div class="sheet">
-  <div class="topline"><a href="../index.html#{a["pagina"]}">← Voltar ao jornal</a><span>{esc(a["secao"])}</span><span>A Conta do Dia</span></div>
-  <header class="mast small"><a href="../index.html"><h1>A Conta do Dia</h1></a></header>
+  <div class="topline"><a href="../index.html#{a["pagina"]}">← Voltar ao jornal</a><span>{esc(a["secao"])}</span><span>The Queen's News</span></div>
+  <header class="mast small"><a href="../index.html"><h1>The Queen's News</h1></a></header>
   <article class="materia">
     <span class="kicker red">{esc(a["secao"])}</span>
     <h2>{esc(a["titulo"])}</h2>
     <p class="deck">{esc(a["linha_fina"])}</p>
-    <p class="byline">Por A Conta do Dia · com base em {esc(a["fonte"])} · {esc(a["data"])}</p>{cit}
+    <p class="byline">Por The Queen's News · com base em {esc(a["fonte"])} · {esc(a["data"])}</p>{cit}
     <div class="texto">
 {corpo}
     </div>
