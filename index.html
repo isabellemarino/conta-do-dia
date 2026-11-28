@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Conta do Dia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Anton&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
+<style>
+/* Layout: a vintage newspaper zine on crumpled paper; columns of stories with scrapbook tape, pins and letter beads. Deliberately single (paper) theme. */
+:root{
+  color-scheme:light;
+  --paper:#ece4d4; --paper2:#f6f0e3; --ink:#1b1714; --ink2:#4a4037; --rule:#1b1714; --red:#b3261e; --pink:#e8a7b8; --tape:rgba(214,196,150,.78);
+  --mast:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  --head:"Anton","Impact","Arial Narrow",sans-serif;
+  --body:"Libre Caslon Text",Georgia,serif;
+  --type:"Special Elite","Courier New",monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:400 15px/1.6 var(--body);
+  background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .22 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23g)'/%3E%3C/svg%3E");
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sheet{max-width:1080px;margin:0 auto;padding-block:28px 56px}
+a{color:inherit}
+:focus-visible{outline:2px dashed var(--red);outline-offset:3px}
+
+/* masthead */
+.topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:400 12px/1.4 var(--type);border-bottom:1px solid var(--rule);padding-bottom:6px}
+.mast{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:14px 0 10px;border-bottom:4px double var(--rule)}
+.mast h1{margin:0;text-align:center;font:400 clamp(46px,9vw,104px)/1 var(--mast);letter-spacing:.01em}
+.ear{font:400 11px/1.35 var(--type);border:1.5px solid var(--rule);padding:8px 10px;max-width:150px;text-transform:uppercase}
+.ear b{display:block;font:400 22px/1 var(--head);color:var(--red);letter-spacing:.02em}
+@media (max-width:720px){.mast{grid-template-columns:1fr}.ear{display:none}}
+.tagline{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--rule)}
+.bead{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:400 15px/1 var(--head);color:var(--ink);
+  background:radial-gradient(circle at 35% 30%,#fff 0 18%,#eeeae4 45%,#cfc8bd 100%);box-shadow:0 2px 0 rgba(0,0,0,.25),inset -2px -3px 4px rgba(0,0,0,.15)}
+.bead.r{background:radial-gradient(circle at 35% 30%,#fff 0 10%,#e45b5b 40%,#9e1d1d 100%);color:#fff}
+.bead.p{background:radial-gradient(circle at 35% 30%,#fff 0 12%,#f4c3d0 45%,#d98aa0 100%)}
+.gap{width:10px}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:8px 0;border-bottom:4px double var(--rule);font:400 15px/1.3 var(--head);text-transform:uppercase;letter-spacing:.04em}
+.toc a{text-decoration:none}
+.toc a:hover{color:var(--red)}
+
+/* grid */
+.paper{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 26px;margin-top:26px}
+.c12{grid-column:span 12}.c8{grid-column:span 8}.c7{grid-column:span 7}.c5{grid-column:span 5}.c4{grid-column:span 4}.c6{grid-column:span 6}
+@media (max-width:860px){.c8,.c7,.c5,.c4,.c6{grid-column:span 12}}
+section{min-width:0;scroll-margin-top:12px;position:relative}
+.kicker{display:inline-block;background:var(--ink);color:var(--paper2);font:400 13px/1 var(--head);letter-spacing:.12em;text-transform:uppercase;padding:6px 10px 5px}
+.kicker.red{background:var(--red)}
+h2{font:400 clamp(34px,5vw,54px)/.95 var(--head);text-transform:uppercase;margin:10px 0 6px;letter-spacing:.005em;text-wrap:balance}
+.deck{font:italic 400 15px/1.45 var(--body);color:var(--ink2);margin:0 0 14px;border-bottom:1px solid var(--rule);padding-bottom:10px}
+.story{padding:12px 0;border-bottom:1px dotted var(--ink2)}
+.story:last-child{border-bottom:0}
+.story h3{margin:0 0 4px;font:700 18px/1.25 var(--body);text-wrap:balance}
+.story h3 a{text-decoration:none;background:linear-gradient(transparent 62%,rgba(232,167,184,.7) 0) 0 0/0 100% no-repeat;transition:background-size .25s}
+.story h3 a:hover{background-size:100% 100%}
+.story p{margin:0;hyphens:auto}
+.src{display:block;margin-top:6px;font:400 11.5px/1.3 var(--type);color:var(--ink2);text-transform:uppercase}
+.src em{color:var(--red);font-style:normal}
+.cols2{column-count:2;column-gap:26px;column-rule:1px solid var(--rule)}
+.cols2 .story{break-inside:avoid}
+@media (max-width:600px){.cols2{column-count:1}}
+
+/* lead */
+.lead{background:var(--paper2);padding:22px 22px 18px;box-shadow:0 1px 0 rgba(0,0,0,.08),3px 4px 0 rgba(0,0,0,.12);transform:rotate(-.4deg)}
+.lead h2{font-size:clamp(40px,7vw,78px);color:var(--ink)}
+.lead h2 span{color:var(--red)}
+.dropcap::first-letter{float:left;font:400 64px/.8 var(--mast);padding:6px 8px 0 0;color:var(--red)}
+.tape{position:absolute;width:110px;height:28px;background:var(--tape);box-shadow:0 1px 2px rgba(0,0,0,.12);z-index:2}
+.tape.tl{top:-12px;left:-18px;transform:rotate(-28deg)}
+.tape.tr{top:-10px;right:-14px;transform:rotate(24deg)}
+.pin{position:absolute;top:-10px;left:50%;width:22px;height:22px;border-radius:50%;z-index:2;
+  background:radial-gradient(circle at 35% 30%,#ff9a9a 0 15%,var(--red) 50%,#6d120d 100%);box-shadow:2px 4px 3px rgba(0,0,0,.3)}
+.pin.pk{background:radial-gradient(circle at 35% 30%,#fff 0 12%,var(--pink) 50%,#b86b82 100%)}
+
+/* boxed */
+.box{border:2px solid var(--rule);padding:16px 18px;background:rgba(246,240,227,.55)}
+.blackbox{background:var(--ink);color:var(--paper2);padding:18px}
+.blackbox .story{border-color:rgba(246,240,227,.35)}
+.blackbox .src{color:#cbbfa9}
+.blackbox .deck{color:#d8ccb6;border-color:var(--paper2)}
+
+/* books */
+.books{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0;border:2px solid var(--rule)}
+.spine{background:var(--red);color:var(--paper2);writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font:400 30px/1 var(--head);text-transform:uppercase;letter-spacing:.06em;padding:14px 0}
+.booklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--paper2)}
+.book{padding:14px 16px;border-left:1px solid var(--rule);border-bottom:1px solid var(--rule);min-width:0}
+.book:nth-last-child(-n+2){border-bottom:0}
+.book h3{margin:0;font:400 24px/1.05 var(--head);text-transform:uppercase}
+.book h3 a{text-decoration:none}
+.book h3 a:hover{color:var(--red)}
+.by{font:italic 400 13.5px/1.3 var(--body);color:var(--red);margin:4px 0 6px}
+.book p{margin:0;font-size:14px}
+@media (max-width:600px){.books{grid-template-columns:44px minmax(0,1fr)}.spine{font-size:22px}.booklist{grid-template-columns:1fr}.book:nth-last-child(2){border-bottom:1px solid var(--rule)}}
+
+/* videos */
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:6px}
+@media (max-width:600px){.videos{grid-template-columns:1fr}}
+.polaroid{position:relative;display:block;text-decoration:none;background:#fbf8f1;padding:12px 12px 14px;box-shadow:2px 4px 8px rgba(0,0,0,.22)}
+.polaroid:nth-child(1){transform:rotate(-1.6deg)}.polaroid:nth-child(2){transform:rotate(1.3deg)}
+.polaroid{margin:0}
+.frame{aspect-ratio:16/9;max-width:100%;background:#16120f;display:grid;place-items:center;position:relative;overflow:hidden;
+  background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 4px)}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.frame span{font:400 clamp(26px,4vw,40px)/1 var(--head);color:var(--paper2);text-transform:uppercase;text-align:center;padding:0 16px}
+.frame i{position:absolute;right:12px;bottom:12px;width:46px;height:46px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.frame i::after{content:"";border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.polaroid b{display:block;margin-top:10px;font:400 16px/1.3 var(--type)}
+.polaroid small{font:italic 13px/1.3 var(--body);color:var(--ink2)}
+
+/* newsletters */
+.stamps{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.stamps span{font:400 13px/1 var(--type);border:1.5px dashed var(--ink);padding:8px 10px;background:var(--paper2);text-transform:uppercase}
+.stamps span:nth-child(odd){transform:rotate(-1.5deg)}.stamps span:nth-child(even){transform:rotate(1.2deg)}
+.note{font:400 12.5px/1.45 var(--type);color:var(--ink2);margin-top:12px}
+footer{margin-top:40px;border-top:4px double var(--rule);padding-top:10px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font:400 12px/1.4 var(--type)}
+.toc small{font:400 11px/1 var(--type);color:var(--red);margin-right:2px}
+.toc a[aria-current="page"]{background:var(--ink);color:var(--paper2);padding:3px 8px 2px}
+.page[hidden]{display:none!important}
+.page{animation:flip .35s ease-out}
+@keyframes flip{from{opacity:.4;transform:translateX(14px)}to{opacity:1;transform:none}}
+.pager{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:34px;padding-top:12px;border-top:1px solid var(--rule);font:400 13px/1.3 var(--type)}
+.pager button{font:400 15px/1 var(--head);text-transform:uppercase;letter-spacing:.05em;background:var(--ink);color:var(--paper2);border:0;padding:11px 16px;cursor:pointer}
+.pager button:hover{background:var(--red)}
+.pager button:disabled{opacity:.3;cursor:default;background:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+
+<div class="sheet">
+  <div class="topline"><span>Nº 1 · Edição de teste</span><span>Cork, sábado, 28 de novembro de 2026</span><span>Grátis para a rainha</span></div>
+  <header class="mast">
+    <div class="ear"><b>7 contas</b>temas no fio de hoje</div>
+    <h1>A Conta do Dia</h1>
+    <div class="ear"><b>Diário</b>notícias curtas, links para ler mais</div>
+  </header>
+  <div class="tagline" aria-label="Notícias, livros e crafts">
+    <i class="bead r">N</i><i class="bead">O</i><i class="bead p">T</i><i class="bead">Í</i><i class="bead r">C</i><i class="bead">I</i><i class="bead p">A</i><i class="bead">S</i>
+    <i class="gap"></i><i class="bead r">&amp;</i><i class="gap"></i>
+    <i class="bead">C</i><i class="bead p">R</i><i class="bead">A</i><i class="bead r">F</i><i class="bead">T</i><i class="bead p">S</i>
+  </div>
+  <nav class="toc" aria-label="Seções">
+    <a href="#irlanda"><small>p.1</small> Irlanda</a><a href="#livros"><small>p.2</small> Livros</a><a href="#ambiente"><small>p.3</small> Ambiente e Tecnologia</a><a href="#mente"><small>p.4</small> Mente e Crafts</a><a href="#videos"><small>p.5</small> Vídeos</a>
+  </nav>
+
+  <main id="jornal">
+  <div class="page paper" id="irlanda" data-name="Irlanda e Europa">
+    <section class="c7 lead"><i class="tape tl"></i>
+      <span class="kicker red">Irlanda e Europa</span>
+      <h2>Governo sem <span>maioria</span> própria</h2>
+      <p class="deck">A coalizão de Micheál Martin tem 86 das 174 cadeiras no Dáil e depende de deputados independentes.</p>
+      <div class="story"><p class="dropcap">O governo Fianna Fáil e Fine Gael precisa de 88 votos e não chega lá sozinho. Mesmo assim aprovou o Orçamento 2027, de €8,5 bilhões, com €1,5 bilhão em medidas de impostos. Simon Harris é Tánaiste e ministro das Finanças.</p>
+        <span class="src"><a href="https://www.riotimesonline.com/ireland-politics-explained-who-holds-power-2026/">The Rio Times</a> · <em>27 out</em></span></div>
+      <div class="story"><h3><a href="https://www.riotimesonline.com/ireland-politics-explained-who-holds-power-2026/">Dáil aprova mudar a regra do "triplo bloqueio" para tropas</a></h3>
+        <p>Votação de 79 a 71 para tirar a exigência de mandato da ONU em missões militares. O projeto segue para comissão.</p>
+        <span class="src">The Rio Times · <em>21 out</em></span></div>
+    </section>
+
+    <section class="c5"><i class="pin"></i>
+      <div class="box">
+        <span class="kicker">Também na Irlanda</span>
+        <div class="story"><h3><a href="https://buttondown.com/frontpageseu/archive/ireland-summit-strike-set-for-dublin-arrival/">Só 12 imóveis no país dentro do limite do HAP</a></h3>
+          <p>Levantamento de setembro. O governo prepara regras para aluguel de curta duração nas cidades maiores.</p>
+          <span class="src">TheJournal.ie, via FrontPages · <em>3 nov</em></span></div>
+        <div class="story"><h3><a href="https://buttondown.com/frontpageseu/archive/ireland-summit-strike-set-for-dublin-arrival/">Irlanda preside o Conselho da UE até 31 de dezembro</a></h3>
+          <p>Teve cúpula da UE em Dublin em 12 de novembro, no mesmo dia de uma greve do setor público. Os sindicatos recusaram 7,75% de aumento.</p>
+          <span class="src">FrontPages.eu · <em>3 nov</em></span></div>
+        <div class="story"><h3><a href="https://buttondown.com/frontpageseu/archive/ireland-summit-strike-set-for-dublin-arrival/">HSE não cobra milhões que farmacêuticas devem</a></h3>
+          <p>Investigação do TheJournal.ie.</p>
+          <span class="src">TheJournal.ie · <em>3 nov</em></span></div>
+      </div>
+    </section>
+
+  </div>
+  <div class="page paper" id="livros" data-name="Livros">
+    <section class="c12">
+      <div class="books">
+        <div class="spine">Livros da semana</div>
+        <div class="booklist">
+          <article class="book"><h3><a href="https://bookriot.com/new-mysteries-thrillers-november-2026/">The Taper Man</a></h3>
+            <p class="by">Nick Harkaway · 17 nov</p>
+            <p>George Smiley vai para Los Angeles na Guerra Fria atrás de um espião russo. Uma volta ao mundo de John le Carré.</p></article>
+          <article class="book"><h3><a href="https://bookriot.com/new-mysteries-thrillers-november-2026/">The Dark Magician</a></h3>
+            <p class="by">Keigo Higashino · 24 nov</p>
+            <p>Um pai é assassinado. O tio da filha, um ex-mágico, investiga os antigos colegas de escola dela.</p></article>
+          <article class="book"><h3><a href="https://bookriot.com/new-mysteries-thrillers-november-2026/">Revenge Plot</a></h3>
+            <p class="by">Stephanie Wrobel · 10 nov</p>
+            <p>Um escritor desesperado mira a agente literária que o rejeitou. E o livro dele é sobre ela.</p></article>
+          <article class="book"><h3><a href="https://bookriot.com/new-mysteries-thrillers-november-2026/">Clear Water</a></h3>
+            <p class="by">Gabrielle Lucille Fuentes · 3 nov</p>
+            <p>Alma volta à cidade onde a irmã morreu e investiga uma menina silenciosa ligada a desaparecimentos antigos.</p></article>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <div class="page paper" id="ambiente" data-name="Ambiente e tecnologia">
+    <section class="c4">
+      <span class="kicker">Meio ambiente</span>
+      <h2>CO₂ fóssil vai cair</h2>
+      <p class="deck">Pela primeira vez em anos, as emissões globais devem cair 0,4% em 2026.</p>
+      <div class="story"><p>Estudo na Nature Climate Change. A queda vem das renováveis e também da crise do petróleo da guerra no Irã.</p>
+        <span class="src"><a href="https://www.carbonbrief.org/daily-briefing-world-leaders-at-cop31-uk-rejects-biggest-solar-farm-ask-ed-miliband-anything">Carbon Brief</a> · <em>11 nov</em></span></div>
+      <div class="story"><h3><a href="https://www.carbonbrief.org/daily-briefing-world-leaders-at-cop31-uk-rejects-biggest-solar-farm-ask-ed-miliband-anything">COP31 em Antália</a></h3>
+        <p>Roteiro para sair dos combustíveis fósseis. A UE apoia 35% de eletrificação até 2035.</p>
+        <span class="src">Carbon Brief · <em>11 nov</em></span></div>
+      <div class="story"><h3><a href="https://www.carbonbrief.org/daily-briefing-world-leaders-at-cop31-uk-rejects-biggest-solar-farm-ask-ed-miliband-anything">Reino Unido recusa a maior fazenda solar</a></h3>
+        <p>Botley West (£850 milhões) foi negada por ocupar terra agrícola.</p>
+        <span class="src">Carbon Brief · <em>11 nov</em></span></div>
+    </section>
+
+    <section id="tecnologia" class="c8">
+      <div class="blackbox">
+        <span class="kicker red">Tecnologia</span>
+        <h2>OpenAI processa a Apple de volta</h2>
+        <p class="deck">A briga das gigantes agora é sobre segredos comerciais e fornecedores.</p>
+        <div class="cols2">
+          <div class="story"><p>A OpenAI diz que a Apple obteve segredos por meio de um funcionário que voltou para a Apple, e que pressionou fornecedores que trabalham com as duas.</p>
+            <span class="src"><a href="https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4">Financial Times</a> · <em>27 nov</em></span></div>
+          <div class="story"><h3><a href="https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488">Allstate fora do ar desde 23 de novembro</a></h3>
+            <p>Site e app parados, sem explicação da causa.</p>
+            <span class="src">WSJ · <em>27 nov</em></span></div>
+          <div class="story"><h3><a href="https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html">Quando a IA "ajuda demais"</a></h3>
+            <p>Por que assistentes de IA às vezes fazem mais do que foi pedido, e isso parece sabotagem.</p>
+            <span class="src">Drew Breunig · <em>27 nov</em></span></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <div class="page paper" id="mente" data-name="Mente e crafts">
+    <section class="c6">
+      <span class="kicker">Mente e ciência</span>
+      <h2>Hábito nasce de repente</h2>
+      <p class="deck">Na linha de "Reprograme-se", de Nicole Vignola.</p>
+      <div class="story"><p>Um estudo da Johns Hopkins (Nature Communications) mostrou que o comportamento muda de "com objetivo" para "hábito" de uma vez, não aos poucos. Uma região do cérebro parece controlar essa troca.</p>
+        <span class="src"><a href="https://scitechdaily.com/surprising-new-study-challenges-a-century-old-theory-of-habit-formation/">SciTechDaily</a> · <em>estudo de mar 2026</em></span></div>
+      <div class="story"><h3><a href="https://www.inc.com/netta-jenkins/adults-neurodivergent-workplaces/91362626">Mais adultos neurodivergentes, mas o trabalho não acompanhou</a></h3>
+        <p>O que líderes podem mudar. Combina com "Learning from Neurodivergent Leaders".</p>
+        <span class="src">Inc.</span></div>
+      <div class="story"><h3><a href="https://carleton.ca/cognitivescience/2025/minding-the-brain-interview-with-author-cat-bohannon-about-her-book-eve/">Entrevista com Cat Bohannon sobre "Eve"</a></h3>
+        <p>Uma boa introdução antes de ler o livro.</p>
+        <span class="src">Carleton University · <em>para quando for ler</em></span></div>
+    </section>
+
+    <section id="crafts" class="c6"><i class="tape tr"></i>
+      <div class="box" style="background:var(--paper2)">
+        <span class="kicker red">Crafts e máquinas</span>
+        <h2>xTool C1: imprime e corta</h2>
+        <p class="deck">Pensando nas etiquetas e embalagens da Belle Creates.</p>
+        <div class="story"><p>Imprime em cores, escaneia e corta numa máquina só. Feita para crafters e pequenos vendedores. O envio global começou em novembro.</p>
+          <span class="src"><a href="https://itbrief.com.au/story/xtool-launches-color-cutter-for-craft-makers-market">IT Brief</a> · <em>28 out</em></span></div>
+        <div class="story"><h3><a href="https://cricut.com/blog/meet-cricut-joy-2-and-cricut-explore-5/">Cricut Joy 2 (US$99) e Explore 5 (US$199)</a></h3>
+          <p>A Joy 2 faz "imprimir e cortar" para adesivos coloridos. A Explore 5 é 30% menor.</p>
+          <span class="src">Cricut · <em>fev 2026</em></span></div>
+        <div class="story"><h3><a href="https://all3dp.com/cool-things-to-3d-print-useful/">Impressões 3D úteis de novembro</a></h3>
+          <p>Só coisas práticas para casa e organização.</p>
+          <span class="src">All3DP · <em>nov 2026</em></span></div>
+      </div>
+    </section>
+
+  </div>
+  <div class="page paper" id="videos" data-name="Vídeos e newsletters">
+    <section class="c8">
+      <span class="kicker">Vídeos</span>
+      <h2>Para assistir</h2>
+      <div class="videos">
+        <figure class="polaroid">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/Unzc731iCUY" title="Patrick Winston: como falar em público" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <b>Patrick Winston: como falar em público</b><small>MIT OpenCourseWare</small></figure>
+        <figure class="polaroid">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/nBQPnvmaNcE" title="Steven Pinker: as regras da escrita" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <b>Steven Pinker: as regras da escrita</b><small>David Perell</small></figure>
+      </div>
+      <p class="note">Os vídeos tocam aqui mesmo.</p>
+    </section>
+
+    <section class="c4">
+      <span class="kicker">Suas newsletters</span>
+      <h2>Na caixa</h2>
+      <p class="deck">Inscrições novas no Substack. Os textos entram aqui quando chegarem no Gmail.</p>
+      <div class="stamps"><span>Useful Fictions</span><span>Crazytown</span><span>Strategy for Life</span><span>Binge Thinking</span><span>Erin H. Moon</span><span>Knox McCoy</span></div>
+    </section>
+
+  </div>
+  </main>
+  <nav class="pager" aria-label="Trocar de página">
+    <button type="button" id="prev">← Página anterior</button>
+    <span id="pnum">Página 1 de 5</span>
+    <button type="button" id="next">Próxima página →</button>
+  </nav>
+  <script>
+  (function(){
+    var pages=[].slice.call(document.querySelectorAll('.page'));
+    var links=[].slice.call(document.querySelectorAll('.toc a'));
+    var prev=document.getElementById('prev'),next=document.getElementById('next'),pnum=document.getElementById('pnum');
+    var cur=0;
+    function show(i,scroll){
+      cur=Math.max(0,Math.min(pages.length-1,i));
+      pages.forEach(function(p,k){p.hidden=k!==cur;});
+      links.forEach(function(a){a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+pages[cur].id);if(a.hasAttribute('aria-current'))a.setAttribute('aria-current','page');});
+      pnum.textContent='Página '+(cur+1)+' de '+pages.length+' · '+pages[cur].dataset.name;
+      prev.disabled=cur===0;next.disabled=cur===pages.length-1;
+      if(scroll)window.scrollTo({top:0,behavior:'smooth'});
+    }
+    function fromHash(scroll){var id=location.hash.slice(1);var i=pages.findIndex(function(p){return p.id===id;});show(i<0?0:i,scroll);}
+    prev.addEventListener('click',function(){location.hash=pages[cur-1].id;});
+    next.addEventListener('click',function(){location.hash=pages[cur+1].id;});
+    window.addEventListener('hashchange',function(){fromHash(true);});
+    document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'&&cur<pages.length-1)location.hash=pages[cur+1].id;if(e.key==='ArrowLeft'&&cur>0)location.hash=pages[cur-1].id;});
+    fromHash(false);
+  })();
+  </script>
+  <footer><span>A Conta do Dia · edição de teste</span><span>Nas edições diárias, só notícias do dia</span></footer>
+</div>
+
+</body>
+</html>
