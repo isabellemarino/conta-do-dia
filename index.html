@@ -12,7 +12,7 @@
 
 
 <div class="sheet">
-  <div class="topline"><span>Nº 1 · Primeira edição</span><span>Cork, Sábado, 28 de Novembro de 2026</span><span>Grátis para a rainha</span></div>
+  <div class="topline"><span>Nº 1 · Primeira edição</span><span>Cork, Sábado, 28 de Novembro de 2026</span><span>Grátis para a rainha</span><span class="lang"><b>PT</b> | <a href="en/index.html" hreflang="en">EN</a></span></div>
   <header class="mast">
     <div class="ear"><b>4 páginas</b>de notícias hoje</div>
     <h1>The Queen's News</h1>
@@ -202,6 +202,9 @@
       if(navigator.clipboard){ navigator.clipboard.writeText(nota).then(function(){msg.textContent='Copiado! Cole numa nota nova.';},function(){msg.textContent='Não consegui copiar.';}); }
     });
   })();
+  </script>
+  <script>
+  document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});
   </script>
   <footer><span>The Queen's News · primeira edição</span><span>Nas edições diárias, só notícias do dia</span></footer>
 </div>
