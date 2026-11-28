@@ -63,9 +63,9 @@ h2{font:800 clamp(32px,4.6vw,50px)/1 var(--head);text-transform:none;letter-spac
 .tape{position:absolute;width:110px;height:28px;background:var(--tape);box-shadow:0 1px 2px rgba(0,0,0,.12);z-index:2}
 .tape.tl{top:-12px;left:-18px;transform:rotate(-28deg)}
 .tape.tr{top:-10px;right:-14px;transform:rotate(24deg)}
-.pin{position:absolute;top:-10px;left:50%;width:22px;height:22px;border-radius:50%;z-index:2;
-  background:radial-gradient(circle at 35% 30%,#ffb3cf 0 15%,var(--red) 50%,#8f1748 100%);box-shadow:2px 4px 3px rgba(0,0,0,.3)}
-.pin.pk{background:radial-gradient(circle at 35% 30%,#fff 0 12%,var(--pink) 50%,#b86b82 100%)}
+.pin{position:absolute;top:-20px;left:50%;transform:translateX(-50%) rotate(8deg);z-index:2;font-style:normal;font-size:30px;line-height:1;filter:drop-shadow(2px 3px 2px rgba(74,29,58,.3))}
+.pin::before{content:"📌"}
+.pin.pk{}
 
 /* boxed */
 .box{border:2px solid var(--rule);padding:16px 18px;background:rgba(255,245,248,.6)}
