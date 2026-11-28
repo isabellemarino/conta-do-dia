@@ -76,6 +76,11 @@
               <div><dt>Por que você vai gostar</dt><dd>Reviravoltas e um investigador fora do comum, no ritmo de Harlan Coben</dd></div>
               <div><dt>Fonte</dt><dd>Book Riot, 4 nov 2026</dd></div>
             </dl>
+            <div class="acoes" data-titulo="The Dark Magician — Keigo Higashino" data-nota="Livro: The Dark Magician: Murder in a Town with No Name&#10;Autor: Keigo Higashino (trad. Alexander O. Smith)&#10;Lançamento: 24 nov 2026&#10;Mistério: um ex-mágico de Las Vegas investiga o assassinato do pai da sobrinha.&#10;Sugestão do The Queen's News">
+              <a class="acao" id="btn-ticktick" href="#">＋ Adicionar ao TickTick</a>
+              <button type="button" class="acao" id="btn-notas">＋ Salvar em Notas</button>
+              <span class="acao-msg" id="acao-msg" role="status"></span>
+            </div>
           </article>
         </div>
       </div>
@@ -190,6 +195,19 @@
     window.addEventListener('hashchange',function(){fromHash(true);});
     document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'&&cur<pages.length-1)location.hash=pages[cur+1].id;if(e.key==='ArrowLeft'&&cur>0)location.hash=pages[cur-1].id;});
     fromHash(false);
+  })();
+  </script>
+  <script>
+  (function(){
+    var box=document.querySelector('.acoes'); if(!box) return;
+    var titulo=box.dataset.titulo, nota=box.dataset.nota, msg=document.getElementById('acao-msg');
+    var tt=document.getElementById('btn-ticktick');
+    tt.href='ticktick://x-callback-url/v1/add_task?title='+encodeURIComponent('Ler: '+titulo)+'&content='+encodeURIComponent(nota);
+    tt.addEventListener('click',function(){ msg.textContent='Abrindo o TickTick… Se nada abrir, o app não está instalado neste aparelho.'; });
+    document.getElementById('btn-notas').addEventListener('click',function(){
+      if(navigator.share){ navigator.share({title:titulo,text:nota}).then(function(){msg.textContent='Escolha Notas na lista que abriu.';}).catch(function(){}); return; }
+      if(navigator.clipboard){ navigator.clipboard.writeText(nota).then(function(){msg.textContent='Copiado! Cole numa nota nova.';},function(){msg.textContent='Não consegui copiar.';}); }
+    });
   })();
   </script>
   <footer><span>The Queen's News · edição de teste</span><span>Nas edições diárias, só notícias do dia</span></footer>
