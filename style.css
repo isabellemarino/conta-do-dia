@@ -219,3 +219,11 @@ footer{margin-top:40px;border-top:4px double var(--rule);padding-top:10px;displa
 .frame .yt-card:hover .yt-play{transform:scale(1.08)}
 .frame .yt-play{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--paper2);color:var(--red);font:400 26px/1 var(--body);padding:0 0 0 5px;transition:transform .15s}
 .frame .yt-txt{font:700 clamp(16px,3vw,24px)/1.1 var(--head);font-style:normal;text-transform:uppercase;letter-spacing:.05em;color:var(--paper2);padding:0}
+
+/* celular: a fita roxa não encosta na linha do sumário */
+@media (max-width:720px){
+  .paper{margin-top:44px}
+  .tape{width:84px;height:22px}
+  .tape.tl{top:-8px;left:-8px}
+  .tape.tr{top:-8px;right:-6px}
+}
