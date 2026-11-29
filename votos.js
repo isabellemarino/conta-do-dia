@@ -12,6 +12,9 @@
     var out=[];
     var art=document.querySelector('.materia[data-slug]');
     if(art){out.push({slug:art.dataset.slug,titulo:art.querySelector('h2').textContent,secao:art.querySelector('.kicker').textContent,onde:art.querySelector('.fonte')});return out;}
+    document.querySelectorAll('.book[data-slug]').forEach(function(bk){
+      out.push({slug:bk.dataset.slug,titulo:bk.querySelector('h3').textContent,secao:en?'Book of the week':'Livro da semana',onde:bk.querySelector('.acoes')||bk});
+    });
     return out;
   }
   window.claude.use('db').then(function(db){
@@ -24,7 +27,7 @@
       var dn=document.createElement('button'); dn.type='button'; dn.className='voto'; dn.textContent='👎🏻 '+T.down;
       var msg=document.createElement('span'); msg.className='voto-msg'; msg.setAttribute('role','status');
       box.append(up,dn,msg);
-      if(t.onde.classList.contains('fonte')) t.onde.after(box); else t.onde.append(box);
+      if(t.onde.classList.contains('fonte')||t.onde.classList.contains('acoes')) t.onde.after(box); else t.onde.append(box);
       var atual=null;
       function pinta(){up.setAttribute('aria-pressed',atual==='up');dn.setAttribute('aria-pressed',atual==='down');}
       pinta();
