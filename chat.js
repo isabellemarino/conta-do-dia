@@ -32,7 +32,19 @@
       return (c.textContent||'').replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n').trim().slice(0,9000);
     }
     function setTrecho(t){trecho=t;qtxt.textContent='“'+t+'”';quote.hidden=!t;}
-    function abrir(){panel.hidden=false;fab.hidden=true;setTimeout(function(){inp.focus();},0);}
+    // Celular: tamanho fixo em px (não muda quando o teclado abre); o painel só sobe acima do teclado.
+    var movel=window.matchMedia('(max-width:720px)');
+    function fixaTamanho(){
+      if(movel.matches){panel.style.height=Math.round(Math.min(460,window.innerHeight*0.5))+'px';}
+      else panel.style.height='';
+    }
+    function acimaDoTeclado(){
+      var vv=window.visualViewport; if(!vv||!movel.matches){panel.style.bottom='';return;}
+      var teclado=Math.max(0,window.innerHeight-(vv.offsetTop+vv.height));
+      panel.style.bottom=(12+teclado)+'px';
+    }
+    if(window.visualViewport){window.visualViewport.addEventListener('resize',acimaDoTeclado);window.visualViewport.addEventListener('scroll',acimaDoTeclado);}
+    function abrir(){fixaTamanho();acimaDoTeclado();panel.hidden=false;fab.hidden=true;if(!movel.matches)setTimeout(function(){inp.focus();},0);}
     function fecharP(){panel.hidden=true;fab.hidden=false;}
 
     fab.addEventListener('click',abrir);

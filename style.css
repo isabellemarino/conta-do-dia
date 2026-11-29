@@ -227,3 +227,9 @@ footer{margin-top:40px;border-top:4px double var(--rule);padding-top:10px;displa
   .tape.tl{top:-8px;left:-8px}
   .tape.tr{top:-8px;right:-6px}
 }
+
+/* celular: chat com altura fixa (definida no chat.js), largura toda */
+@media (max-width:720px){
+  .chat-panel{right:12px;left:12px;width:auto;bottom:12px;transition:bottom .15s}
+  .chat-form textarea{font-size:16px}
+}
