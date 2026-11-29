@@ -1,4 +1,4 @@
-/* Botões 👍 / 👎 em cada matéria. Os votos ficam guardados no banco do
+/* Botões 👍 / 👎 dentro de cada página de matéria (não nos cards do jornal). Os votos ficam guardados no banco do
    Artifact (claude.ai) para o Claude filtrar as próximas edições.
    Fora do claude.ai (ex.: github.io) os botões não aparecem. */
 (function(){
@@ -12,14 +12,6 @@
     var out=[];
     var art=document.querySelector('.materia[data-slug]');
     if(art){out.push({slug:art.dataset.slug,titulo:art.querySelector('h2').textContent,secao:art.querySelector('.kicker').textContent,onde:art.querySelector('.fonte')});return out;}
-    document.querySelectorAll('.story').forEach(function(st){
-      var a=st.querySelector('a[href^="artigos/"]'); if(!a) return;
-      var slug=a.getAttribute('href').replace(/^artigos\//,'').replace(/\.html$/,'');
-      var h=st.querySelector('h3'); var sec=st.closest('section');
-      var titulo=h?h.textContent:(sec&&sec.querySelector('h2')?sec.querySelector('h2').textContent:slug);
-      var k=sec&&sec.querySelector('.kicker');
-      out.push({slug:slug,titulo:titulo,secao:k?k.textContent:'',onde:st});
-    });
     return out;
   }
   window.claude.use('db').then(function(db){
