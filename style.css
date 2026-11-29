@@ -198,3 +198,11 @@ footer{margin-top:40px;border-top:4px double var(--rule);padding-top:10px;displa
 .chat-send{font:600 13px/1 var(--body);background:var(--ink);color:#fff;border:0;padding:0 14px;cursor:pointer}
 .chat-send:disabled{opacity:.5}
 @media print{.chat-fab,.chat-chip,.chat-panel{display:none}}
+
+/* celular: só as setas na troca de página */
+@media (max-width:720px){
+  .pager{flex-wrap:nowrap}
+  .pager .ptxt{display:none}
+  .pager button{font-size:22px;padding:8px 14px;line-height:1}
+  #pnum{text-align:center;flex:1}
+}
