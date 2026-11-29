@@ -22,25 +22,33 @@
     quote.append(el('small',null,T.sel),qtxt,qx);
     var form=el('form','chat-form'); var inp=el('textarea'); inp.rows=2; inp.placeholder=T.ph;
     var go=el('button','chat-send',T.send); go.type='submit';
-    var mic=el('button','chat-mic','🎤'); mic.type='button'; mic.hidden=true; mic.setAttribute('aria-label',en?'Dictate':'Ditar'); mic.title=en?'Dictate':'Ditar';
+    var mic=el('button','chat-mic','🎤'); mic.type='button'; mic.setAttribute('aria-label',en?'Dictate':'Ditar'); mic.title=en?'Dictate':'Ditar';
     form.append(inp,mic,go);
-    // Microfone: só aparece onde o Claude oferece ditado (Chrome e app desktop). No iPhone, use o microfone do teclado.
+    // Microfone sempre ao lado do Enviar.
+    // 1) Ditado do Claude (Chrome / app desktop). 2) Reconhecimento de voz do navegador (Safari no iPhone, etc.).
+    // 3) Se nada funcionar, avisa para usar o microfone do teclado.
+    var base='', ditado=null, rec=null, gravando=false;
+    function marca(on){gravando=on;mic.classList.toggle('on',on);mic.setAttribute('aria-pressed',on);}
+    function aviso(){var h=log.querySelector('.chat-hint');var m=en?'The microphone is not available here. Use the microphone on your keyboard.':'O microfone não está disponível aqui. Use o microfone do teclado.';if(h)h.textContent=m;else bolha('claude erro',m);}
     window.claude.use('dictation').then(function(d){
-      if(!d) return;
-      mic.hidden=false;
-      var base='';
+      if(!d) return; ditado=d;
       d.onPartial(function(e){inp.value=base+e.text;});
       d.onFinal(function(e){base=base+e.text+' ';inp.value=base;});
-      d.onState(function(e){
-        var on=e.state==='listening'||e.state==='starting';
-        mic.classList.toggle('on',on); mic.setAttribute('aria-pressed',on);
-        if(e.state==='idle'&&e.reason==='not_granted') mic.hidden=true;
-      });
-      mic.addEventListener('click',function(){
-        if(d.active()){d.stop().catch(function(){});return;}
-        base=inp.value?inp.value.replace(/\s*$/,' '):'';
-        d.start({language:en?'en':'pt-BR'}).catch(function(err){if(err&&err.code==='not_granted') mic.hidden=true;});
-      });
+      d.onState(function(e){marca(e.state==='listening'||e.state==='starting');});
+    });
+    var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+    mic.addEventListener('click',function(){
+      if(gravando){ if(ditado&&ditado.active()) ditado.stop().catch(function(){}); else if(rec) rec.stop(); marca(false); return; }
+      base=inp.value?inp.value.replace(/\s*$/,' '):'';
+      if(ditado){ ditado.start({language:en?'en':'pt-BR'}).catch(function(){marca(false);aviso();}); return; }
+      if(!SR){aviso();return;}
+      try{
+        rec=new SR(); rec.lang=en?'en-GB':'pt-BR'; rec.interimResults=true; rec.continuous=true;
+        rec.onresult=function(e){var fin='',par='';for(var i=e.resultIndex;i<e.results.length;i++){var t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=t;else par+=t;}if(fin){base=base+fin.trim()+' ';}inp.value=base+par;};
+        rec.onerror=function(){marca(false);aviso();};
+        rec.onend=function(){marca(false);};
+        rec.start(); marca(true);
+      }catch(err){marca(false);aviso();}
     });
     panel.append(head,log,quote,form);
     document.body.append(fab,chip,panel);
