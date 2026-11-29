@@ -11,16 +11,27 @@
     var k=lerChave(); if(!k) return Promise.reject({code:'sem_chave'});
     var sys=msgs[0].content, conv=msgs.slice(1); if(conv[0]&&conv[0].role==='assistant') conv=conv.slice(1);
     if(!conv.length){conv=[{role:'user',content:sys.split('\n\n---\n').pop()}];sys=sys.split('\n\n---\n')[0];}
-    return fetch('https://generativelanguage.googleapis.com/v1beta/models/'+MODELO+':generateContent',{
-      method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':k},
-      body:JSON.stringify({systemInstruction:{parts:[{text:sys}]},
-        contents:conv.map(function(m){return {role:m.role==='assistant'?'model':'user',parts:[{text:m.content}]};}),
-        tools:[{googleSearch:{}}]})
-    }).then(function(r){return r.json().then(function(j){
-      if(!r.ok){throw {code:(r.status===400||r.status===401||r.status===403)?'chave_ruim':'erro',msg:j&&j.error&&j.error.message};}
-      var p=(((j.candidates||[])[0]||{}).content||{}).parts||[];
-      return {text:p.map(function(x){return x.text||'';}).join('').trim()||'…'};
-    });});
+    var modelos=[MODELO,'gemini-flash-latest'];
+    function tenta(i,comBusca){
+      var corpo={systemInstruction:{parts:[{text:sys}]},
+        contents:conv.map(function(m){return {role:m.role==='assistant'?'model':'user',parts:[{text:m.content}]};})};
+      if(comBusca) corpo.tools=[{googleSearch:{}}];
+      return fetch('https://generativelanguage.googleapis.com/v1beta/models/'+modelos[i]+':generateContent',{
+        method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':k},body:JSON.stringify(corpo)
+      }).catch(function(e){throw {code:'erro',msg:'rede: '+(e&&e.message||e)};})
+      .then(function(r){return r.text().then(function(t){
+        var j={};try{j=JSON.parse(t);}catch(e){}
+        if(!r.ok){
+          var msg=(j.error&&j.error.message)||t.slice(0,200);
+          if(r.status===404&&i+1<modelos.length) return tenta(i+1,comBusca);
+          if(r.status===400&&comBusca&&/tool|search|grounding/i.test(msg)) return tenta(i,false);
+          throw {code:(r.status===401||(r.status===400&&/API key/i.test(msg)))?'chave_ruim':'erro',msg:r.status+': '+msg};
+        }
+        var p=(((j.candidates||[])[0]||{}).content||{}).parts||[];
+        return {text:p.map(function(x){return x.text||'';}).join('').trim()||'…'};
+      });});
+    }
+    return tenta(0,true);
   }
   var backend=noClaude?window.claude.use('sample'):Promise.resolve(gemini);
   var en=(document.documentElement.lang||'').indexOf('en')===0;
@@ -121,8 +132,8 @@
       sample(msgs,{cache:false,onText:function(u){resp.textContent=u.text;log.scrollTop=log.scrollHeight;}})
         .then(function(r){resp.textContent=r.text;hist.push({role:'user',content:pergunta},{role:'assistant',content:r.text});if(hist.length>12)hist=hist.slice(-12);})
         .catch(function(err){
-          if(err&&(err.code==='sem_chave'||err.code==='chave_ruim')){if(err.code==='chave_ruim')salvarChave('');pedeChave();resp.textContent=en?'The Gemini key did not work. Paste it again below.':'A chave do Gemini não funcionou. Cole de novo abaixo.';resp.classList.add('erro');return;}
-          resp.textContent=(err&&err.code==='not_granted')?(en?'Claude is not allowed on this page.':'O Claude não tem permissão nesta página.'):T.err;resp.classList.add('erro');})
+          if(err&&(err.code==='sem_chave'||err.code==='chave_ruim')){if(err.code==='chave_ruim')salvarChave('');pedeChave();resp.textContent=en?'The Gemini key did not work. Paste it again below.':'A chave do Gemini não funcionou'+(err.msg?' ('+err.msg+')':'')+'. Cole de novo abaixo.';resp.classList.add('erro');return;}
+          resp.textContent=(err&&err.msg)?(T.err+'\n('+err.msg+')'):(err&&err.code==='not_granted')?(en?'Claude is not allowed on this page.':'O Claude não tem permissão nesta página.'):T.err;resp.classList.add('erro');})
         .then(function(){ocupado=false;go.disabled=false;});
     });
     inp.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();form.requestSubmit();}});
