@@ -1,12 +1,34 @@
-/* Chat flutuante: selecione um trecho e pergunte ao Claude sobre ele.
-   Usa a capacidade "sample" do Artifact (claude.ai). Fora do claude.ai não aparece. */
+/* Chat flutuante: selecione um trecho e pergunte sobre ele.
+   No claude.ai usa o Claude (capacidade "sample" do Artifact).
+   Fora dele (GitHub Pages) usa o Gemini, com pesquisa no Google. A chave do Gemini
+   NÃO fica no código: a leitora cola uma vez e ela fica só no navegador dela (localStorage). */
 (function(){
-  if(!window.claude||!window.claude.use) return;
+  var noClaude=!!(window.claude&&window.claude.use);
+  var CHAVE='qn-gemini-key', MODELO='gemini-3.8-flash';
+  function lerChave(){try{return localStorage.getItem(CHAVE)||'';}catch(e){return '';}}
+  function salvarChave(k){try{if(k)localStorage.setItem(CHAVE,k);else localStorage.removeItem(CHAVE);}catch(e){}}
+  function gemini(msgs,onText){
+    var k=lerChave(); if(!k) return Promise.reject({code:'sem_chave'});
+    var sys=msgs[0].content, conv=msgs.slice(1); if(conv[0]&&conv[0].role==='assistant') conv=conv.slice(1);
+    if(!conv.length){conv=[{role:'user',content:sys.split('\n\n---\n').pop()}];sys=sys.split('\n\n---\n')[0];}
+    return fetch('https://generativelanguage.googleapis.com/v1beta/models/'+MODELO+':generateContent',{
+      method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':k},
+      body:JSON.stringify({systemInstruction:{parts:[{text:sys}]},
+        contents:conv.map(function(m){return {role:m.role==='assistant'?'model':'user',parts:[{text:m.content}]};}),
+        tools:[{googleSearch:{}}]})
+    }).then(function(r){return r.json().then(function(j){
+      if(!r.ok){throw {code:(r.status===400||r.status===401||r.status===403)?'chave_ruim':'erro',msg:j&&j.error&&j.error.message};}
+      var p=(((j.candidates||[])[0]||{}).content||{}).parts||[];
+      return {text:p.map(function(x){return x.text||'';}).join('').trim()||'…'};
+    });});
+  }
+  var backend=noClaude?window.claude.use('sample'):Promise.resolve(gemini);
   var en=(document.documentElement.lang||'').indexOf('en')===0;
   var T=en?{btn:'Ask Claude',chip:'💬 Ask about this',title:'Ask Claude',ph:'Ask about the story or the selected text…',send:'Send',close:'Close',sel:'Selected text',think:'Thinking…',err:'Could not answer now. Try again in a moment.',hint:'Select a sentence in the story to ask about it, or just type a question.',clear:'Remove'}
           :{btn:'Pergunte ao Claude',chip:'💬 Perguntar sobre isto',title:'Pergunte ao Claude',ph:'Pergunte sobre a matéria ou o trecho marcado…',send:'Enviar',close:'Fechar',sel:'Trecho marcado',think:'Pensando…',err:'Não consegui responder agora. Tente de novo daqui a pouco.',hint:'Selecione uma frase da matéria para perguntar sobre ela, ou só escreva sua pergunta.',clear:'Tirar'};
 
-  window.claude.use('sample').then(function(sample){
+  if(!noClaude){T.btn=T.title=en?'Ask Gemini':'Pergunte ao Gemini';}
+  backend.then(function(sample){
     if(!sample) return;
     var hist=[], trecho='', ocupado=false;
 
@@ -23,7 +45,14 @@
     var form=el('form','chat-form'); var inp=el('textarea'); inp.rows=2; inp.placeholder=T.ph;
     var go=el('button','chat-send',T.send); go.type='submit';
     form.append(inp,go);
-    panel.append(head,log,quote,form);
+    var keyBox=el('form','chat-key'); keyBox.hidden=true;
+    var keyInp=el('input'); keyInp.type='password'; keyInp.autocomplete='off'; keyInp.placeholder=en?'Paste your Gemini key':'Cole sua chave do Gemini';
+    var keyGo=el('button','chat-send',en?'Save':'Salvar'); keyGo.type='submit';
+    keyBox.append(el('small',null,en?'The key stays only in this browser.':'A chave fica só neste navegador.'),keyInp,keyGo);
+    keyBox.addEventListener('submit',function(e){e.preventDefault();var k=keyInp.value.trim();if(!k)return;salvarChave(k);keyInp.value='';keyBox.hidden=true;form.hidden=false;});
+    function pedeChave(){keyBox.hidden=false;form.hidden=true;}
+    if(!noClaude&&!lerChave()) pedeChave();
+    panel.append(head,log,quote,keyBox,form);
     document.body.append(fab,chip,panel);
 
     function contexto(){
@@ -84,14 +113,16 @@
       var pergunta=(trecho?(en?'Selected text: "':'Trecho marcado: "')+trecho+'"\n\n':'')+q;
       inp.value=''; setTrecho('');
       var sys=en
-        ?'You are Claude, helping the reader of "The Queen\'s News", her personal daily newspaper. Answer in simple English, short and clear (she is not a native speaker). Use the page text below as context. If you add facts that are not in the text, say they come from your general knowledge and may be out of date. Plain text, no Markdown.\n\nPAGE TEXT:\n'
-        :'Você é o Claude, ajudando a leitora do "The Queen\'s News", o jornal diário pessoal dela. Responda em português do Brasil, simples, curto e claro. Use o texto da página abaixo como contexto. Se acrescentar fatos que não estão no texto, diga que vêm do seu conhecimento geral e podem estar desatualizados. Texto simples, sem Markdown.\n\nTEXTO DA PÁGINA:\n';
+        ?'You are an assistant helping the reader of "The Queen\'s News", her personal daily newspaper. Answer in simple English, short and clear (she is not a native speaker). Use the page text below as context. If you add facts that are not in the text, say they come from your general knowledge and may be out of date. Plain text, no Markdown.\n\nPAGE TEXT:\n'
+        :'Você é um assistente ajudando a leitora do "The Queen\'s News", o jornal diário pessoal dela. Responda em português do Brasil, simples, curto e claro. Use o texto da página abaixo como contexto. Se acrescentar fatos que não estão no texto, diga que vêm do seu conhecimento geral e podem estar desatualizados. Texto simples, sem Markdown.\n\nTEXTO DA PÁGINA:\n';
       var msgs=[{role:'user',content:sys+contexto()+'\n\n---\n'+(hist.length?'':pergunta)}];
       if(hist.length){msgs[0].content+=(en?'(conversation follows)':'(a conversa continua)');msgs.push({role:'assistant',content:en?'Ok.':'Certo.'});msgs=msgs.concat(hist);msgs.push({role:'user',content:pergunta});}
       var resp=bolha('claude',T.think); ocupado=true; go.disabled=true;
       sample(msgs,{cache:false,onText:function(u){resp.textContent=u.text;log.scrollTop=log.scrollHeight;}})
         .then(function(r){resp.textContent=r.text;hist.push({role:'user',content:pergunta},{role:'assistant',content:r.text});if(hist.length>12)hist=hist.slice(-12);})
-        .catch(function(err){resp.textContent=(err&&err.code==='not_granted')?(en?'Claude is not allowed on this page.':'O Claude não tem permissão nesta página.'):T.err;resp.classList.add('erro');})
+        .catch(function(err){
+          if(err&&(err.code==='sem_chave'||err.code==='chave_ruim')){if(err.code==='chave_ruim')salvarChave('');pedeChave();resp.textContent=en?'The Gemini key did not work. Paste it again below.':'A chave do Gemini não funcionou. Cole de novo abaixo.';resp.classList.add('erro');return;}
+          resp.textContent=(err&&err.code==='not_granted')?(en?'Claude is not allowed on this page.':'O Claude não tem permissão nesta página.'):T.err;resp.classList.add('erro');})
         .then(function(){ocupado=false;go.disabled=false;});
     });
     inp.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();form.requestSubmit();}});
