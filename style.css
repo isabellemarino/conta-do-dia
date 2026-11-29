@@ -234,7 +234,3 @@ footer{margin-top:40px;border-top:4px double var(--rule);padding-top:10px;displa
   .chat-form textarea{font-size:16px}
 }
 
-.chat-mic{background:var(--paper2);border:1.5px solid var(--ink);font-size:18px;padding:0 10px;cursor:pointer}
-.chat-mic.on{background:var(--red);border-color:var(--red);animation:pulsa 1s ease-in-out infinite}
-.chat-mic[hidden]{display:none}
-@keyframes pulsa{50%{opacity:.6}}

@@ -22,42 +22,7 @@
     quote.append(el('small',null,T.sel),qtxt,qx);
     var form=el('form','chat-form'); var inp=el('textarea'); inp.rows=2; inp.placeholder=T.ph;
     var go=el('button','chat-send',T.send); go.type='submit';
-    var mic=el('button','chat-mic','🎤'); mic.type='button'; mic.setAttribute('aria-label',en?'Dictate':'Ditar'); mic.title=en?'Dictate':'Ditar';
-    form.append(inp,mic,go);
-    // Microfone sempre ao lado do Enviar.
-    // 1) Ditado do Claude (Chrome / app desktop). 2) Reconhecimento de voz do navegador (Safari no iPhone, etc.).
-    // 3) Se nada funcionar, avisa para usar o microfone do teclado.
-    var base='', ditado=null, rec=null, gravando=false;
-    function marca(on){gravando=on;mic.classList.toggle('on',on);mic.setAttribute('aria-pressed',on);}
-    var bloqueado=false, avisou=false;
-    function aviso(){
-      bloqueado=true; inp.focus();
-      if(avisou) return; avisou=true;
-      var m=en?'Claude does not let this page use the microphone on this phone. The keyboard is open: tap the 🎤 on the keyboard (bottom right) and speak.'
-              :'O Claude não deixa esta página usar o microfone neste celular. Abri o teclado: toque no 🎤 do teclado (canto de baixo) e fale.';
-      var h=log.querySelector('.chat-hint'); if(h) h.remove(); bolha('claude',m);
-    }
-    window.claude.use('dictation').then(function(d){
-      if(!d) return; ditado=d;
-      d.onPartial(function(e){inp.value=base+e.text;});
-      d.onFinal(function(e){base=base+e.text+' ';inp.value=base;});
-      d.onState(function(e){marca(e.state==='listening'||e.state==='starting');});
-    });
-    var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-    mic.addEventListener('click',function(){
-      if(gravando){ if(ditado&&ditado.active()) ditado.stop().catch(function(){}); else if(rec) rec.stop(); marca(false); return; }
-      if(bloqueado){aviso();return;}
-      base=inp.value?inp.value.replace(/\s*$/,' '):'';
-      if(ditado){ ditado.start({language:en?'en':'pt-BR'}).catch(function(){marca(false);aviso();}); return; }
-      if(!SR){aviso();return;}
-      try{
-        rec=new SR(); rec.lang=en?'en-GB':'pt-BR'; rec.interimResults=true; rec.continuous=true;
-        rec.onresult=function(e){var fin='',par='';for(var i=e.resultIndex;i<e.results.length;i++){var t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=t;else par+=t;}if(fin){base=base+fin.trim()+' ';}inp.value=base+par;};
-        rec.onerror=function(){marca(false);aviso();};
-        rec.onend=function(){marca(false);};
-        rec.start(); marca(true);
-      }catch(err){marca(false);aviso();}
-    });
+    form.append(inp,go);
     panel.append(head,log,quote,form);
     document.body.append(fab,chip,panel);
 
@@ -68,6 +33,7 @@
       return (c.textContent||'').replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n').trim().slice(0,9000);
     }
     function setTrecho(t){trecho=t;qtxt.textContent='“'+t+'”';quote.hidden=!t;}
+
     // Celular: tamanho fixo em px (não muda quando o teclado abre); o painel só sobe acima do teclado.
     var movel=window.matchMedia('(max-width:720px)');
     function fixaTamanho(){
