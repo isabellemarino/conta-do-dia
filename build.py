@@ -67,6 +67,7 @@ def artigo_html(a, ant, prox, lang="pt"):
   <footer><a href="../index.html#{a["pagina"]}">{t["voltar"]}</a><span>{t["rodape"]}</span></footer>
 </div>
 <script src="{css.replace('style.css', 'votos.js')}"></script>
+<script src="{css.replace('style.css', 'chat.js')}"></script>
 </body>
 </html>
 """
