@@ -2,6 +2,8 @@
 # Campos: slug, pagina (âncora da página do jornal), secao, titulo, linha_fina,
 # fonte (nome), url, data, corpo (lista de parágrafos), citacao (opcional: (texto, autor)).
 
+EDICAO = "2026-11-28"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
+
 ARTIGOS = [
  dict(slug="governo-sem-maioria", pagina="irlanda", secao="Irlanda e Europa",
   titulo="O governo que vive sem maioria própria",

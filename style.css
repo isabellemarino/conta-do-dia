@@ -166,3 +166,12 @@ footer{margin-top:40px;border-top:4px double var(--rule);padding-top:10px;displa
 .lang b{color:var(--red);font-weight:500}
 .lang a{color:var(--ink2);text-decoration:none;padding:0 2px}
 .lang a:hover{color:var(--red);text-decoration:underline}
+
+/* votos 👍 / 👎 */
+.votos{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
+.voto{font:500 11px/1 var(--type);color:var(--ink);background:transparent;border:1.5px solid var(--rule);border-radius:999px;padding:6px 10px;cursor:pointer}
+.voto:hover{background:var(--pink)}
+.voto[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.voto-msg{font:400 11px/1 var(--type);color:var(--ink2)}
+.blackbox .voto{color:inherit;border-color:currentColor}
+.materia + .votos,.fonte + .votos{margin-top:14px}

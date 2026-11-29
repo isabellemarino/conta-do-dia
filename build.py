@@ -3,7 +3,7 @@
 Uso: python3 build.py   (gera PT em artigos/ e EN em en/artigos/)
 """
 import html, os, re
-from artigos import ARTIGOS
+from artigos import ARTIGOS, EDICAO
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,600..800'
@@ -44,6 +44,7 @@ def artigo_html(a, ant, prox, lang="pt"):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(a["titulo"])} · The Queen's News</title>
+<meta name="qn-edicao" content="{EDICAO}">
 {FONTS}
 <link rel="stylesheet" href="{css}">
 </head>
@@ -51,7 +52,7 @@ def artigo_html(a, ant, prox, lang="pt"):
 <div class="sheet">
   <div class="topline"><a href="../index.html#{a["pagina"]}">{t["voltar"]}</a><span>{esc(a["secao"])}</span>{lang_switch(lang, a["slug"])}</div>
   <header class="mast small"><a href="../index.html"><h1>The Queen's News</h1></a></header>
-  <article class="materia">
+  <article class="materia" data-slug="{a["slug"]}">
     <span class="kicker red">{esc(a["secao"])}</span>
     <h2>{esc(a["titulo"])}</h2>
     <p class="deck">{esc(a["linha_fina"])}</p>
@@ -65,6 +66,7 @@ def artigo_html(a, ant, prox, lang="pt"):
   {nav}
   <footer><a href="../index.html#{a["pagina"]}">{t["voltar"]}</a><span>{t["rodape"]}</span></footer>
 </div>
+<script src="{css.replace('style.css', 'votos.js')}"></script>
 </body>
 </html>
 """
