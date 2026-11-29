@@ -206,3 +206,10 @@ footer{margin-top:40px;border-top:4px double var(--rule);padding-top:10px;displa
   .pager button{font-size:22px;padding:8px 14px;line-height:1}
   #pnum{text-align:center;flex:1}
 }
+
+/* celular: "Livro da semana" vira uma faixa em cima, sem cobrir o título */
+@media (max-width:600px){
+  .books{grid-template-columns:1fr}
+  .spine{writing-mode:horizontal-tb;transform:none;font-size:18px;padding:10px 16px;text-align:left}
+  .booklist.one .book{padding:18px 16px}
+}
