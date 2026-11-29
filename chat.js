@@ -11,7 +11,7 @@
     var hist=[], trecho='', ocupado=false;
 
     function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
-    var fab=el('button','chat-fab','💬 '+T.btn); fab.type='button';
+    var fab=el('button','chat-fab','💬'); fab.type='button'; fab.setAttribute('aria-label',T.btn); fab.title=T.btn;
     var chip=el('button','chat-chip',T.chip); chip.type='button'; chip.hidden=true;
     var panel=el('aside','chat-panel'); panel.hidden=true; panel.setAttribute('aria-label',T.title);
     var head=el('div','chat-head'); head.append(el('b',null,T.title));
