@@ -29,7 +29,14 @@
     // 3) Se nada funcionar, avisa para usar o microfone do teclado.
     var base='', ditado=null, rec=null, gravando=false;
     function marca(on){gravando=on;mic.classList.toggle('on',on);mic.setAttribute('aria-pressed',on);}
-    function aviso(){var h=log.querySelector('.chat-hint');var m=en?'The microphone is not available here. Use the microphone on your keyboard.':'O microfone não está disponível aqui. Use o microfone do teclado.';if(h)h.textContent=m;else bolha('claude erro',m);}
+    var bloqueado=false, avisou=false;
+    function aviso(){
+      bloqueado=true; inp.focus();
+      if(avisou) return; avisou=true;
+      var m=en?'Claude does not let this page use the microphone on this phone. The keyboard is open: tap the 🎤 on the keyboard (bottom right) and speak.'
+              :'O Claude não deixa esta página usar o microfone neste celular. Abri o teclado: toque no 🎤 do teclado (canto de baixo) e fale.';
+      var h=log.querySelector('.chat-hint'); if(h) h.remove(); bolha('claude',m);
+    }
     window.claude.use('dictation').then(function(d){
       if(!d) return; ditado=d;
       d.onPartial(function(e){inp.value=base+e.text;});
@@ -39,6 +46,7 @@
     var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
     mic.addEventListener('click',function(){
       if(gravando){ if(ditado&&ditado.active()) ditado.stop().catch(function(){}); else if(rec) rec.stop(); marca(false); return; }
+      if(bloqueado){aviso();return;}
       base=inp.value?inp.value.replace(/\s*$/,' '):'';
       if(ditado){ ditado.start({language:en?'en':'pt-BR'}).catch(function(){marca(false);aviso();}); return; }
       if(!SR){aviso();return;}
