@@ -21,7 +21,27 @@
     var qtxt=el('span'); var qx=el('button','chat-qx',T.clear); qx.type='button';
     quote.append(el('small',null,T.sel),qtxt,qx);
     var form=el('form','chat-form'); var inp=el('textarea'); inp.rows=2; inp.placeholder=T.ph;
-    var go=el('button','chat-send',T.send); go.type='submit'; form.append(inp,go);
+    var go=el('button','chat-send',T.send); go.type='submit';
+    var mic=el('button','chat-mic','🎤'); mic.type='button'; mic.hidden=true; mic.setAttribute('aria-label',en?'Dictate':'Ditar'); mic.title=en?'Dictate':'Ditar';
+    form.append(inp,mic,go);
+    // Microfone: só aparece onde o Claude oferece ditado (Chrome e app desktop). No iPhone, use o microfone do teclado.
+    window.claude.use('dictation').then(function(d){
+      if(!d) return;
+      mic.hidden=false;
+      var base='';
+      d.onPartial(function(e){inp.value=base+e.text;});
+      d.onFinal(function(e){base=base+e.text+' ';inp.value=base;});
+      d.onState(function(e){
+        var on=e.state==='listening'||e.state==='starting';
+        mic.classList.toggle('on',on); mic.setAttribute('aria-pressed',on);
+        if(e.state==='idle'&&e.reason==='not_granted') mic.hidden=true;
+      });
+      mic.addEventListener('click',function(){
+        if(d.active()){d.stop().catch(function(){});return;}
+        base=inp.value?inp.value.replace(/\s*$/,' '):'';
+        d.start({language:en?'en':'pt-BR'}).catch(function(err){if(err&&err.code==='not_granted') mic.hidden=true;});
+      });
+    });
     panel.append(head,log,quote,form);
     document.body.append(fab,chip,panel);
 
