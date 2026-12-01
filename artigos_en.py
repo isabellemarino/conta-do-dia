@@ -1,75 +1,71 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'hse-mediacao': {'secao': 'Ireland and Europe',
-                  'titulo': 'HSE row: mediation starts and the opposition says the Government is hiding',
-                  'linha_fina': 'The Government keeps its confidence in the Health Minister. The case is set to dominate the Dáil this week.',
-                  'data': '29 and 30 November 2026',
-                  'corpo': ["A follow-up to yesterday's story. The HSE board ended Anne O'Connor's five-year contract on a Teams call at 7:30am on a Saturday. She says she did not know her job was "
-                            'at risk.',
-                            "According to Government sources, formal mediation between the HSE and O'Connor is likely to begin on Monday 30 November. Labour TD Marie Sherlock says the Government is "
-                            '"hiding behind the mediation process", and that board chair Ciarán Devane may avoid answers at the Health Committee on Wednesday.',
-                            'There is criticism inside the Government too. Minister of State Thomas Byrne called the 7:30am meeting a "major red flag" and said: "we are in an information vacuum". '
-                            'Helen McEntee said the sacking was communicated in an inappropriate way. Former taoiseach Leo Varadkar said the board should have explained its decision within 24 to 48 '
-                            'hours.',
-                            'Taoiseach Micheál Martin and Tánaiste Simon Harris reiterated confidence in Minister Jennifer Carroll MacNeill, who denies political interference.',
-                            "In opposition, Peadar Tóibín (Aontú) says the minister's position is untenable. David Cullinane (Sinn Féin) asks why a meeting between the minister and O'Connor in "
-                            'Leinster House almost two weeks earlier was not disclosed, and says: "stop hiding the facts". Michael Collins (Independent Ireland) fears mediation will protect those at '
-                            'the top rather than establish the truth.',
-                            'The case is likely to dominate the Dáil when it sits on Tuesday.'],
-                  'citacao': ('We are in an information vacuum.', 'Thomas Byrne, Minister of State')},
- 'espanha-direita': {'secao': 'Ireland and Europe',
-                     'titulo': 'Spain turns right: Feijóo wins and Vox is set to join government',
-                     'linha_fina': 'PP and Vox together are well over the 176-seat majority. Sánchez concedes.',
-                     'data': '29 November 2026',
-                     'corpo': ["With 98% of votes counted, Alberto Núñez Feijóo's conservative PP and the far-right Vox are well over the 176 seats needed for an absolute majority. About 39 million "
-                               'people were eligible to vote. Housing dominated the campaign.',
-                               'Pedro Sánchez conceded: "Today is a sad day for our country." He called Feijóo to congratulate him.',
-                               'Feijóo said: "With a great victory comes a great responsibility," and promised to govern "for all Spaniards". Vox leader Santiago Abascal celebrated: "Mission '
-                               'complete!"',
-                               'Feijóo becomes prime minister only if PP and Vox agree a coalition, which is widely expected. The new parliament votes next month. It would be the first government '
-                               "since Franco's death in 1975 with a far-right party in power.",
-                               'Ursula von der Leyen and Giorgia Meloni congratulated the winners. Donald Trump said the result is "a good thing".'],
-                     'citacao': ('Today is a sad day for our country.', 'Pedro Sánchez')},
- 'data-centers-irlanda': {'secao': 'Technology and climate',
-                          'titulo': 'Data centres eat almost 40% of the emissions cut Ireland needs',
-                          'linha_fina': 'RTÉ Investigates: 1.7 million tonnes of CO₂ in 2025, with Amazon the biggest user.',
-                          'data': '29 November 2026',
-                          'corpo': ["Ireland's data centres emitted more than 1.7 million tonnes of CO₂ in 2025, according to an RTÉ Investigates analysis. Almost all of it comes from grid "
-                                    'electricity.',
-                                    'Two new gas-powered sites (Echelon and EdgeConnex) add at least 400,000 tonnes a year. Together that is just under 40% of the average annual cut Ireland needs '
-                                    'until 2030 to meet its climate targets, about 4.4 million tonnes a year.',
-                                    'Amazon accounts for just over half of the estimated emissions. The 23 hyperscale campuses used 7.88 TWh in 2025, 14% more than in 2024. Eirgrid figures indicate '
-                                    "that existing data centres at full capacity would use more than half of the country's current electricity output.",
-                                    'Eight more developments are planned, four under construction. If all go ahead, the sector could reach 4.5 to 6 million tonnes a year.',
-                                    'New rules require new data centres to meet 80% of demand with additional renewable electricity, but they get six years to do it and can use fossil power in the '
-                                    'meantime. The Government says national emissions are at their lowest in 36 years. The full documentary airs on RTÉ on Monday 30 November.'],
-                          'citacao': ('The emissions impact of data centres are offsetting any gains we are making in other sectors.', 'Hannah Daly, University College Cork')},
- 'vinho-solar': {'secao': 'Environment',
-                 'titulo': 'Solar panels over the vines to save Riesling',
-                 'linha_fina': "In Germany, the panels' shade kept the wine's acidity. But the harvest fell in a cloudy year.",
-                 'data': '29 November 2026',
-                 'corpo': ["With the heat, grapes ripen too fast and wine loses its freshness. Researchers at Geisenheim University, in Germany's Rheingau, tested a fix: 552 semi-transparent solar "
-                           'panels over rows of Riesling, installed in 2022. They turn to follow the sun.',
-                           'Over three seasons, the shaded grapes ripened more slowly and kept their acidity. The panels also protected against sunburn and grey rot, and they generate electricity.',
-                           'The cost: in 2024, a cloudy year, the shaded vines produced 44% fewer grapes. The experimental installation cost €350,000, and a cheaper system is being tested.',
-                           "The context: Burgundy's harvest this year was 26% below the five-year average. Since 1980, growing-season highs have risen about 3°C in France and 2°C in Spain and "
-                           'Italy.'],
-                 'citacao': ("We definitely don't have time to wait any longer.", 'Manfred Stoll, Geisenheim University')},
- 'autismo-diversidade': {'secao': 'Mind and neurodiversity',
-                         'titulo': 'Autistic brains are far more diverse than the average shows',
-                         'linha_fina': "On average they look like everyone else's. Person by person, the differences appear.",
-                         'data': '28 November 2026',
-                         'corpo': ['Researchers at the University of Iowa, led by Dorit Kliemann and James Traer, analysed brain scans of adults with and without autism while they watched films. The '
-                                   'study was published in the Journal of Neuroscience.',
-                                   'On the group average, brain responses were similar in both groups. Traer said: "We were surprised by the similarity of group averages."',
-                                   'But looking at each person, responses varied much more among autistic people, in almost every brain system. The biggest difference was in the network that '
-                                   'processes social information.',
-                                   'The conclusion: comparing only group averages can hide who an autistic person really is. The authors suggest studying individuals or smaller subgroups. Kliemann: '
-                                   'identifying subgroups may help build a more precise understanding of the condition.',
-                                   'Limits: the report does not give the number of participants, and the next step is to link these differences to behaviour. It fits "Learning from Neurodivergent '
-                                   'Leaders": every autistic brain is different.'],
-                         'citacao': ('We were surprised by the similarity of group averages.', 'James Traer, University of Iowa')},
+EN = {'hse-taoiseach': {'secao': 'Ireland and Europe',
+                   'titulo': 'HSE row reaches the Dáil: Taoiseach faces questions as mediation begins',
+                   'linha_fina': 'The Health Committee wants all 11 HSE board members on Wednesday. The minister addresses the Dáil the same day.',
+                   'data': '30 November and 1 December 2026',
+                   'corpo': ["Mediation between the HSE and former CEO Anne O'Connor began on Monday 30 November, more than a week after her sacking. The details are confidential.",
+                             'On Tuesday, Taoiseach Micheál Martin is expected to face more questions in the Dáil. Six days ago he asked the HSE board for a full account, and the board is still '
+                             'silent.',
+                             "Pádraig Rice (Social Democrats), chair of the Health Committee, wants all 11 board members at Wednesday's hearing, not just the four the HSE planned to send. He says "
+                             'the minister\'s "fingerprints are all over" the dismissal. Board chair Ciarán Devane and interim CEO Damian McCallion are confirmed. On Thursday the HSE also goes '
+                             'before the Public Accounts Committee.',
+                             'Governance expert Niamh Brennan (UCD) criticised reports of a non-disclosure agreement: "Non-disclosure agreements are the opposite of transparency."',
+                             'Health Minister Jennifer Carroll MacNeill denies any part in the dismissal and is due to make a statement to the Dáil on Wednesday. According to RTÉ, she is expected to '
+                             'survive, with several ministers backing her publicly. David Cullinane (Sinn Féin): "The public deserves the truth, not more excuses."'],
+                   'citacao': ('Non-disclosure agreements are the opposite of transparency.', 'Niamh Brennan, UCD')},
+ 'triplo-bloqueio-pressa': {'secao': 'Ireland and Europe',
+                            'titulo': 'Triple lock: opposition accuses the Government of rushing the debate',
+                            'linha_fina': 'The Government wants the law passed by the end of the year. There are still 224 amendments on the table.',
+                            'data': '30 November 2026',
+                            'corpo': ['A follow-up to a story you liked. Today, sending 12 or more Irish troops on a peacekeeping mission abroad needs approval from the Government, the Dáil and a UN '
+                                      'Security Council resolution. The coalition wants to drop the UN requirement.',
+                                      'The Defence Committee is discussing 224 amendments to the Defence (Amendment) Bill 2026, and the Government wants it enacted by the end of the year.',
+                                      'The opposition says the Government is trying to cut the debate short with a new Dáil schedule. Donnchadh Ó Laoghaire (Sinn Féin) called it "a shameful, '
+                                      'arrogant and anti-democratic move".',
+                                      'Minister Helen McEntee replies that there are over 16 hours of Committee Stage debate, with two sessions this week. Since May there have been almost 30 hours. '
+                                      'Richard Boyd Barrett (People Before Profit) expects the final vote on Wednesday 9 December.']},
+ 'espanha-clima': {'secao': 'Environment',
+                   'titulo': "Spain's shift to the right opens a new EU climate fight",
+                   'linha_fina': 'The PP wants to keep nuclear plants open and review the climate plan. PP and Vox hold 184 of 350 seats.',
+                   'data': '30 November 2026',
+                   'corpo': ["The final result: Feijóo's PP won 132 of 350 seats and Vox 52. Together they have a majority, ending eight years of Socialist-led government. Feijóo is expected to "
+                             "become prime minister, but Vox's role is still being negotiated.",
+                             'On climate and energy, the PP promises to start dismantling, within its first 100 days, the plan to close nuclear plants by 2035. It also wants to scrap the 7% tax on '
+                             'electricity generation and review the National Energy and Climate Plan, which holds the 2030 targets.',
+                             'Feijóo, in April: "This is not ideology, this is technology." Vox\'s Abascal said society cannot be fed "with only wind turbines and solar panels".',
+                             'Spain stays bound by EU emissions targets and carbon-market rules. And the immediate effect may be small: Sánchez is likely to stay as caretaker until at least January, '
+                             'so ongoing EU negotiations still go through the outgoing government. Climate advocates fear longer deadlines and weaker targets.'],
+                   'citacao': ('This is not ideology, this is technology.', 'Alberto Núñez Feijóo, on nuclear power')},
+ 'amazon-imposto': {'secao': 'Technology',
+                    'titulo': 'Amazon earned €10.6 billion in Ireland and paid under €100 million in tax',
+                    'linha_fina': "RTÉ Investigates: the country's biggest data centre owner uses 13% of Ireland's electricity.",
+                    'data': '30 November 2026',
+                    'corpo': ["A follow-up to yesterday's data centre story. Amazon Web Services (AWS), Ireland's largest data centre operator, paid less than €100 million in tax in Ireland in 2025. "
+                              'Revenue from its Irish operations was €10.6 billion.',
+                              "Amazon's main European tax base is in Luxembourg, where it has no data centres. For comparison: Microsoft, the second-largest operator, paid €4.9 billion in "
+                              'corporation tax in Ireland in 2025.',
+                              "AWS controls more than half of the country's data centre capacity, and its centres alone used 13% of all Irish electricity in 2025. EirGrid expects data centres to "
+                              'reach 35% of electricity use by 2035. AWS is building more centres near Leixlip and Drogheda.',
+                              'Amazon told RTÉ it complies with all its tax obligations in Ireland and that tax is paid on profits, not revenues. The industry argues that hosting data centres keeps '
+                              'intellectual-property tax here. Solicitor Simon McGarr disagrees.'],
+                    'citacao': ('Amazon complies with all of its tax obligations in Ireland.', 'Amazon, statement to RTÉ')},
+ 'cerebro-computador': {'secao': 'Mind and science',
+                        'titulo': 'A computer made of living neurons',
+                        'linha_fina': 'At Princeton, tens of thousands of brain cells grew in a 3D mesh and learned to recognise patterns.',
+                        'fonte': 'ScienceDaily (Princeton University)',
+                        'data': '30 November 2026',
+                        'corpo': ['Princeton researchers led by Tian-Ming Fu and James Sturm built a 3D mesh of microscopic wires and electrodes. Tens of thousands of living neurons grew inside it '
+                                  'and formed a network, like a tiny piece of brain. The study was published in Nature Electronics.',
+                                  'With this mesh, the team could watch and stimulate the network more precisely than in the flat cultures used before. The network was followed for more than six '
+                                  'months.',
+                                  'They trained an algorithm to tell apart patterns of electrical pulses that changed in space and in time, and the system succeeded in both tests.',
+                                  'Why it matters for AI: Fu says the brain uses about one millionth of the energy of today\'s AI for similar tasks. "The real bottleneck for AI in the near future is '
+                                  'energy," he said.',
+                                  'A caution: the tasks are still simple, and the energy comparison is his estimate, not a measurement. The device was first built to study the brain, and may have '
+                                  'medical uses in the future.'],
+                        'citacao': ('The real bottleneck for AI in the near future is energy.', 'Tian-Ming Fu, Princeton')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',

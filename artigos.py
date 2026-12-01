@@ -2,93 +2,90 @@
 # Campos: slug, pagina (âncora da página do jornal), secao, titulo, linha_fina,
 # fonte (nome), url, data, corpo (lista de parágrafos), citacao (opcional: (texto, autor)).
 
-EDICAO = "2026-11-30"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
+EDICAO = "2026-12-01"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
 
-ARTIGOS = [{'slug': 'hse-mediacao',
+ARTIGOS = [{'slug': 'hse-taoiseach',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Caso HSE: mediação começa e oposição acusa o governo de se esconder',
-  'linha_fina': 'O governo mantém a confiança na ministra da Saúde. A semana no Dáil deve ser dominada pelo caso.',
+  'titulo': 'Caso HSE chega ao Dáil: Taoiseach sob perguntas e mediação já começou',
+  'linha_fina': 'A comissão de Saúde quer os 11 membros do conselho do HSE na quarta. A ministra fala ao Dáil no mesmo dia.',
   'fonte': 'RTÉ',
-  'url': 'https://www.rte.ie/news/politics/2026/1129/1601024-taoiseach-carroll-macneill/',
-  'data': '29 e 30 de novembro de 2026',
-  'corpo': ["Continuação da matéria de ontem. O conselho do HSE encerrou o contrato de cinco anos de Anne O'Connor numa chamada de Teams às 7h30 de um sábado. Ela diz que não sabia que o cargo "
-            'estava em risco.',
-            'Segundo fontes do governo, a mediação formal entre o HSE e O\'Connor deve começar nesta segunda, 30 de novembro. A deputada Marie Sherlock, do Labour, diz que o governo está "se '
-            'escondendo atrás da mediação" e que o presidente do conselho, Ciarán Devane, pode evitar respostas na comissão de Saúde na quarta-feira.',
-            'Até dentro do governo há críticas. O ministro de Estado Thomas Byrne chamou a reunião das 7h30 de "grande sinal de alerta" e disse: "estamos num vácuo de informação". Helen McEntee '
-            'disse que a forma de comunicar a demissão foi inadequada. O ex-Taoiseach Leo Varadkar disse que o conselho deveria ter explicado a decisão em 24 a 48 horas.',
-            'O Taoiseach Micheál Martin e o Tánaiste Simon Harris reafirmaram confiança na ministra Jennifer Carroll MacNeill, que nega interferência política.',
-            "Na oposição, Peadar Tóibín (Aontú) diz que a posição da ministra é insustentável. David Cullinane (Sinn Féin) pergunta por que não foi divulgada uma reunião entre a ministra e O'Connor "
-            'no Leinster House, quase duas semanas antes, e pede: "parem de esconder os fatos". Michael Collins (Independent Ireland) teme que a mediação proteja quem está no topo em vez de mostrar '
-            'a verdade.',
-            'O caso deve dominar o Dáil, que volta a se reunir na terça.'],
-  'citacao': ('Estamos num vácuo de informação.', 'Thomas Byrne, ministro de Estado')},
- {'slug': 'espanha-direita',
+  'url': 'https://www.rte.ie/news/2026/1201/1601233-taoiseach-hse-questions/',
+  'data': '30 de novembro e 1º de dezembro de 2026',
+  'corpo': ["A mediação entre o HSE e a ex-diretora-geral Anne O'Connor começou na segunda, 30 de novembro, mais de uma semana depois da demissão. Os detalhes são confidenciais.",
+            'Nesta terça, o Taoiseach Micheál Martin deve enfrentar mais perguntas no Dáil. Seis dias atrás ele pediu ao conselho do HSE uma explicação completa, e o conselho continua em silêncio.',
+            'Pádraig Rice (Social Democratas), presidente da comissão de Saúde, quer os 11 membros do conselho na audiência de quarta, e não só os quatro que o HSE planejava mandar. Ele diz que as '
+            '"digitais" da ministra estão "por toda parte" na demissão. O presidente do conselho, Ciarán Devane, e o diretor interino, Damian McCallion, estão confirmados. Na quinta, o HSE também '
+            'vai à Comissão de Contas Públicas.',
+            'A especialista em governança Niamh Brennan (UCD) criticou notícias sobre um acordo de confidencialidade: "Acordos de confidencialidade são o oposto da transparência."',
+            'A ministra da Saúde, Jennifer Carroll MacNeill, nega qualquer papel na demissão e deve fazer uma declaração ao Dáil na quarta. Segundo a RTÉ, ela deve sobreviver, com vários ministros a '
+            'apoiando em público. David Cullinane (Sinn Féin): "O público merece a verdade, não mais desculpas."'],
+  'citacao': ('Acordos de confidencialidade são o oposto da transparência.', 'Niamh Brennan, UCD')},
+ {'slug': 'triplo-bloqueio-pressa',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Espanha vira à direita: Feijóo vence e Vox deve entrar no governo',
-  'linha_fina': 'PP e Vox juntos passam bem da maioria de 176 cadeiras. Sánchez reconhece a derrota.',
-  'fonte': 'PBS NewsHour (AP)',
-  'url': 'https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains',
-  'data': '29 de novembro de 2026',
-  'corpo': ['Com 98% dos votos apurados, o conservador PP, de Alberto Núñez Feijóo, e o Vox, de extrema direita, somam bem mais que as 176 cadeiras da maioria absoluta. Cerca de 39 milhões de '
-            'pessoas podiam votar. A habitação foi o tema que dominou a campanha.',
-            'Pedro Sánchez reconheceu a derrota: "Hoje é um dia triste para o nosso país". Ele ligou para Feijóo para dar os parabéns.',
-            'Feijóo disse: "Com uma grande vitória vem uma grande responsabilidade", e prometeu governar "para todos os espanhóis". O líder do Vox, Santiago Abascal, comemorou: "Missão cumprida!"',
-            'Feijóo só vira primeiro-ministro se PP e Vox fecharem uma coalizão, o que é amplamente esperado. O novo parlamento vota no mês que vem. Seria o primeiro governo desde a morte de Franco, '
-            'em 1975, com um partido de extrema direita no poder.',
-            'Ursula von der Leyen e Giorgia Meloni deram os parabéns. Donald Trump disse que o resultado é "uma coisa boa".'],
-  'citacao': ('Hoje é um dia triste para o nosso país.', 'Pedro Sánchez')},
- {'slug': 'data-centers-irlanda',
-  'pagina': 'ambiente',
-  'secao': 'Tecnologia e clima',
-  'titulo': 'Data centers comem quase 40% do corte de emissões que a Irlanda precisa',
-  'linha_fina': 'Investigação da RTÉ: 1,7 milhão de toneladas de CO₂ em 2025, com a Amazon como maior usuária.',
-  'fonte': 'RTÉ Investigates (Joe Galvin)',
-  'url': 'https://www.rte.ie/news/2026/1129/1600799-data-centres-ireland/',
-  'data': '29 de novembro de 2026',
-  'corpo': ['Os data centers da Irlanda emitiram mais de 1,7 milhão de toneladas de CO₂ em 2025, segundo uma análise da RTÉ Investigates. Quase tudo vem da eletricidade da rede.',
-            'Dois novos centros movidos a gás (Echelon e EdgeConnex) somam pelo menos mais 400.000 toneladas por ano. Juntos, isso equivale a quase 40% do corte médio anual que a Irlanda precisa '
-            'fazer até 2030 para cumprir as metas do clima, que é de cerca de 4,4 milhões de toneladas por ano.',
-            'A Amazon responde por pouco mais da metade das emissões estimadas. Os 23 grandes campi (hyperscale) usaram 7,88 TWh em 2025, 14% a mais que em 2024. Segundo a Eirgrid, os data centers '
-            'existentes, a toda capacidade, usariam mais da metade da eletricidade que o país produz hoje.',
-            'Há mais oito projetos planejados, quatro já em obras. Se todos forem adiante, o setor pode chegar a 4,5 a 6 milhões de toneladas por ano.',
-            'A regra nova exige que os novos data centers cubram 80% da demanda com energia renovável adicional, mas dá seis anos para isso, e nesse tempo podem usar fósseis. O governo diz que as '
-            'emissões do país estão no menor nível em 36 anos. O documentário completo passa na RTÉ nesta segunda, 30 de novembro.'],
-  'citacao': ('O impacto dos data centers está anulando os ganhos que temos em outros setores.', 'Hannah Daly, University College Cork')},
- {'slug': 'vinho-solar',
+  'titulo': 'Triplo bloqueio: oposição acusa o governo de atropelar o debate',
+  'linha_fina': 'O governo quer a lei aprovada até o fim do ano. Ainda há 224 emendas na mesa.',
+  'fonte': 'RTÉ (Barry Lenihan)',
+  'url': 'https://www.rte.ie/news/politics/2026/1130/1601227-triple-lock/',
+  'data': '30 de novembro de 2026',
+  'corpo': ['Continuação de uma matéria que você curtiu. Hoje, enviar 12 ou mais militares irlandeses a uma missão de paz no exterior exige aprovação do governo, do Dáil e uma resolução do Conselho '
+            'de Segurança da ONU. A coalizão quer tirar a exigência da ONU.',
+            'A comissão de Defesa está discutindo 224 emendas ao projeto de lei de Defesa de 2026, e o governo quer a lei aprovada até o fim do ano.',
+            'A oposição diz que o governo está tentando encurtar o debate com uma nova agenda do Dáil. Donnchadh Ó Laoghaire (Sinn Féin) chamou isso de "um movimento vergonhoso, arrogante e '
+            'antidemocrático".',
+            'A ministra Helen McEntee responde que há mais de 16 horas de debate nesta fase, com duas sessões nesta semana. Desde maio foram quase 30 horas. Richard Boyd Barrett (People Before '
+            'Profit) acha que a votação final deve ser na quarta, 9 de dezembro.']},
+ {'slug': 'espanha-clima',
   'pagina': 'ambiente',
   'secao': 'Meio ambiente',
-  'titulo': 'Painéis solares sobre as uvas para salvar o Riesling',
-  'linha_fina': 'Na Alemanha, a sombra dos painéis manteve a acidez do vinho. Mas a colheita caiu num ano nublado.',
-  'fonte': 'Euronews (Craig Sauers)',
-  'url': 'https://www.euronews.com/2026/11/29/europes-wines-are-losing-their-zing-could-solar-panels-help-preserve-their-flavour',
-  'data': '29 de novembro de 2026',
-  'corpo': ['Com o calor, as uvas amadurecem rápido demais e o vinho perde o frescor. Pesquisadores da Universidade de Geisenheim, na região do Rheingau, na Alemanha, testaram uma solução: 552 '
-            'painéis solares semitransparentes sobre fileiras de Riesling, instalados em 2022. Eles giram para seguir o sol.',
-            'Em três safras, as uvas na sombra amadureceram mais devagar e mantiveram a acidez. Os painéis também protegeram contra queimadura de sol e podridão cinzenta, e ainda geram eletricidade.',
-            'O preço: em 2024, um ano nublado, as videiras na sombra deram 44% menos uvas. A instalação experimental custou €350.000, e um sistema mais barato está em teste.',
-            'O contexto: a colheita da Borgonha este ano ficou 26% abaixo da média de cinco anos. Desde 1980, as máximas na época de cultivo subiram cerca de 3°C na França e 2°C na Espanha e na '
-            'Itália.'],
-  'citacao': ('Nós definitivamente não temos mais tempo para esperar.', 'Manfred Stoll, Universidade de Geisenheim')},
- {'slug': 'autismo-diversidade',
+  'titulo': 'A virada à direita na Espanha abre nova briga sobre o clima na UE',
+  'linha_fina': 'O PP quer manter as usinas nucleares e rever o plano de clima. PP e Vox somam 184 das 350 cadeiras.',
+  'fonte': 'Euronews (Marta Pacheco)',
+  'url': 'https://www.euronews.com/2026/11/30/spains-shift-to-the-right-opens-new-front-in-eu-climate-battle',
+  'data': '30 de novembro de 2026',
+  'corpo': ['O resultado final: o PP de Feijóo ganhou 132 das 350 cadeiras e o Vox, 52. Juntos têm maioria e encerram oito anos de governo socialista. Feijóo deve virar primeiro-ministro, mas o '
+            'papel do Vox ainda está em negociação.',
+            'No clima e na energia, o PP promete começar a desmontar, nos primeiros 100 dias, o plano de fechar as usinas nucleares até 2035. Também quer acabar com o imposto de 7% sobre a geração '
+            'de eletricidade e rever o Plano Nacional de Energia e Clima, que tem as metas de 2030.',
+            'Feijóo, em abril: "Isso não é ideologia, é tecnologia." Abascal, do Vox, disse que não dá para alimentar a sociedade "só com turbinas eólicas e painéis solares".',
+            'A Espanha continua presa às metas de emissões e ao mercado de carbono da UE. E o efeito imediato pode ser pequeno: Sánchez deve ficar como interino pelo menos até janeiro, então as '
+            'negociações europeias em curso ainda passam pelo governo antigo. Ambientalistas temem prazos mais longos e metas mais fracas.'],
+  'citacao': ('Isso não é ideologia, é tecnologia.', 'Alberto Núñez Feijóo, sobre a energia nuclear')},
+ {'slug': 'amazon-imposto',
+  'pagina': 'ambiente',
+  'secao': 'Tecnologia',
+  'titulo': 'Amazon faturou €10,6 bilhões na Irlanda e pagou menos de €100 milhões de imposto',
+  'linha_fina': 'RTÉ Investigates: a maior dona de data centers do país usa 13% da eletricidade irlandesa.',
+  'fonte': 'RTÉ Investigates (Joe Galvin)',
+  'url': 'https://www.rte.ie/news/investigations-unit/2026/1130/1601198-amazon-paid-less-than-100m-in-irish-tax-in-2025/',
+  'data': '30 de novembro de 2026',
+  'corpo': ['Continuação da matéria de ontem sobre data centers. A Amazon Web Services (AWS), maior operadora de data centers da Irlanda, pagou menos de €100 milhões em impostos no país em 2025. A '
+            'receita das operações irlandesas foi de €10,6 bilhões.',
+            'A base fiscal europeia da Amazon fica em Luxemburgo, onde ela não tem nenhum data center. Para comparar: a Microsoft, segunda maior operadora, pagou €4,9 bilhões de imposto na Irlanda '
+            'em 2025.',
+            'A AWS controla mais da metade da capacidade de data centers do país, e só os centros dela usaram 13% de toda a eletricidade irlandesa em 2025. A Eirgrid prevê que os data centers '
+            'cheguem a 35% do consumo de eletricidade até 2035. A AWS está construindo mais centros perto de Leixlip e Drogheda.',
+            'A Amazon disse à RTÉ que cumpre todas as obrigações fiscais na Irlanda e que imposto se paga sobre lucro, não sobre receita. O setor argumenta que ter data centers mantém aqui o imposto '
+            'sobre propriedade intelectual. O advogado Simon McGarr discorda.'],
+  'citacao': ('A Amazon cumpre todas as suas obrigações fiscais na Irlanda.', 'Amazon, em nota à RTÉ')},
+ {'slug': 'cerebro-computador',
   'pagina': 'mente',
-  'secao': 'Mente e neurodiversidade',
-  'titulo': 'Cérebros autistas são muito mais diversos do que a média mostra',
-  'linha_fina': 'Na média, parecem iguais aos outros. Olhando pessoa por pessoa, as diferenças aparecem.',
-  'fonte': 'ScienceDaily (Society for Neuroscience)',
-  'url': 'https://www.sciencedaily.com/releases/2026/11/261127203622.htm',
-  'data': '28 de novembro de 2026',
-  'corpo': ['Pesquisadores da Universidade de Iowa, liderados por Dorit Kliemann e James Traer, analisaram exames de cérebro de adultos com e sem autismo enquanto assistiam a filmes. O estudo saiu '
-            'no Journal of Neuroscience.',
-            'Na média do grupo, as respostas do cérebro foram parecidas nos dois grupos. Traer disse: "Ficamos surpresos com a semelhança das médias."',
-            'Mas, olhando cada pessoa, as respostas variaram muito mais entre os autistas, em quase todos os sistemas do cérebro. A maior diferença foi na rede que processa informação social.',
-            'A conclusão: comparar só médias de grupo pode esconder quem a pessoa autista realmente é. Os autores sugerem estudar indivíduos ou subgrupos menores. Kliemann: identificar subgrupos '
-            'pode ajudar a entender a condição com mais precisão.',
-            'Limites: a notícia não informa quantas pessoas participaram, e o próximo passo é ligar essas diferenças ao comportamento. Combina com "Learning from Neurodivergent Leaders": cada '
-            'cérebro autista é diferente.'],
-  'citacao': ('Ficamos surpresos com a semelhança das médias.', 'James Traer, Universidade de Iowa')},
+  'secao': 'Mente e ciência',
+  'titulo': 'Um computador feito com neurônios vivos',
+  'linha_fina': 'Em Princeton, dezenas de milhares de células do cérebro cresceram numa malha 3D e aprenderam a reconhecer padrões.',
+  'fonte': 'ScienceDaily (Princeton University)',
+  'url': 'https://www.sciencedaily.com/releases/2026/11/261128193125.htm',
+  'data': '30 de novembro de 2026',
+  'corpo': ['Pesquisadores de Princeton, liderados por Tian-Ming Fu e James Sturm, criaram uma malha 3D de fios e eletrodos microscópicos. Dezenas de milhares de neurônios vivos cresceram dentro '
+            'dela e formaram uma rede, como um pedacinho de cérebro. O estudo saiu na Nature Electronics.',
+            'Com essa malha, a equipe conseguiu observar e estimular a rede com mais precisão do que nas culturas planas usadas antes. A rede foi acompanhada por mais de seis meses.',
+            'Eles treinaram um algoritmo para diferenciar padrões de pulsos elétricos que mudavam no espaço e no tempo, e o sistema acertou nos dois testes.',
+            'Por que isso importa para a IA: Fu diz que o cérebro usa cerca de um milionésimo da energia da IA atual para tarefas parecidas. "O verdadeiro gargalo da IA no futuro próximo é a '
+            'energia", disse ele.',
+            'Cuidado: as tarefas ainda são simples, e a comparação de energia é uma estimativa dele, não uma medição. O aparelho foi feito primeiro para estudar o cérebro, e pode ter usos médicos no '
+            'futuro.'],
+  'citacao': ('O verdadeiro gargalo da IA no futuro próximo é a energia.', 'Tian-Ming Fu, Princeton')},
  {'slug': 'xtool-c1-adesivos',
   'pagina': 'mente',
   'secao': 'Crafts e máquinas',
