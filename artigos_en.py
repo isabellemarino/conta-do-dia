@@ -1,81 +1,83 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'hse-conselho': {'secao': 'Ireland and Europe',
-                  'titulo': "HSE board says O'Connor did not have the skill set of a CEO",
-                  'linha_fina': 'At the Health Committee, members deny any influence from the minister. The chair apologises for the 7.30am dismissal on Teams.',
-                  'data': '2 December 2026',
-                  'corpo': ["A follow-up to the HSE story. The HSE board told the Health Committee that former CEO Anne O'Connor did not have the skill set for the role. Members rejected claims that "
-                            'Health Minister Jennifer Carroll MacNeill influenced the decision.',
-                            "Outgoing chair Ciarán Devane apologised for the manner of the dismissal, done at 7.30am on a Teams call, and said it was a mistake. The HSE settled with O'Connor, "
-                            'including compensation of €764,268. Devane resigned on Tuesday.',
-                            'Board member Tim Hynes described a gap in CEO-level skills. Yvonne Traynor cited a recruitment embargo.',
-                            'The accounts differ: O\'Connor says she was not told her job was at risk until 21 November. The board says she was told in October that her position was "in jeopardy".',
-                            'Devane: "The board acknowledges that the manner of the termination of her employment was unfair, and it apologises to her for that."'],
-                  'citacao': ('The board acknowledges that the manner of the termination of her employment was unfair, and it apologises to her for that.', 'Ciarán Devane, HSE board chair')},
- 'hse-dail': {'secao': 'Ireland and Europe',
-              'titulo': 'In the Dáil, McDonald accuses the HSE board of covering itself',
-              'linha_fina': 'The Taoiseach disagrees. The committee will call the minister next Thursday.',
-              'data': '2 December 2026',
-              'corpo': ['Mary Lou McDonald (Sinn Féin) told the Dáil she had "never seen a more obvious example of blatant arse-covering in a committee room". She said the chair\'s performance '
-                        'suggested the minister was involved in the sacking.',
-                        'Taoiseach Micheál Martin disagreed: four board members said the decision was independent, without instruction from the minister.',
-                        'Ivana Bacik (Labour) said the board\'s account did not pass the "sniff test". Health Committee chair Pádraig Rice said the board rushed the process.',
-                        'The committee will invite Minister Carroll MacNeill and Health Secretary General Derek Tierney next Thursday.']},
- 'hse-pac': {'secao': 'Ireland and Europe',
-             'titulo': 'HSE board declines the Public Accounts Committee',
-             'linha_fina': "No board member will attend Thursday's hearing. The Health Secretary General will.",
-             'data': '2 December 2026',
-             'corpo': ['Derek Tierney, Secretary General of the Department of Health, goes before the Public Accounts Committee (PAC) on Thursday 3 December. The HSE board will not send anyone, '
-                       'citing "short notice".',
-                       'Committee chair John Brady called this "unacceptable". HSE executives will attend, including Cork University Hospital CEO Jennifer Kearney.',
-                       'Legal documents from O\'Connor allege the minister wanted Tierney in the top HSE job. Carroll MacNeill called this "conjecture and inference" in the Dáil.']},
- 'ue-carbono': {'secao': 'Ireland and Europe',
-                'titulo': "EU court limits Brussels' authority over industrial carbon allowances",
-                'linha_fina': 'The Commission overstepped its powers in naming German chemical plants, the Court of Justice rules.',
-                'data': '2 December 2026',
-                'corpo': ['The EU Court of Justice ruled on 2 December that the European Commission went beyond its powers when it identified German chemical plants as exceeding EU emissions '
-                          'benchmarks. Ineos and Dow brought the case, and the court annulled the decision on their installations.',
-                          'Plants above the benchmarks risk losing 20% of their free allowances unless they submit a climate-neutrality plan.',
-                          'The court said the Commission can set common benchmarks and rules, but cannot decide alone which factories exceed them unless EU law explicitly gives it that power.',
-                          'A Commission spokesperson said it would study the judgment in detail.']},
- 'madeira-espaco': {'secao': 'Environment',
-                    'titulo': 'Wooden satellites? Swiss scientists test wood in space',
-                    'linha_fina': 'Four samples will spend six months outside the International Space Station.',
-                    'data': '2 December 2026',
-                    'corpo': ['Four samples of treated Swiss wood were launched on 29 November and will spend six months on a test board outside the International Space Station. They are "densified" '
-                              'wood, compressed with a patented process by Swiss Wood Solutions, an ETH Zurich spin-out.',
-                              'The problem: satellites that re-enter and burn up leave aluminium oxide in the upper atmosphere. The article estimates about 5,480 tonnes of aluminium burned up in '
-                              '2025. About 17,000 satellites are active now, possibly 100,000 in the coming decades.',
-                              'Researchers say wood parts can be as rigid as 6061 aluminium alloy while weighing 30-40% less. The idea is that wood burns up less harmfully.',
-                              'The samples return next summer for checks on weight, strength and stiffness. Deborah Müller (ETH Zurich): "The idea is that you can take the local tree of your garden, '
-                              'and you actually can create a satellite out of it."'],
-                    'citacao': ('The idea is that you can take the local tree of your garden, and you actually can create a satellite out of it.', 'Deborah Müller, ETH Zürich')},
- 'dados-ia-confianca': {'secao': 'Technology',
-                        'titulo': "Europeans don't trust Big Tech with their data, and Ireland is the most sceptical",
-                        'linha_fina': 'A six-country survey arrives as the EU weighs looser AI rules.',
-                        'data': '2 December 2026',
-                        'corpo': ['A YouGov survey commissioned by the campaign group People vs Big Tech asked about 1,000 adults in each of six countries (France, Germany, Italy, Ireland, Spain and '
-                                  'Poland) between 11 and 18 November.',
-                                  'More than half do not trust companies such as Meta, Google, Microsoft and OpenAI to protect their personal data when developing AI. Between 73% and 87% oppose AI '
-                                  'training on their photos, posts, voice recordings or location history without being asked first.',
-                                  'Ireland was the most sceptical and Italy the least (43% of Italians trust tech firms with their data).',
-                                  'The context: the Commission\'s "Digital Omnibus" would count AI development as a "legitimate interest" under the GDPR, so consent would not be needed first. MEPs '
-                                  'are expected to vote on the text next year.',
-                                  'Ava Lee of People vs Big Tech calls it "handing Big Tech the keys to Europeans\' personal data in the name of AI".']},
- 'ultraprocessados-cerebro': {'secao': 'Mind and science',
-                              'titulo': "Ultra-processed foods may change the brain's response in two weeks",
-                              'linha_fina': 'In 18 to 21 year olds, the area that evaluates rewards responded less after the diet.',
-                              'data': '2 December 2026',
-                              'corpo': ['A Virginia Tech study in the journal Obesity followed 22 adults aged 18 to 25. Each did two two-week diets in random order: one with 81% of calories from '
-                                        'ultra-processed foods and one with none. Nutrients were matched.',
-                                        "Before and after each diet, functional MRI scans measured the brain's response to a milkshake.",
-                                        'In 18 to 21 year olds, activity in the orbitofrontal cortex, which evaluates rewards, fell after the ultra-processed diet and rose on the diet without them. '
-                                        'Adults aged 22 to 25 showed no significant change.',
-                                        'A caution: the group was small, only seven participants were 21 or younger, and the age analysis was exploratory. The brain changes did not track how much '
-                                        'people ate, and it is not known whether they last or what causes them.',
-                                        'Brenda Davy, one of the authors: "Dietary habits are established early in life and typically persist into adulthood."'],
-                              'citacao': ('Dietary habits are established early in life and typically persist into adulthood.', 'Brenda M. Davy, Virginia Tech')},
+EN = {'cuh-ministra': {'secao': 'Ireland and Europe',
+                  'titulo': 'Cork hospital chief says she felt "threatened" by the Health Minister',
+                  'linha_fina': "CUH's Jennifer Kearney told the Public Accounts Committee about a September conversation. The Social Democrats will table a no-confidence motion.",
+                  'data': '3 December 2026',
+                  'corpo': ['Cork news in the HSE row. Jennifer Kearney, CEO of Cork University Hospital (CUH), told the Public Accounts Committee (PAC) she felt "threatened" by Health Minister '
+                            'Jennifer Carroll MacNeill in a September conversation about high vacancy rates.',
+                            'Kearney said the minister warned she would be "isolated" if she did not get on board with other HSE managers.',
+                            'Tánaiste Simon Harris said the minister had a different understanding of the conversation, wants to apologise and keeps his full confidence. When PAC chair John Brady '
+                            'asked whether there had been a misunderstanding, Kearney rejected that: "No, and I find that highly disrespectful."',
+                            'In a statement, Carroll MacNeill said it was "never her intention" to make Kearney feel threatened and that she would reach out to her.',
+                            "Social Democrats deputy leader Cian O'Callaghan announced a motion of no confidence in the minister, for next week."],
+                  'citacao': ('No, and I find that highly disrespectful.', "Jennifer Kearney, CUH CEO, on Harris's account")},
+ 'hse-acordo-pac': {'secao': 'Ireland and Europe',
+                    'titulo': 'Department took legal advice on the €764K settlement',
+                    'linha_fina': "At the PAC, Secretary General Derek Tierney explains the deal with Anne O'Connor.",
+                    'data': '3 December 2026',
+                    'corpo': ['Derek Tierney, Secretary General of the Department of Health, was questioned at the Public Accounts Committee about the €764,268 settlement with former HSE CEO Anne '
+                              "O'Connor.",
+                              'He said the department took legal advice on the merits and risks, and that the settlement needed political consent, including from the Department of Public '
+                              'Expenditure. The HSE faced threatened High Court proceedings and a possible injunction.',
+                              'Tierney said €764,000 was the full amount, that he did not know the total legal costs, and that he was not aware of a reported €100,000 offer for O\'Connor to "go '
+                              'quietly".',
+                              'The row is in its 11th day. PAC chair John Brady called the absence of the HSE board chair "completely unacceptable".']},
+ 'stryker-cork': {'secao': 'Ireland and Europe',
+                  'titulo': "Stryker to face trial in Cork over a worker's death",
+                  'linha_fina': 'John Murphy, 41, died after an explosion at the Carrigtwohill plant in 2023.',
+                  'data': '3 December 2026',
+                  'corpo': ['US medical devices company Stryker has been sent for trial at Cork Circuit Criminal Court, whose next sitting is on 9 February. It faces seven health and safety charges.',
+                            'John Murphy, 41, from Watergrasshill, was working on the roof of the Stryker plant in Anngrove, Carrigtwohill, when an explosion happened on 18 April 2023. He was a '
+                            'contractor employed by Apleona. He had third-degree burns to 75% of his body and died on 9 June 2023.',
+                            'The DPP directed that Stryker be charged. The defence sought a final adjournment because it is still finding an expert witness. No plea has been indicated.',
+                            'Stryker employs around 5,000 people at eight Irish sites, six of them in Cork.']},
+ 'exercicio-memoria': {'secao': 'Mind and science',
+                       'titulo': '20 minutes of exercise triggers brain waves linked to memory',
+                       'linha_fina': 'With electrodes in the brain, researchers saw more "ripples" in the hippocampus after cycling.',
+                       'data': '3 December 2026',
+                       'corpo': ['University of Iowa researchers recorded brain activity in 14 patients with epilepsy, aged 17 to 50, before and after 20 minutes of cycling at a comfortable pace. '
+                                 'The study was published in Brain Communications.',
+                                 'With implanted electrodes, they saw that exercise increased "ripples": brief, fast waves that start in the hippocampus, a memory centre, and interact with cortical '
+                                 'areas involved in learning and recall.',
+                                 'Before, this link had only been seen in mice and rats. This is the first time it has been observed directly in people after exercise.',
+                                 'A caution: all participants had epilepsy, and it is not yet known whether more ripples mean better memory. The team wants to test that.',
+                                 'Michelle Voss, corresponding author: "The patterns we see after exercise closely match what\'s been observed in healthy adults."'],
+                       'citacao': ("The patterns we see after exercise closely match what's been observed in healthy adults.", 'Michelle Voss, University of Iowa')},
+ 'ue-orcamento': {'secao': 'Ireland and Europe',
+                  'titulo': "Meloni to von der Leyen: the EU's 2028-2034 budget must be more balanced",
+                  'linha_fina': "Italy won't pay more without a fair return in EU funds.",
+                  'data': '4 December 2026',
+                  'corpo': ['Italian Prime Minister Giorgia Meloni told Ursula von der Leyen that Italy will not pay more into the EU budget without a fair return through European funds. They met '
+                            'for over an hour in Rome to discuss the 2028-2034 long-term budget.',
+                            "Council President António Costa's proposal of 21 November cuts the Commission's initial figure by about 10%, to around €1.781 trillion. Italian government sources say "
+                            "the revised version worsens Italy's balance by more than €20 billion.",
+                            'The Commission also proposes a further €45 billion for Ukraine by the end of 2027: €13.3 billion for its budget and €31.7 billion for its defence industry.',
+                            'The next step is the European Council on 17 and 18 December.']},
+ 'franca-calor': {'secao': 'Environment',
+                  'titulo': 'France logs its hottest year on record in 2026',
+                  'linha_fina': 'Fires, heatwaves, nearly 8,000 excess deaths and nuclear reactors shut down.',
+                  'data': '3 December 2026',
+                  'corpo': ['France recorded its hottest year on record in 2026. The average temperature was 15C, 3.3C above pre-industrial times, according to Météo-France.',
+                            'Some 100,000 hectares of forest burned, equal to 140,000 football fields. Ecological Transition Minister Monique Barbut called it a "sad historic record".',
+                            'The heat caused nearly 8,000 excess deaths, according to provisional figures. Some nuclear reactors were shut or reduced to avoid discharging hot water into overheated '
+                            'rivers, and thousands of schools closed. Western France also flooded after record rain in February.',
+                            'Globally, November was more than 2C above pre-industrial levels for the first time, according to Copernicus data analysed by AFP. A strengthened adaptation plan comes '
+                            'next week.',
+                            'Virginie Schwarz of Météo-France: "We can already say that 2026 is an exceptional year and one that foreshadows the future."'],
+                  'citacao': ('We can already say that 2026 is an exceptional year and one that foreshadows the future.', 'Virginie Schwarz, Météo-France')},
+ 'criptografia-quantica': {'secao': 'Technology',
+                           'titulo': 'Big Tech calls for post-quantum cryptography "as soon as possible"',
+                           'linha_fina': 'Eight companies back the US, worried about attacks using ever more capable AI.',
+                           'data': '3 December 2026',
+                           'corpo': ['Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement backing a US government effort to speed up the move to '
+                                     'post-quantum cryptography, which resists quantum computers.',
+                                     'The statement supports NIST standards and urges organisations to migrate "as soon as possible". The reason: increasingly capable AI models could threaten '
+                                     'critical systems in technology, communications, finance, energy and healthcare.',
+                                     'The same day, CISA, the National Cyber Director and the NSA said current models do not pose an "immediate and widespread threat to cryptography", but that the '
+                                     'pace of AI means government and industry must work together.',
+                                     'Why it matters: passwords, banking and messages all rely on cryptography. Switching everything takes years, hence the call for speed.']},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
