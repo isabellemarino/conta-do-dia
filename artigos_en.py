@@ -1,85 +1,77 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'cuh-renuncia': {'secao': 'Ireland and Europe',
-                  'titulo': 'Cork hospital row "not a resigning matter", says Fianna Fáil minister',
-                  'linha_fina': "The opposition reacts. A CUH consultant says the minister's position is not tenable.",
-                  'data': '5 December 2026',
-                  'corpo': ["A follow-up to the Cork University Hospital story. Minister of State Charlie McConalogue (Fianna Fáil) told RTÉ's Saturday programme that the dispute between CUH CEO "
-                            'Jennifer Kearney and Health Minister Jennifer Carroll MacNeill is not a resigning matter. He said it was "appropriate" for the minister to apologise.',
-                            'Louise O\'Reilly (Sinn Féin) called his remark "frankly outrageous": "This is not a matter of perception."',
-                            'Liam Quaide (Social Democrats) called an apology a "patronising charade" and said the two versions of the conversation are irreconcilable.',
-                            "John Macfarlane, a CUH consultant, said he does not think the minister's position is tenable."],
-                  'citacao': ('This is not a matter of perception.', "Louise O'Reilly, Sinn Féin")},
- 'aluguel-galway': {'secao': 'Ireland and Europe',
-                    'titulo': 'New rent rules: more homes, but even higher prices',
-                    'linha_fina': 'In Galway and Castlebar, supply has risen since March, and so have rents.',
-                    'data': '5 December 2026',
-                    'corpo': ['An RTÉ analysis of the new rent rules, in force since 1 March. Nine months ago, fewer than 60 rental properties were listed on daft.ie around Galway city. Now there '
-                              'are 90.',
-                              'But prices have gone up. According to Fergal Leonard of DNG, a two-bed apartment in Galway asks €2,400 to €2,500. In Castlebar, the same type went from about €1,100 to '
-                              '€1,200-€1,300.',
-                              'Student union president Seán de Búrca says students are still struggling to find accommodation.',
-                              'Ann-Marie O\'Reilly of Threshold: "I think it will be a while before we see the benefits."']},
- 'trimara-cork': {'secao': 'Ireland and Europe',
-                  'titulo': 'Capsized trimaran recovered off the Cork coast',
-                  'linha_fina': "French sailor Francis Joyon's boat reached Castletownbere after a month adrift.",
-                  'data': '5 December 2026',
-                  'corpo': ['Cork news. The 60-foot racing trimaran Océans was towed into Castletownbere and righted by crane.',
-                            'It capsized on 2 November during the Route du Rhum solo transatlantic race. Its owner, French sailor Francis Joyon, spent over eight hours inside the upturned boat '
-                            'before the Irish Coast Guard and a passing cargo ship rescued him.',
-                            'The boat drifted along the Irish coast until it was spotted this week, about 30 miles off the southwest. Joyon, 70, built the boat in 1994 and plans to repair it and '
-                            'sail it back to France.',
-                            'Sean Harrington of Atlantic Towage and Marine: "It all went to plan really, the recovery went very smoothly."']},
- 'homo-erectus-floresta': {'secao': 'Mind and science',
-                           'titulo': "Homo erectus lived in rainforest, where scientists thought it couldn't",
-                           'linha_fina': 'Teeth from caves in southern China show the species survived until about 184,000 years ago.',
-                           'data': '4 December 2026',
-                           'corpo': ['Human evolution. Researchers from Australia, China and Europe report in two Nature papers that Homo erectus lived in dense tropical forest in southern China '
-                                     'between 324,000 and 184,000 years ago. The co-leads are Kira Westaway (Macquarie University) and Renaud Joannes-Boyau (Southern Cross University).',
-                                     'The evidence is eight fossilised human teeth and thousands of other fossils from the Baxian and Naxian caves in Guangxi province. Five independent dating '
-                                     'methods were used. They are the youngest reliably dated Homo erectus remains in mainland China.',
-                                     'Chemistry of the human and animal teeth points to a rainforest ecosystem. Strontium signals suggest some individuals moved over large areas in childhood, '
-                                     'possibly as far as northern Vietnam.',
-                                     'A caution: it all rests on eight teeth and two caves, and the movement part is a hypothesis. The authors suggest southern China may have been a refuge for the '
-                                     'last Homo erectus.',
-                                     'Kira Westaway: "This has huge implications for the timeline of Homo erectus as we attempt to understand the causes of its extinction."'],
-                           'citacao': ('This has huge implications for the timeline of Homo erectus.', 'Kira Westaway, Macquarie University')},
- 'ucrania-crimes': {'secao': 'Ireland and Europe',
-                    'titulo': 'EU says recent Russian attacks could be war crimes',
-                    'linha_fina': 'An attack with 123 drones and 25 missiles killed four people in Ukraine.',
-                    'data': '5 December 2026',
-                    'corpo': ['EU foreign policy chief Kaja Kallas said on Saturday that Russia\'s recent attacks on civilian targets in Ukraine were "indiscriminate and deliberate". Drones and '
-                              'missiles hit residential areas, shopping centres and public infrastructure.',
-                              'President Volodymyr Zelenskyy said a "massive attack" with 123 drones and 25 missiles killed four people. All cruise missiles and most drones were shot down, but '
-                              'ballistic missiles are harder to stop, and he renewed his call for air defence.',
-                              'In Zaporizhzhia, a drone struck near a Christmas tree and injured five people, including two children. With winter, Russia has stepped up attacks on energy, bridges '
-                              'and infrastructure.',
-                              'Ukraine is investigating more than 200,000 alleged international crimes by Russia, and 18 EU countries are investigating too. Kallas: "These actions could amount to '
-                              'war crimes."'],
-                    'citacao': ('These actions could amount to war crimes.', 'Kaja Kallas, EU foreign policy chief')},
- 'rede-apagoes': {'secao': 'Environment',
-                  'titulo': "Clean energy could raise blackout risk in Europe, but there's a €2.5bn fix",
-                  'linha_fina': 'A study shows that late in the transition, one failing line can trigger a domino effect.',
-                  'data': '5 December 2026',
-                  'corpo': ['A study in the journal Joule says moving Europe\'s power grid to wind and solar could increase blackouts, because one failing transmission line can trigger a "domino '
-                            'effect".',
-                            "Dirk Witthaut's team at Forschungszentrum Jülich in Germany simulated billions of failures, from today's CO2 levels down to zero emissions. Risk rose sharply in the "
-                            'final stages of the transition. New bottlenecks could appear around the North Sea as wind grows.',
-                            'The fix: invest €1.1 billion to €2.5 billion a year, about 2% more than today. That could go to batteries and stabilising equipment (about €1.1bn) or more transmission '
-                            'lines (about €2.5bn). Europe already spends around €300 billion a year on its power system.',
-                            'A caution: the study does not cover blackouts caused by control systems or voltage problems. Witthaut: "We should not just talk about where the power comes from."'],
-                  'citacao': ('We should not just talk about where the power comes from.', 'Dirk Witthaut, Forschungszentrum Jülich')},
- 'spacex-europa': {'secao': 'Technology',
-                   'titulo': '"SpaceX is a gatekeeper": Europe risks satellites it cannot launch',
-                   'linha_fina': "About 95% of Europe's satellites go up on SpaceX rockets.",
-                   'data': '5 December 2026',
-                   'corpo': ["Grzegorz Brona, CEO of Polish satellite maker Creotech, says Europe depends too much on SpaceX, which carries about 95% of the continent's satellites into orbit.",
-                             'The Falcon 9 is expected to retire in 2029, and Brona says SpaceX has indicated it will no longer serve European constellations. Analysts expect a shortfall of 100 to '
-                             '150 launches through 2030.',
-                             'In 2025 Europe made eight orbital launches; SpaceX made 170, about half of all launches worldwide. Companies are looking at Isar Aerospace, MaiaSpace, Japan and South '
-                             'Korea.',
-                             'Brona: "We should have our own access to space."']},
+EN = {'ministra-consultores': {'secao': 'Ireland and Europe',
+                          'titulo': 'Consultants\' group says a doctor "burst into tears" after meeting the minister',
+                          'linha_fina': 'The no-confidence motion is expected on Tuesday. The Government says it has the votes.',
+                          'data': '6 December 2026',
+                          'corpo': ["A follow-up to the Health Minister story. Jim Daly, CEO of the Irish Hospital Consultants Association (IHCA), told RTÉ's This Week that Prof Gabrielle Colleran "
+                                    '"burst into tears" after an informal meeting with Minister Jennifer Carroll MacNeill in March 2025.',
+                                    'Daly said Department of Health officials often "apologise for the behaviour" of the minister after meetings. He says "there is an issue around the minister\'s '
+                                    'ability to listen".',
+                                    'David Cullinane (Sinn Féin) said her credibility is "in tatters". Sinéad Gibney (Social Democrats) said the CUH chief\'s account is "not an isolated incident".',
+                                    'Agriculture Minister Martin Heydon said the Government has "the numbers" to defeat the no-confidence motion. According to RTÉ, it is likely to be debated in the '
+                                    'Dáil on Tuesday, and the minister goes before the Health Committee on Thursday.'],
+                          'citacao': ("There is an issue around the minister's ability to listen.", 'Jim Daly, IHCA')},
+ 'regra-180-dias': {'secao': 'Ireland and Europe',
+                    'titulo': 'Mother and baby home redress: "no reason" to keep the 180-day rule',
+                    'linha_fina': 'The rule leaves out 24,000 survivors. Only €84m of a forecast €800m has been spent.',
+                    'data': '6 December 2026',
+                    'corpo': ['Liam Herrick, chief commissioner of the Irish Human Rights and Equality Commission (IHREC), said there is "no compelling reason" why the Government cannot change the '
+                              '180-day rule in the Mother and Baby Home Redress Scheme.',
+                              'The rule excludes people who spent less than six months in these institutions. IHREC estimates about 58,000 people were in them, but only 34,000 would qualify. That '
+                              'leaves 24,000 out. Around 7,600 people have applied.',
+                              'In 2021 the Government estimated the cost at €800 million, but only about €84 million has been spent. There are High Court challenges to the rule.',
+                              'Herrick: it is "completely unacceptable that survivors still have to fight for justice going through the court".']},
+ 'esclerose-mielina': {'secao': 'Mind and science',
+                       'titulo': 'New clues to repairing nerve damage in multiple sclerosis',
+                       'linha_fina': 'A study compares two mouse models to find therapies that rebuild myelin.',
+                       'data': '5 December 2026',
+                       'corpo': ['In multiple sclerosis, the body attacks myelin, the coating that protects nerves. Neurobiologist Katrina Adams of the University of Notre Dame and colleagues '
+                                 'compared two models used to study myelin loss and repair in mice. The study was published in Nature Communications.',
+                                 'One model, using cuprizone, causes widespread myelin loss over weeks. The other, using lysophosphatidylcholine, creates a local lesion within days.',
+                                 'With single-cell RNA sequencing, the team mapped gene activity and compared lesions in both models with human MS tissue. The affected cells showed different '
+                                 'patterns in each model.',
+                                 'The aim is to help choose the right model to develop therapies that rebuild myelin, not just suppress the immune system.',
+                                 'A caution: this is preclinical research in mice. It is not yet known whether these differences help or hinder regeneration. Adams: "We need to better understand the '
+                                 'very process of demyelination in order to treat one of the root causes."'],
+                       'citacao': ('We need to better understand the very process of demyelination in order to treat one of the root causes.', 'Katrina Adams, University of Notre Dame')},
+ 'le-pen-roma': {'secao': 'Ireland and Europe',
+                 'titulo': 'Le Pen attacks the "technocratic" EU and backs an Italy-France-Spain alliance',
+                 'linha_fina': "In Rome, at Meloni's party festival, the French candidate got a standing ovation.",
+                 'data': '6 December 2026',
+                 'corpo': ["Marine Le Pen, leader of the Rassemblement National and a 2027 French presidential candidate, spoke on Sunday at Atreju, the annual festival of Giorgia Meloni's Brothers "
+                           'of Italy party in Rome.',
+                           'She attacked Brussels, the green transition and irregular migration, and said the EU must recover "the spirit of the Italian Renaissance". Earlier she had lunch with '
+                           'Matteo Salvini of the Lega and a private meeting with Meloni.',
+                           'According to the article, a possible right-wing alliance at European level is being considered, to break the EPP and S&D arrangement.',
+                           'Deputy PM Antonio Tajani said that if the French choose Le Pen, the vote "has to be respected", but he hopes she will drop her anti-EU and anti-NATO positions. Le Pen: '
+                           '"Technocratic Europe is shrinking."'],
+                 'citacao': ('Technocratic Europe is shrinking.', 'Marine Le Pen, in Rome')},
+ 'milao-arroz': {'secao': 'Environment',
+                 'titulo': 'The Milan pensioners who heat their homes with rice waste and sunlight',
+                 'linha_fina': 'A request for a rooftop garden became a €15m green renovation.',
+                 'data': '6 December 2026',
+                 'corpo': ['In Milan\'s Barona neighbourhood, four ageing public housing towers got a green renovation. It began when about 40 women, "Le Sciure", asked for a rooftop community '
+                           'garden. Tina Monaco, 76, has lived there since 1982.',
+                           "The garden grew into a €15 million renovation, funded partly by Italy's Superbonus and Milan's public housing agency, Aler. Work ran from October 2023 to 2024.",
+                           'Ricehouse made exterior insulation panels from rice husks and straw, and rooftop solar panels power lighting and lifts. All 187 homes stay warm in winter and cool in '
+                           'summer. The energy rating rose from G to A.',
+                           'Monaco estimates savings of up to €500 per apartment; firm figures come in 2027. Lucia Giannattasio of the residents\' committee: "Living in a house made with rice makes '
+                           'you feel better about yourself."'],
+                 'citacao': ('Living in a house made with rice makes you feel better about yourself.', "Lucia Giannattasio, residents' committee")},
+ 'jogos-adolescentes': {'secao': 'Technology',
+                        'titulo': 'Where European teenagers play the most video games',
+                        'linha_fina': 'OECD report: in the UK, a third of 15-year-olds game for over three hours a day.',
+                        'data': '6 December 2026',
+                        'corpo': ['According to a new OECD report, in 2025, 81% of 15-year-olds in OECD countries played video games on a typical weekday. The OECD calls more than three hours on a '
+                                  'weekday intensive gaming.',
+                                  'The average is 26.2%. In Europe, the UK leads with 33.5%, followed by Sweden (33.0%), Lithuania (32.6%) and Slovakia (32.2%). Spain is lowest at 17.2%. Among boys, '
+                                  '36% game intensively, against 18.4% of girls.',
+                                  'Maths, reading and science scores stay flat with moderate play and fall after about an hour a day. At seven hours, they are about 60 points lower. But this is '
+                                  'correlation, not proof of cause.',
+                                  'The report warns about loot boxes and in-game purchases: "Children may be especially at risk of financial harm when game developers use techniques drawn directly '
+                                  'from gambling."']},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',

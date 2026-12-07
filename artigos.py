@@ -2,67 +2,55 @@
 # Campos: slug, pagina (âncora da página do jornal), secao, titulo, linha_fina,
 # fonte (nome), url, data, corpo (lista de parágrafos), citacao (opcional: (texto, autor)).
 
-EDICAO = "2026-12-06"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
+EDICAO = "2026-12-07"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
 
-ARTIGOS = [{'slug': 'cuh-renuncia',
+ARTIGOS = [{'slug': 'ministra-consultores',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Caso do hospital de Cork "não é motivo para renúncia", diz ministro do Fianna Fáil',
-  'linha_fina': 'A oposição reage. Um médico do CUH acha que a posição da ministra não se sustenta.',
+  'titulo': 'Associação de médicos diz que uma consultora "caiu no choro" depois de reunião com a ministra',
+  'linha_fina': 'A moção de desconfiança deve ser debatida na terça. O governo diz que tem os votos.',
   'fonte': 'RTÉ',
-  'url': 'https://www.rte.ie/news/2026/1205/1601815-cork-university-hospital-hse/',
-  'data': '5 de dezembro de 2026',
-  'corpo': ['Continuação do caso do Cork University Hospital. O ministro de Estado Charlie McConalogue (Fianna Fáil) disse no programa de sábado da RTÉ que a disputa entre a diretora do CUH, '
-            'Jennifer Kearney, e a ministra da Saúde, Jennifer Carroll MacNeill, não é motivo para renúncia. Para ele, foi "apropriado" a ministra pedir desculpas.',
-            'Louise O\'Reilly (Sinn Féin) chamou a fala de "francamente absurda": "Isso não é uma questão de percepção."',
-            'Liam Quaide (Social Democratas) chamou o pedido de desculpas de "teatro paternalista" e disse que as duas versões da conversa não se conciliam.',
-            'John Macfarlane, médico do CUH, disse que não acha que a posição da ministra se sustenta.'],
-  'citacao': ('Isso não é uma questão de percepção.', "Louise O'Reilly, Sinn Féin")},
- {'slug': 'aluguel-galway',
+  'url': 'https://www.rte.ie/news/2026/1206/1601873-jennifer-carroll-macneill/',
+  'data': '6 de dezembro de 2026',
+  'corpo': ['Continuação do caso da ministra da Saúde. Jim Daly, diretor da Irish Hospital Consultants Association (IHCA), disse no programa This Week da RTÉ que a professora Gabrielle Colleran '
+            '"caiu no choro" depois de uma reunião informal com a ministra Jennifer Carroll MacNeill, em março de 2025.',
+            'Segundo Daly, funcionários do Departamento de Saúde muitas vezes "pedem desculpas pelo comportamento" da ministra depois das reuniões. Ele diz que há "um problema na capacidade da '
+            'ministra de ouvir".',
+            'David Cullinane (Sinn Féin) disse que a credibilidade dela está "em frangalhos". Sinéad Gibney (Social Democratas) disse que o relato da diretora do CUH "não é um caso isolado".',
+            'O ministro da Agricultura, Martin Heydon, disse que o governo tem "os números" para vencer a moção de desconfiança. Segundo a RTÉ, ela deve ser debatida no Dáil na terça, e a ministra '
+            'vai à comissão de Saúde na quinta.'],
+  'citacao': ('Há um problema na capacidade da ministra de ouvir.', 'Jim Daly, IHCA')},
+ {'slug': 'regra-180-dias',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Novas regras de aluguel: mais casas, mas preços ainda mais altos',
-  'linha_fina': 'Em Galway e Castlebar, a oferta subiu desde março, e os aluguéis também.',
-  'fonte': 'RTÉ (Pat McGrath)',
-  'url': 'https://www.rte.ie/news/analysis-and-comment/2026/1205/1601749-rent-regulations-galway/',
-  'data': '5 de dezembro de 2026',
-  'corpo': ['Uma análise da RTÉ sobre as novas regras de aluguel, em vigor desde 1º de março. Há nove meses, havia menos de 60 imóveis para alugar no daft.ie perto da cidade de Galway. Agora há 90.',
-            'Mas os preços subiram. Segundo Fergal Leonard, da DNG, um apartamento de dois quartos em Galway pede de €2.400 a €2.500. Em Castlebar, o mesmo tipo passou de uns €1.100 para €1.200 a '
-            '€1.300.',
-            'O presidente do sindicato de estudantes, Seán de Búrca, diz que os estudantes ainda têm dificuldade para achar onde morar.',
-            'Ann-Marie O\'Reilly, da Threshold: "Acho que vai demorar até vermos os benefícios."']},
- {'slug': 'trimara-cork',
-  'pagina': 'irlanda',
-  'secao': 'Irlanda e Europa',
-  'titulo': 'Trimarã que virou no Atlântico é resgatado na costa de Cork',
-  'linha_fina': 'O barco do velejador francês Francis Joyon chegou a Castletownbere depois de um mês à deriva.',
-  'fonte': 'RTÉ (Barry Gallagher)',
-  'url': 'https://www.rte.ie/news/regional/2026/1205/1601813-capsized-trimaran-recovery/',
-  'data': '5 de dezembro de 2026',
-  'corpo': ['Notícia de Cork. O trimarã de corrida Océans, de 60 pés, foi rebocado até Castletownbere e desvirado com um guindaste.',
-            'Ele virou em 2 de novembro, durante a Route du Rhum, uma regata solo pelo Atlântico. O dono, o velejador francês Francis Joyon, passou mais de oito horas dentro do barco virado até ser '
-            'resgatado pela Guarda Costeira irlandesa e por um navio de carga.',
-            'O barco ficou à deriva pela costa irlandesa até ser visto nesta semana, a uns 30 milhas do sudoeste. Joyon, de 70 anos, construiu o barco em 1994 e quer consertá-lo e levá-lo de volta à '
-            'França.',
-            'Sean Harrington, da Atlantic Towage and Marine: "Tudo saiu como planejado, o resgate foi muito tranquilo."']},
- {'slug': 'homo-erectus-floresta',
+  'titulo': 'Indenização das casas de mães e bebês: "nenhum motivo" para manter a regra dos 180 dias',
+  'linha_fina': 'A regra deixa de fora 24 mil sobreviventes. Só €84 milhões dos €800 milhões previstos foram gastos.',
+  'fonte': 'RTÉ (Eithne Dodd)',
+  'url': 'https://www.rte.ie/news/2026/1206/1601878-180-day-rule-redress-scheme/',
+  'data': '6 de dezembro de 2026',
+  'corpo': ['Liam Herrick, comissário-chefe da Comissão Irlandesa de Direitos Humanos e Igualdade (IHREC), disse que não há "nenhum motivo convincente" para o governo não mudar a regra dos 180 dias '
+            'no programa de indenização das casas de mães e bebês.',
+            'A regra exclui quem ficou menos de seis meses nessas instituições. Segundo a IHREC, cerca de 58 mil pessoas passaram por elas, mas só 34 mil teriam direito. Ficam de fora 24 mil. Cerca '
+            'de 7.600 pessoas pediram a indenização.',
+            'Em 2021, o governo estimou o custo em €800 milhões, mas só uns €84 milhões foram gastos. Há processos no Tribunal Superior contra a regra.',
+            'Herrick: é "completamente inaceitável que os sobreviventes ainda tenham que lutar por justiça nos tribunais".']},
+ {'slug': 'esclerose-mielina',
   'pagina': 'mente',
   'secao': 'Mente e ciência',
-  'titulo': 'Homo erectus viveu na floresta tropical, onde se achava que não conseguia',
-  'linha_fina': 'Dentes de cavernas no sul da China mostram que a espécie sobreviveu até uns 184 mil anos atrás.',
-  'fonte': 'ScienceDaily (Macquarie University)',
-  'url': 'https://www.sciencedaily.com/releases/2026/12/261201200721.htm',
-  'data': '4 de dezembro de 2026',
-  'corpo': ['Evolução humana. Pesquisadores da Austrália, China e Europa contam, em dois artigos na Nature, que o Homo erectus viveu em floresta tropical densa no sul da China entre 324 mil e 184 '
-            'mil anos atrás. As co-líderes são Kira Westaway (Macquarie University) e Renaud Joannes-Boyau (Southern Cross University).',
-            'As provas são oito dentes humanos fossilizados e milhares de outros fósseis das cavernas de Baxian e Naxian, na província de Guangxi. Cinco métodos de datação independentes foram '
-            'usados. São os registros mais recentes e bem datados de Homo erectus na China continental.',
-            'A química dos dentes humanos e de animais aponta para um ambiente de floresta tropical. Sinais de estrôncio sugerem que alguns indivíduos se deslocaram por grandes áreas na infância, '
-            'talvez até o norte do Vietnã.',
-            'Cuidado: tudo vem de oito dentes e de duas cavernas, e a parte sobre deslocamento é uma hipótese. Os autores sugerem que o sul da China pode ter sido um refúgio para os últimos Homo '
-            'erectus.',
-            'Kira Westaway: "Isso tem grandes implicações para a linha do tempo do Homo erectus, enquanto tentamos entender por que ele foi extinto."'],
-  'citacao': ('Isso tem grandes implicações para a linha do tempo do Homo erectus.', 'Kira Westaway, Macquarie University')},
+  'titulo': 'Novas pistas para reparar os nervos na esclerose múltipla',
+  'linha_fina': 'Estudo compara dois modelos em camundongos para achar terapias que reconstruam a mielina.',
+  'fonte': 'ScienceDaily (University of Notre Dame)',
+  'url': 'https://www.sciencedaily.com/releases/2026/11/261129014732.htm',
+  'data': '5 de dezembro de 2026',
+  'corpo': ['Na esclerose múltipla, o corpo ataca a mielina, a capa que protege os nervos. A neurobióloga Katrina Adams, da University of Notre Dame, e sua equipe compararam dois modelos usados para '
+            'estudar a perda e a recuperação da mielina em camundongos. O estudo saiu na Nature Communications.',
+            'Um modelo, com cuprizona, causa perda ampla de mielina ao longo de semanas. O outro, com lisofosfatidilcolina, cria uma lesão local em poucos dias.',
+            'Com sequenciamento de RNA célula por célula, a equipe mapeou a atividade dos genes e comparou as lesões dos dois modelos com tecido humano de esclerose múltipla. As células afetadas '
+            'mostraram padrões diferentes em cada modelo.',
+            'A ideia é ajudar a escolher o modelo certo para criar terapias que reconstruam a mielina, e não só freiem o sistema imune.',
+            'Cuidado: é pesquisa pré-clínica, em camundongos. Ainda não se sabe se essas diferenças ajudam ou atrapalham a regeneração. Adams: "Precisamos entender melhor o próprio processo de perda '
+            'de mielina para tratar uma das causas de raiz."'],
+  'citacao': ('Precisamos entender melhor o próprio processo de perda de mielina para tratar uma das causas de raiz.', 'Katrina Adams, University of Notre Dame')},
  {'slug': 'xtool-c1-adesivos',
   'pagina': 'mente',
   'secao': 'Crafts e máquinas',
@@ -76,47 +64,51 @@ ARTIGOS = [{'slug': 'cuh-renuncia',
             'sozinha; use pressão de pelo menos 220.',
             'Para corte só do adesivo (kiss-cut), ponha um retângulo de fundo com 0 mm de margem.',
             'Aviso: a máquina foi enviada para análise e o post tem links de afiliado.']},
- {'slug': 'ucrania-crimes',
+ {'slug': 'le-pen-roma',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'UE diz que ataques recentes da Rússia podem ser crimes de guerra',
-  'linha_fina': 'Um ataque com 123 drones e 25 mísseis matou quatro pessoas na Ucrânia.',
-  'fonte': 'Euronews (Greta Ruffino e AFP)',
-  'url': 'https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine',
-  'data': '5 de dezembro de 2026',
-  'corpo': ['A chefe da diplomacia da UE, Kaja Kallas, disse no sábado que os ataques recentes da Rússia contra alvos civis na Ucrânia foram "indiscriminados e deliberados". Drones e mísseis '
-            'atingiram áreas residenciais, shoppings e infraestrutura pública.',
-            'O presidente Volodymyr Zelenskyy disse que um "ataque massivo" com 123 drones e 25 mísseis matou quatro pessoas. Todos os mísseis de cruzeiro e a maioria dos drones foram derrubados, '
-            'mas os mísseis balísticos são mais difíceis, e ele voltou a pedir defesa aérea.',
-            'Em Zaporizhzhia, um drone caiu perto de uma árvore de Natal e feriu cinco pessoas, incluindo duas crianças. Com o inverno, a Rússia aumentou os ataques a energia, pontes e '
-            'infraestrutura.',
-            'A Ucrânia investiga mais de 200 mil supostos crimes internacionais da Rússia, e 18 países da UE também investigam. Kallas: "Essas ações podem ser crimes de guerra."'],
-  'citacao': ('Essas ações podem ser crimes de guerra.', 'Kaja Kallas, chefe da diplomacia da UE')},
- {'slug': 'rede-apagoes',
+  'titulo': 'Le Pen ataca a UE "tecnocrática" e propõe aliança com Itália e Espanha',
+  'linha_fina': 'Em Roma, no festival do partido de Meloni, a candidata francesa foi aplaudida de pé.',
+  'fonte': 'Euronews (Gabriele Barbati)',
+  'url': 'https://www.euronews.com/2026/12/06/le-pen-attacks-technocratic-eu-and-promotes-italy-france-and-spain-alliance',
+  'data': '6 de dezembro de 2026',
+  'corpo': ['Marine Le Pen, líder do Rassemblement National e candidata à presidência da França em 2027, falou no domingo no Atreju, o festival anual do partido Irmãos de Itália, de Giorgia Meloni, '
+            'em Roma.',
+            'Ela atacou Bruxelas, a transição verde e a imigração irregular, e disse que a UE precisa recuperar "o espírito do Renascimento italiano". Antes, almoçou com Matteo Salvini, da Lega, e '
+            'teve uma reunião privada com Meloni.',
+            'Segundo a matéria, está em estudo uma possível aliança da direita no nível europeu para romper o arranjo entre o PPE e os socialistas.',
+            'O vice-primeiro-ministro Antonio Tajani disse que, se os franceses escolherem Le Pen, o voto "tem que ser respeitado", mas espera que ela abandone as posições contra a UE e a OTAN. Le '
+            'Pen: "A Europa tecnocrática está encolhendo."'],
+  'citacao': ('A Europa tecnocrática está encolhendo.', 'Marine Le Pen, em Roma')},
+ {'slug': 'milao-arroz',
   'pagina': 'ambiente',
   'secao': 'Meio ambiente',
-  'titulo': 'Energia limpa pode aumentar apagões na Europa, mas há solução de €2,5 bilhões',
-  'linha_fina': 'Estudo mostra que, no fim da transição, uma linha com falha pode causar um efeito dominó.',
-  'fonte': 'Euronews (Liam Gilliver)',
-  'url': 'https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackout-risks-but-theres-a-25bn-solution',
-  'data': '5 de dezembro de 2026',
-  'corpo': ['Um estudo na revista Joule diz que levar a rede elétrica europeia para eólica e solar pode aumentar os apagões, porque uma linha de transmissão com falha pode causar um "efeito dominó".',
-            'A equipe de Dirk Witthaut, do Forschungszentrum Jülich, na Alemanha, simulou bilhões de falhas, do nível de CO2 atual até emissão zero. O risco subiu muito nas últimas etapas da '
-            'transição. Novos gargalos podem surgir no Mar do Norte, com mais eólicas.',
-            'A solução: investir de €1,1 bilhão a €2,5 bilhões por ano, cerca de 2% a mais do que já se gasta. Pode ser em baterias e equipamentos de estabilização (uns €1,1 bi) ou em mais linhas de '
-            'transmissão (uns €2,5 bi). A Europa já gasta cerca de €300 bilhões por ano no sistema elétrico.',
-            'Cuidado: o estudo não considera apagões causados por sistemas de controle ou problemas de tensão. Witthaut: "Não devemos falar só de onde vem a energia."'],
-  'citacao': ('Não devemos falar só de onde vem a energia.', 'Dirk Witthaut, Forschungszentrum Jülich')},
- {'slug': 'spacex-europa',
+  'titulo': 'As aposentadas de Milão que aquecem as casas com casca de arroz e sol',
+  'linha_fina': 'Um pedido de horta no telhado virou uma reforma verde de €15 milhões.',
+  'fonte': 'Euronews (Craig Sauers)',
+  'url': 'https://www.euronews.com/2026/12/06/a-15m-green-renovation-meet-the-milan-pensioners-who-heat-their-homes-with-rice-waste-and-',
+  'data': '6 de dezembro de 2026',
+  'corpo': ['No bairro de Barona, em Milão, quatro torres antigas de habitação pública passaram por uma reforma verde. Tudo começou quando cerca de 40 mulheres, as "Le Sciure", pediram uma horta '
+            'comunitária no telhado. Tina Monaco, 76 anos, mora lá desde 1982.',
+            'A horta virou uma reforma de €15 milhões, paga em parte pelo Superbonus italiano e pela agência de habitação de Milão, a Aler. A obra foi de outubro de 2023 a 2024.',
+            'A empresa Ricehouse fez painéis de isolamento externo com casca e palha de arroz, e painéis solares no telhado alimentam a luz e os elevadores. As 187 casas ficam quentes no inverno e '
+            'frescas no verão. A classificação energética subiu de G para A.',
+            'Monaco estima uma economia de até €500 por apartamento; os números certos saem em 2027. Lucia Giannattasio, do comitê dos moradores: "Morar numa casa feita de arroz faz você se sentir '
+            'melhor consigo mesma."'],
+  'citacao': ('Morar numa casa feita de arroz faz você se sentir melhor consigo mesma.', 'Lucia Giannattasio, comitê dos moradores')},
+ {'slug': 'jogos-adolescentes',
   'pagina': 'ambiente',
   'secao': 'Tecnologia',
-  'titulo': '"A SpaceX é quem controla a porta": Europa pode ficar com satélites sem foguete',
-  'linha_fina': 'Cerca de 95% dos satélites europeus sobem em foguetes da SpaceX.',
-  'fonte': 'Euronews (Jonathan Benton)',
-  'url': 'https://www.euronews.com/2026/12/05/spacex-is-a-gatekeeper-europe-risks-being-left-with-satellites-it-cannot-launch-warns-indu',
-  'data': '5 de dezembro de 2026',
-  'corpo': ['Grzegorz Brona, presidente da fabricante polonesa de satélites Creotech, diz que a Europa depende demais da SpaceX, que leva cerca de 95% dos satélites do continente para a órbita.',
-            'O foguete Falcon 9 deve se aposentar em 2029, e Brona diz que a SpaceX indicou que não vai mais atender constelações europeias. Analistas preveem uma falta de 100 a 150 lançamentos até '
-            '2030.',
-            'Em 2025 a Europa fez oito lançamentos orbitais; a SpaceX fez 170, cerca de metade de todos do mundo. As empresas olham para a Isar Aerospace, a MaiaSpace, o Japão e a Coreia do Sul.',
-            'Brona: "Deveríamos ter o nosso próprio acesso ao espaço."']}]
+  'titulo': 'Onde os adolescentes europeus mais jogam videogame',
+  'linha_fina': 'Relatório da OCDE: no Reino Unido, um terço dos jovens de 15 anos joga mais de três horas por dia.',
+  'fonte': 'Euronews (Servet Yanatma)',
+  'url': 'https://www.euronews.com/2026/12/06/in-which-european-countries-do-teenagers-spend-the-most-time-playing-video-games',
+  'data': '6 de dezembro de 2026',
+  'corpo': ['Segundo um novo relatório da OCDE, em 2025, 81% dos jovens de 15 anos nos países da OCDE jogaram videogame num dia de semana normal. A OCDE chama de jogo intenso mais de três horas por '
+            'dia de semana.',
+            'A média é 26,2%. Na Europa, o Reino Unido lidera com 33,5%, seguido da Suécia (33,0%), Lituânia (32,6%) e Eslováquia (32,2%). A Espanha tem a menor taxa, 17,2%. Entre os meninos, 36% '
+            'jogam intensamente, contra 18,4% das meninas.',
+            'As notas em matemática, leitura e ciências ficam estáveis com jogo moderado e caem depois de cerca de uma hora por dia. Com sete horas, ficam uns 60 pontos abaixo. Mas é correlação, não '
+            'prova de causa.',
+            'O relatório alerta para caixas de recompensa e compras no jogo: "As crianças podem correr risco especial de dano financeiro quando os jogos usam técnicas tiradas diretamente das '
+            'apostas."']}]
