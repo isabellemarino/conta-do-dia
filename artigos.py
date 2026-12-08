@@ -2,38 +2,39 @@
 # Campos: slug, pagina (âncora da página do jornal), secao, titulo, linha_fina,
 # fonte (nome), url, data, corpo (lista de parágrafos), citacao (opcional: (texto, autor)).
 
-EDICAO = "2026-12-07"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
+EDICAO = "2026-12-08"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
 
-ARTIGOS = [{'slug': 'ministra-consultores',
+ARTIGOS = [{'slug': 'ministra-votacao',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Associação de médicos diz que uma consultora "caiu no choro" depois de reunião com a ministra',
-  'linha_fina': 'A moção de desconfiança deve ser debatida na terça. O governo diz que tem os votos.',
-  'fonte': 'RTÉ',
-  'url': 'https://www.rte.ie/news/2026/1206/1601873-jennifer-carroll-macneill/',
-  'data': '6 de dezembro de 2026',
-  'corpo': ['Continuação do caso da ministra da Saúde. Jim Daly, diretor da Irish Hospital Consultants Association (IHCA), disse no programa This Week da RTÉ que a professora Gabrielle Colleran '
-            '"caiu no choro" depois de uma reunião informal com a ministra Jennifer Carroll MacNeill, em março de 2025.',
-            'Segundo Daly, funcionários do Departamento de Saúde muitas vezes "pedem desculpas pelo comportamento" da ministra depois das reuniões. Ele diz que há "um problema na capacidade da '
-            'ministra de ouvir".',
-            'David Cullinane (Sinn Féin) disse que a credibilidade dela está "em frangalhos". Sinéad Gibney (Social Democratas) disse que o relato da diretora do CUH "não é um caso isolado".',
-            'O ministro da Agricultura, Martin Heydon, disse que o governo tem "os números" para vencer a moção de desconfiança. Segundo a RTÉ, ela deve ser debatida no Dáil na terça, e a ministra '
-            'vai à comissão de Saúde na quinta.'],
-  'citacao': ('Há um problema na capacidade da ministra de ouvir.', 'Jim Daly, IHCA')},
- {'slug': 'regra-180-dias',
+  'titulo': 'Ministra da Saúde enfrenta a moção de desconfiança hoje, e deve vencer',
+  'linha_fina': 'O governo deve ter 92 votos contra 79. Surgiu uma nova acusação, sobre uma lista de tratamento.',
+  'fonte': 'RTÉ (Mícheál Lehane e Sandra Hurley)',
+  'url': 'https://www.rte.ie/news/2026/1208/1602076-health-minister-vote/',
+  'data': '7 e 8 de dezembro de 2026',
+  'corpo': ['Continuação do caso da ministra da Saúde. Jennifer Carroll MacNeill enfrenta nesta terça, no Dáil, a moção de desconfiança. O debate começa logo depois das 14h, e o Sinn Féin criticou o '
+            'cancelamento das perguntas aos líderes para abrir espaço.',
+            'Segundo a RTÉ, depois de uma longa reunião, os líderes do governo decidiram apoiá-la. A coalizão deve ter 92 votos contra 79 da oposição, mas há desconforto entre alguns deputados do '
+            "Fianna Fáil. Os ministros Darragh O'Brien, Dara Calleary e Norma Foley já declararam apoio.",
+            'No fim de semana surgiu uma nova acusação: a ministra teria contatado um hospital para recolocar uma pessoa numa lista de tratamento. A assessoria diz que ela não comenta casos de '
+            'pacientes, e que políticos costumam pedir informações sobre tratamentos. A ministra nega ter procurado o ex-diretor do HSE sobre isso.',
+            'O ex-diretor do HSE Bernard Gloster disse: "Eu recebia com frequência pedidos sobre dúvidas ou preocupações que as pessoas tinham com o seu tratamento." A oposição diz que ela deve ser '
+            'demitida.'],
+  'citacao': ('Eu recebia com frequência pedidos sobre dúvidas ou preocupações que as pessoas tinham com o seu tratamento.', 'Bernard Gloster, ex-diretor do HSE')},
+ {'slug': 'vsac-voluntarios',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Indenização das casas de mães e bebês: "nenhum motivo" para manter a regra dos 180 dias',
-  'linha_fina': 'A regra deixa de fora 24 mil sobreviventes. Só €84 milhões dos €800 milhões previstos foram gastos.',
-  'fonte': 'RTÉ (Eithne Dodd)',
-  'url': 'https://www.rte.ie/news/2026/1206/1601878-180-day-rule-redress-scheme/',
-  'data': '6 de dezembro de 2026',
-  'corpo': ['Liam Herrick, comissário-chefe da Comissão Irlandesa de Direitos Humanos e Igualdade (IHREC), disse que não há "nenhum motivo convincente" para o governo não mudar a regra dos 180 dias '
-            'no programa de indenização das casas de mães e bebês.',
-            'A regra exclui quem ficou menos de seis meses nessas instituições. Segundo a IHREC, cerca de 58 mil pessoas passaram por elas, mas só 34 mil teriam direito. Ficam de fora 24 mil. Cerca '
-            'de 7.600 pessoas pediram a indenização.',
-            'Em 2021, o governo estimou o custo em €800 milhões, mas só uns €84 milhões foram gastos. Há processos no Tribunal Superior contra a regra.',
-            'Herrick: é "completamente inaceitável que os sobreviventes ainda tenham que lutar por justiça nos tribunais".']},
+  'titulo': 'Apoio a vítimas nos tribunais procura voluntários, inclusive em Cork',
+  'linha_fina': 'A procura subiu para quase 4 mil pessoas em 2025. Não precisa ter formação em direito.',
+  'fonte': "RTÉ (Marc O'Driscoll)",
+  'url': 'https://www.rte.ie/news/2026/1207/1601912-victim-support-courts/',
+  'data': '7 de dezembro de 2026',
+  'corpo': ['A Victim Support at Court (V-SAC), uma instituição de caridade, acompanha vítimas e testemunhas nos tribunais. Ela atendeu 3.917 pessoas em 2025, contra 3.123 no ano anterior e 2.717 em '
+            '2023.',
+            'A V-SAC procura voluntários em Waterford, Cork, Mayo, Galway e Leitrim. Os voluntários dão três dias por semana durante um julgamento e não precisam de formação em direito ou '
+            'psicologia. O trabalho inclui visitas antes do julgamento e acompanhamento na sala.',
+            'A entidade recebeu quase €581 mil do Departamento de Justiça no ano passado. Uma ex-vítima chamou os voluntários de "anjos na terra".',
+            'Niamh Lambert, gerente regional: "Estamos procurando voluntários em Waterford, Cork, Mayo, Galway e Leitrim."']},
  {'slug': 'esclerose-mielina',
   'pagina': 'mente',
   'secao': 'Mente e ciência',
@@ -64,51 +65,51 @@ ARTIGOS = [{'slug': 'ministra-consultores',
             'sozinha; use pressão de pelo menos 220.',
             'Para corte só do adesivo (kiss-cut), ponha um retângulo de fundo com 0 mm de margem.',
             'Aviso: a máquina foi enviada para análise e o post tem links de afiliado.']},
- {'slug': 'le-pen-roma',
+ {'slug': 'hungria-estado-direito',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Le Pen ataca a UE "tecnocrática" e propõe aliança com Itália e Espanha',
-  'linha_fina': 'Em Roma, no festival do partido de Meloni, a candidata francesa foi aplaudida de pé.',
-  'fonte': 'Euronews (Gabriele Barbati)',
-  'url': 'https://www.euronews.com/2026/12/06/le-pen-attacks-technocratic-eu-and-promotes-italy-france-and-spain-alliance',
-  'data': '6 de dezembro de 2026',
-  'corpo': ['Marine Le Pen, líder do Rassemblement National e candidata à presidência da França em 2027, falou no domingo no Atreju, o festival anual do partido Irmãos de Itália, de Giorgia Meloni, '
-            'em Roma.',
-            'Ela atacou Bruxelas, a transição verde e a imigração irregular, e disse que a UE precisa recuperar "o espírito do Renascimento italiano". Antes, almoçou com Matteo Salvini, da Lega, e '
-            'teve uma reunião privada com Meloni.',
-            'Segundo a matéria, está em estudo uma possível aliança da direita no nível europeu para romper o arranjo entre o PPE e os socialistas.',
-            'O vice-primeiro-ministro Antonio Tajani disse que, se os franceses escolherem Le Pen, o voto "tem que ser respeitado", mas espera que ela abandone as posições contra a UE e a OTAN. Le '
-            'Pen: "A Europa tecnocrática está encolhendo."'],
-  'citacao': ('A Europa tecnocrática está encolhendo.', 'Marine Le Pen, em Roma')},
- {'slug': 'milao-arroz',
+  'titulo': 'Socialistas freiam o pedido da Hungria para encerrar o processo do Artigo 7',
+  'linha_fina': 'O PPE quer acabar com a fiscalização do Estado de direito; a decisão sai na quarta.',
+  'fonte': 'Euronews (Vincenzo Genovese e Sandor Zsiros)',
+  'url': 'https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny',
+  'data': '7 de dezembro de 2026',
+  'corpo': ['Em 2018, o Parlamento Europeu abriu contra a Hungria o processo do Artigo 7, que fiscaliza o Estado de direito. Agora o PPE quer encerrá-lo, mas os eurodeputados socialistas (S&D) '
+            'resistem.',
+            'Para os socialistas, o primeiro-ministro Péter Magyar, no cargo desde abril, ainda não fez o suficiente para desfazer os retrocessos da era Viktor Orbán. Fontes do Parlamento ligam a '
+            'mudança de posição às negociações da metade do mandato, incluindo a reeleição de Roberta Metsola.',
+            'A Conferência dos Presidentes decide na quarta sobre a resolução. Os Patriotas pela Europa pedem o fim imediato e sem condições.',
+            'O jurista Tamás Lattmann diz que não existe regra para encerrar o processo, e que só o Conselho pode fazê-lo. O eurodeputado Krzysztof Smiszek (S&D) diz que "o Parlamento deve respeitar '
+            'os procedimentos ao avaliar a evolução".'],
+  'citacao': ('O Parlamento deve respeitar os procedimentos ao avaliar a evolução.', 'Krzysztof Smiszek, eurodeputado do S&D')},
+ {'slug': 'noruega-artico',
   'pagina': 'ambiente',
   'secao': 'Meio ambiente',
-  'titulo': 'As aposentadas de Milão que aquecem as casas com casca de arroz e sol',
-  'linha_fina': 'Um pedido de horta no telhado virou uma reforma verde de €15 milhões.',
-  'fonte': 'Euronews (Craig Sauers)',
-  'url': 'https://www.euronews.com/2026/12/06/a-15m-green-renovation-meet-the-milan-pensioners-who-heat-their-homes-with-rice-waste-and-',
-  'data': '6 de dezembro de 2026',
-  'corpo': ['No bairro de Barona, em Milão, quatro torres antigas de habitação pública passaram por uma reforma verde. Tudo começou quando cerca de 40 mulheres, as "Le Sciure", pediram uma horta '
-            'comunitária no telhado. Tina Monaco, 76 anos, mora lá desde 1982.',
-            'A horta virou uma reforma de €15 milhões, paga em parte pelo Superbonus italiano e pela agência de habitação de Milão, a Aler. A obra foi de outubro de 2023 a 2024.',
-            'A empresa Ricehouse fez painéis de isolamento externo com casca e palha de arroz, e painéis solares no telhado alimentam a luz e os elevadores. As 187 casas ficam quentes no inverno e '
-            'frescas no verão. A classificação energética subiu de G para A.',
-            'Monaco estima uma economia de até €500 por apartamento; os números certos saem em 2027. Lucia Giannattasio, do comitê dos moradores: "Morar numa casa feita de arroz faz você se sentir '
-            'melhor consigo mesma."'],
-  'citacao': ('Morar numa casa feita de arroz faz você se sentir melhor consigo mesma.', 'Lucia Giannattasio, comitê dos moradores')},
- {'slug': 'jogos-adolescentes',
+  'titulo': 'Noruega amplia a proibição de petróleo no Ártico, num acordo de orçamento',
+  'linha_fina': 'Os Verdes dizem que é a maior redução de áreas abertas ao petróleo; a indústria ficou furiosa.',
+  'fonte': 'Euronews (Gavin Blackburn)',
+  'url': 'https://www.euronews.com/2026/12/07/norway-expands-barents-sea-drilling-zone-ban-as-part-of-budget-compromise',
+  'data': '7 de dezembro de 2026',
+  'corpo': ['A Noruega vai ampliar a proibição de exploração de petróleo e gás no Ártico, levando o limite no mar de Barents mais para o sul. A medida faz parte de um acordo de orçamento anunciado '
+            'na segunda, horas antes do prazo do orçamento de 2027, e vale até 2029.',
+            'O acordo evita uma crise para o governo trabalhista minoritário de Jonas Gahr Støre, que depende de outros quatro partidos. Os Verdes tinham recusado um acordo anterior, de 25 de '
+            'novembro, porque cortes no imposto do diesel poderiam aumentar as emissões de CO2.',
+            'Agora o partido diz que conseguiu a maior redução de sempre nas áreas abertas ao petróleo. O projeto Wisting, da Equinor, não é afetado.',
+            'A Offshore Norge, que representa as petrolíferas, ficou muito desapontada, porque essas áreas já tinham sido abertas pelo Parlamento. A Noruega é o maior produtor de petróleo e gás da '
+            'Europa, sem contar a Rússia.'],
+  'citacao': ('Isto é simplesmente irresponsável.', 'Hildegunn Blindheim, Offshore Norge')},
+ {'slug': 'google-ia-europa',
   'pagina': 'ambiente',
   'secao': 'Tecnologia',
-  'titulo': 'Onde os adolescentes europeus mais jogam videogame',
-  'linha_fina': 'Relatório da OCDE: no Reino Unido, um terço dos jovens de 15 anos joga mais de três horas por dia.',
-  'fonte': 'Euronews (Servet Yanatma)',
-  'url': 'https://www.euronews.com/2026/12/06/in-which-european-countries-do-teenagers-spend-the-most-time-playing-video-games',
-  'data': '6 de dezembro de 2026',
-  'corpo': ['Segundo um novo relatório da OCDE, em 2025, 81% dos jovens de 15 anos nos países da OCDE jogaram videogame num dia de semana normal. A OCDE chama de jogo intenso mais de três horas por '
-            'dia de semana.',
-            'A média é 26,2%. Na Europa, o Reino Unido lidera com 33,5%, seguido da Suécia (33,0%), Lituânia (32,6%) e Eslováquia (32,2%). A Espanha tem a menor taxa, 17,2%. Entre os meninos, 36% '
-            'jogam intensamente, contra 18,4% das meninas.',
-            'As notas em matemática, leitura e ciências ficam estáveis com jogo moderado e caem depois de cerca de uma hora por dia. Com sete horas, ficam uns 60 pontos abaixo. Mas é correlação, não '
-            'prova de causa.',
-            'O relatório alerta para caixas de recompensa e compras no jogo: "As crianças podem correr risco especial de dano financeiro quando os jogos usam técnicas tiradas diretamente das '
-            'apostas."']}]
+  'titulo': 'Chefe do Google na Europa: a IA vale €1,2 trilhão, mas as regras atrapalham',
+  'linha_fina': 'Debbie Weinstein diz que só cerca de 5% da capacidade de computação do mundo está na Europa.',
+  'fonte': 'Euronews (Hannah Brown e Angela Barnes)',
+  'url': 'https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech',
+  'data': '7 de dezembro de 2026',
+  'corpo': ['No programa The Big Question, da Euronews, Debbie Weinstein, presidente do Google para Europa, Oriente Médio e África, estima o potencial econômico da IA na Europa em €1,2 trilhão, o '
+            'tamanho da indústria automobilística do bloco.',
+            'Ela diz que a Europa precisa investir em IA, e que a regulação da UE torna isso mais difícil. Um exemplo: o AI Overviews do Google só chegou à França em julho de 2026, enquanto EUA e '
+            'Reino Unido o tiveram em 2024.',
+            'O Google tem oito centros de dados na UE. Uma obra na Bélgica foi parada por uma disputa de licença, e a Finlândia mandou pausar outra no outono por preocupações ambientais.',
+            'Segundo Weinstein, só cerca de 5% da capacidade de computação do mundo está na Europa, mas um terço das startups de computação quântica é europeu. É a visão de uma grande empresa '
+            'interessada na regulação.'],
+  'citacao': ('Este momento da IA é a transformação tecnológica mais profunda das nossas vidas.', 'Debbie Weinstein, Google')}]

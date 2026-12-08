@@ -1,28 +1,29 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'ministra-consultores': {'secao': 'Ireland and Europe',
-                          'titulo': 'Consultants\' group says a doctor "burst into tears" after meeting the minister',
-                          'linha_fina': 'The no-confidence motion is expected on Tuesday. The Government says it has the votes.',
-                          'data': '6 December 2026',
-                          'corpo': ["A follow-up to the Health Minister story. Jim Daly, CEO of the Irish Hospital Consultants Association (IHCA), told RTÉ's This Week that Prof Gabrielle Colleran "
-                                    '"burst into tears" after an informal meeting with Minister Jennifer Carroll MacNeill in March 2025.',
-                                    'Daly said Department of Health officials often "apologise for the behaviour" of the minister after meetings. He says "there is an issue around the minister\'s '
-                                    'ability to listen".',
-                                    'David Cullinane (Sinn Féin) said her credibility is "in tatters". Sinéad Gibney (Social Democrats) said the CUH chief\'s account is "not an isolated incident".',
-                                    'Agriculture Minister Martin Heydon said the Government has "the numbers" to defeat the no-confidence motion. According to RTÉ, it is likely to be debated in the '
-                                    'Dáil on Tuesday, and the minister goes before the Health Committee on Thursday.'],
-                          'citacao': ("There is an issue around the minister's ability to listen.", 'Jim Daly, IHCA')},
- 'regra-180-dias': {'secao': 'Ireland and Europe',
-                    'titulo': 'Mother and baby home redress: "no reason" to keep the 180-day rule',
-                    'linha_fina': 'The rule leaves out 24,000 survivors. Only €84m of a forecast €800m has been spent.',
-                    'data': '6 December 2026',
-                    'corpo': ['Liam Herrick, chief commissioner of the Irish Human Rights and Equality Commission (IHREC), said there is "no compelling reason" why the Government cannot change the '
-                              '180-day rule in the Mother and Baby Home Redress Scheme.',
-                              'The rule excludes people who spent less than six months in these institutions. IHREC estimates about 58,000 people were in them, but only 34,000 would qualify. That '
-                              'leaves 24,000 out. Around 7,600 people have applied.',
-                              'In 2021 the Government estimated the cost at €800 million, but only about €84 million has been spent. There are High Court challenges to the rule.',
-                              'Herrick: it is "completely unacceptable that survivors still have to fight for justice going through the court".']},
+EN = {'ministra-votacao': {'secao': 'Ireland and Europe',
+                      'titulo': 'Health Minister faces confidence vote today, and is expected to win',
+                      'linha_fina': 'The Government is expected to have 92 votes to 79. A new claim has emerged about a treatment list.',
+                      'data': '7 and 8 December 2026',
+                      'corpo': ['A follow-up to the Health Minister story. Jennifer Carroll MacNeill faces the confidence motion in the Dáil on Tuesday. The debate starts just after 2pm, and Sinn '
+                                "Féin criticised the dropping of Leaders' Questions to make room.",
+                                "According to RTÉ, after a long meeting, Government leaders agreed to back her. The coalition is expected to have 92 votes against the opposition's 79, but some "
+                                "Fianna Fáil TDs are uneasy. Ministers Darragh O'Brien, Dara Calleary and Norma Foley have declared support.",
+                                'Over the weekend a new claim emerged: the minister allegedly contacted a hospital to have someone reinstated on a treatment list. Her spokesperson says she cannot '
+                                'comment on patient cases, and that representatives often ask for updates on treatment. The minister denies contacting the former HSE chief about it.',
+                                'Former HSE CEO Bernard Gloster said: "I regularly would have received representations about queries or concerns people had regarding their care." The opposition says '
+                                'she must be sacked.'],
+                      'citacao': ('I regularly would have received representations about queries or concerns people had regarding their care.', 'Bernard Gloster, former HSE CEO')},
+ 'vsac-voluntarios': {'secao': 'Ireland and Europe',
+                      'titulo': 'Court victim support seeks volunteers, including in Cork',
+                      'linha_fina': 'Demand rose to almost 4,000 people in 2025. No legal background needed.',
+                      'data': '7 December 2026',
+                      'corpo': ['Victim Support at Court (V-SAC), a charity, accompanies victims and witnesses in court. It supported 3,917 people in 2025, up from 3,123 the year before and 2,717 in '
+                                '2023.',
+                                'V-SAC is seeking volunteers in Waterford, Cork, Mayo, Galway and Leitrim. Volunteers give three days a week during a trial and need no legal or counselling '
+                                'background. The work includes pre-trial visits and courtroom accompaniment.',
+                                'The charity received almost €581,000 from the Department of Justice last year. A former victim called the volunteers "earth angels".',
+                                'Regional manager Niamh Lambert: "We are currently looking for volunteers in Waterford, Cork, Mayo, Galway, and Leitrim."']},
  'esclerose-mielina': {'secao': 'Mind and science',
                        'titulo': 'New clues to repairing nerve damage in multiple sclerosis',
                        'linha_fina': 'A study compares two mouse models to find therapies that rebuild myelin.',
@@ -36,42 +37,43 @@ EN = {'ministra-consultores': {'secao': 'Ireland and Europe',
                                  'A caution: this is preclinical research in mice. It is not yet known whether these differences help or hinder regeneration. Adams: "We need to better understand the '
                                  'very process of demyelination in order to treat one of the root causes."'],
                        'citacao': ('We need to better understand the very process of demyelination in order to treat one of the root causes.', 'Katrina Adams, University of Notre Dame')},
- 'le-pen-roma': {'secao': 'Ireland and Europe',
-                 'titulo': 'Le Pen attacks the "technocratic" EU and backs an Italy-France-Spain alliance',
-                 'linha_fina': "In Rome, at Meloni's party festival, the French candidate got a standing ovation.",
-                 'data': '6 December 2026',
-                 'corpo': ["Marine Le Pen, leader of the Rassemblement National and a 2027 French presidential candidate, spoke on Sunday at Atreju, the annual festival of Giorgia Meloni's Brothers "
-                           'of Italy party in Rome.',
-                           'She attacked Brussels, the green transition and irregular migration, and said the EU must recover "the spirit of the Italian Renaissance". Earlier she had lunch with '
-                           'Matteo Salvini of the Lega and a private meeting with Meloni.',
-                           'According to the article, a possible right-wing alliance at European level is being considered, to break the EPP and S&D arrangement.',
-                           'Deputy PM Antonio Tajani said that if the French choose Le Pen, the vote "has to be respected", but he hopes she will drop her anti-EU and anti-NATO positions. Le Pen: '
-                           '"Technocratic Europe is shrinking."'],
-                 'citacao': ('Technocratic Europe is shrinking.', 'Marine Le Pen, in Rome')},
- 'milao-arroz': {'secao': 'Environment',
-                 'titulo': 'The Milan pensioners who heat their homes with rice waste and sunlight',
-                 'linha_fina': 'A request for a rooftop garden became a €15m green renovation.',
-                 'data': '6 December 2026',
-                 'corpo': ['In Milan\'s Barona neighbourhood, four ageing public housing towers got a green renovation. It began when about 40 women, "Le Sciure", asked for a rooftop community '
-                           'garden. Tina Monaco, 76, has lived there since 1982.',
-                           "The garden grew into a €15 million renovation, funded partly by Italy's Superbonus and Milan's public housing agency, Aler. Work ran from October 2023 to 2024.",
-                           'Ricehouse made exterior insulation panels from rice husks and straw, and rooftop solar panels power lighting and lifts. All 187 homes stay warm in winter and cool in '
-                           'summer. The energy rating rose from G to A.',
-                           'Monaco estimates savings of up to €500 per apartment; firm figures come in 2027. Lucia Giannattasio of the residents\' committee: "Living in a house made with rice makes '
-                           'you feel better about yourself."'],
-                 'citacao': ('Living in a house made with rice makes you feel better about yourself.', "Lucia Giannattasio, residents' committee")},
- 'jogos-adolescentes': {'secao': 'Technology',
-                        'titulo': 'Where European teenagers play the most video games',
-                        'linha_fina': 'OECD report: in the UK, a third of 15-year-olds game for over three hours a day.',
-                        'data': '6 December 2026',
-                        'corpo': ['According to a new OECD report, in 2025, 81% of 15-year-olds in OECD countries played video games on a typical weekday. The OECD calls more than three hours on a '
-                                  'weekday intensive gaming.',
-                                  'The average is 26.2%. In Europe, the UK leads with 33.5%, followed by Sweden (33.0%), Lithuania (32.6%) and Slovakia (32.2%). Spain is lowest at 17.2%. Among boys, '
-                                  '36% game intensively, against 18.4% of girls.',
-                                  'Maths, reading and science scores stay flat with moderate play and fall after about an hour a day. At seven hours, they are about 60 points lower. But this is '
-                                  'correlation, not proof of cause.',
-                                  'The report warns about loot boxes and in-game purchases: "Children may be especially at risk of financial harm when game developers use techniques drawn directly '
-                                  'from gambling."']},
+ 'hungria-estado-direito': {'secao': 'Ireland and Europe',
+                            'titulo': "Socialists put the brakes on Hungary's bid to end Article 7 scrutiny",
+                            'linha_fina': 'The EPP wants to end the rule-of-law procedure; the decision comes on Wednesday.',
+                            'data': '7 December 2026',
+                            'corpo': ['In 2018 the European Parliament launched the Article 7 rule-of-law procedure against Hungary. Now the EPP wants to end it, but Socialist (S&D) MEPs are '
+                                      'resisting.',
+                                      'The Socialists say Prime Minister Péter Magyar, in office since April, has not yet done enough to reverse the Viktor Orbán-era backsliding. Parliament sources '
+                                      "link their harder line to talks over the mid-term reshuffle, including Roberta Metsola's re-election.",
+                                      'The Conference of Presidents decides on the resolution on Wednesday. The Patriots for Europe want an immediate, unconditional end.',
+                                      'Legal expert Tamás Lattmann says there is no provision for ending the procedure, and only the Council can do it. S&D MEP Krzysztof Smiszek says "the Parliament '
+                                      'must respect the procedures when assessing developments".'],
+                            'citacao': ('The Parliament must respect the procedures when assessing developments.', 'Krzysztof Smiszek, S&D MEP')},
+ 'noruega-artico': {'secao': 'Environment',
+                    'titulo': 'Norway widens its Arctic drilling ban in a budget deal',
+                    'linha_fina': 'The Greens call it the biggest cut ever in areas open to oil; the industry is furious.',
+                    'data': '7 December 2026',
+                    'corpo': ['Norway will widen its ban on Arctic oil and gas activity, moving the Barents Sea boundary further south. It is part of a budget compromise announced on Monday, hours '
+                              'before the 2027 budget deadline, and runs until 2029.',
+                              "The deal averts a crisis for Jonas Gahr Støre's minority Labour government, which relies on four other parties. The Greens had refused an earlier deal of 25 November, "
+                              'because diesel tax cuts could raise CO2 emissions.',
+                              "Now the party says it won the biggest reduction ever in areas open to oil activity. Equinor's Wisting project is not affected.",
+                              "Offshore Norge, which represents oil companies, was very disappointed, because parliament had already opened those areas. Norway is Europe's biggest oil and gas "
+                              'producer, excluding Russia.'],
+                    'citacao': ('This is simply irresponsible.', 'Hildegunn Blindheim, Offshore Norge')},
+ 'google-ia-europa': {'secao': 'Technology',
+                      'titulo': "Google's Europe chief: AI is worth €1.2 trillion, but the rules get in the way",
+                      'linha_fina': 'Debbie Weinstein says only about 5% of global compute capacity is in Europe.',
+                      'data': '7 December 2026',
+                      'corpo': ["On Euronews' The Big Question, Debbie Weinstein, Google's president for Europe, the Middle East and Africa, puts AI's economic potential in Europe at €1.2 trillion, "
+                                "the size of the bloc's car industry.",
+                                "She says Europe must invest in AI, and EU regulation makes that harder. One example: Google's AI Overviews reached France only in July 2026, while the US and UK got "
+                                'them in 2024.',
+                                'Google runs eight data centres in the EU. Construction in Belgium was halted over a permit dispute, and Finland ordered a pause on another in the autumn over '
+                                'environmental concerns.',
+                                "Weinstein says only about 5% of global compute is in Europe, but a third of the world's quantum startups are European. This is the view of a big company with a stake "
+                                'in regulation.'],
+                      'citacao': ('This AI moment is the most profound technology transformation of our lifetimes.', 'Debbie Weinstein, Google')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
