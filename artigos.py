@@ -2,56 +2,56 @@
 # Campos: slug, pagina (âncora da página do jornal), secao, titulo, linha_fina,
 # fonte (nome), url, data, corpo (lista de parágrafos), citacao (opcional: (texto, autor)).
 
-EDICAO = "2026-12-08"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
+EDICAO = "2026-12-09"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
 
-ARTIGOS = [{'slug': 'ministra-votacao',
+ARTIGOS = [{'slug': 'ministra-confianca',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Ministra da Saúde enfrenta a moção de desconfiança hoje, e deve vencer',
-  'linha_fina': 'O governo deve ter 92 votos contra 79. Surgiu uma nova acusação, sobre uma lista de tratamento.',
-  'fonte': 'RTÉ (Mícheál Lehane e Sandra Hurley)',
-  'url': 'https://www.rte.ie/news/2026/1208/1602076-health-minister-vote/',
-  'data': '7 e 8 de dezembro de 2026',
-  'corpo': ['Continuação do caso da ministra da Saúde. Jennifer Carroll MacNeill enfrenta nesta terça, no Dáil, a moção de desconfiança. O debate começa logo depois das 14h, e o Sinn Féin criticou o '
-            'cancelamento das perguntas aos líderes para abrir espaço.',
-            'Segundo a RTÉ, depois de uma longa reunião, os líderes do governo decidiram apoiá-la. A coalizão deve ter 92 votos contra 79 da oposição, mas há desconforto entre alguns deputados do '
-            "Fianna Fáil. Os ministros Darragh O'Brien, Dara Calleary e Norma Foley já declararam apoio.",
-            'No fim de semana surgiu uma nova acusação: a ministra teria contatado um hospital para recolocar uma pessoa numa lista de tratamento. A assessoria diz que ela não comenta casos de '
-            'pacientes, e que políticos costumam pedir informações sobre tratamentos. A ministra nega ter procurado o ex-diretor do HSE sobre isso.',
-            'O ex-diretor do HSE Bernard Gloster disse: "Eu recebia com frequência pedidos sobre dúvidas ou preocupações que as pessoas tinham com o seu tratamento." A oposição diz que ela deve ser '
-            'demitida.'],
-  'citacao': ('Eu recebia com frequência pedidos sobre dúvidas ou preocupações que as pessoas tinham com o seu tratamento.', 'Bernard Gloster, ex-diretor do HSE')},
- {'slug': 'vsac-voluntarios',
+  'titulo': 'Ministra da Saúde vence a moção de confiança por 91 a 75',
+  'linha_fina': 'Ela diz que os dados de uma amiga com câncer vazaram de um hospital. O Taoiseach chama o vazamento de "extremamente grave".',
+  'fonte': 'RTÉ (Barry Lenihan e Mícheál Lehane)',
+  'url': 'https://www.rte.ie/news/2026/1208/1602076-ireland-politics/',
+  'data': '8 de dezembro de 2026',
+  'corpo': ['Continuação do caso da ministra da Saúde. Na terça, o Dáil aprovou a moção de confiança em Jennifer Carroll MacNeill por 91 votos a 75.',
+            'O debate girou em torno da acusação de tratamento preferencial para uma amiga de mais de 20 anos, que tem câncer em estágio quatro. A ministra disse que os dados privados da amiga foram '
+            'vazados por uma unidade de saúde sem consentimento, e que não pediu nenhum tratamento especial.',
+            'O Taoiseach Micheál Martin chamou o vazamento de dados de "extremamente grave" e pediu uma abordagem "justa e equilibrada". O Tánaiste Simon Harris disse ter "total confiança" nela. '
+            'Mary Lou McDonald (Sinn Féin) e Ivana Bacik (Labour) votaram contra.',
+            "A sessão foi suspensa por um momento durante a fala do deputado Ken O'Flynn, do Independent Ireland. Segundo a RTÉ, deputados da oposição receberam cartas de advogados sobre a "
+            'divulgação das informações de saúde. Hoje o Taoiseach deve enfrentar mais perguntas, e a RTÉ diz que o vazamento teria saído do Cork University Hospital.'],
+  'citacao': ('Não sou uma pessoa perfeita. Nenhum ministro, nenhum representante público e nenhum líder é.', 'Jennifer Carroll MacNeill, no Dáil')},
+ {'slug': 'professores-salarios',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Apoio a vítimas nos tribunais procura voluntários, inclusive em Cork',
-  'linha_fina': 'A procura subiu para quase 4 mil pessoas em 2025. Não precisa ter formação em direito.',
-  'fonte': "RTÉ (Marc O'Driscoll)",
-  'url': 'https://www.rte.ie/news/2026/1207/1601912-victim-support-courts/',
-  'data': '7 de dezembro de 2026',
-  'corpo': ['A Victim Support at Court (V-SAC), uma instituição de caridade, acompanha vítimas e testemunhas nos tribunais. Ela atendeu 3.917 pessoas em 2025, contra 3.123 no ano anterior e 2.717 em '
-            '2023.',
-            'A V-SAC procura voluntários em Waterford, Cork, Mayo, Galway e Leitrim. Os voluntários dão três dias por semana durante um julgamento e não precisam de formação em direito ou '
-            'psicologia. O trabalho inclui visitas antes do julgamento e acompanhamento na sala.',
-            'A entidade recebeu quase €581 mil do Departamento de Justiça no ano passado. Uma ex-vítima chamou os voluntários de "anjos na terra".',
-            'Niamh Lambert, gerente regional: "Estamos procurando voluntários em Waterford, Cork, Mayo, Galway e Leitrim."']},
- {'slug': 'esclerose-mielina',
+  'titulo': 'Professores do TUI aceitam o acordo salarial do setor público',
+  'linha_fina': 'Aumento de 10,75% até março de 2029; quem ganha menos pode ter até 18,3%.',
+  'fonte': "RTÉ (Brian O'Donovan)",
+  'url': 'https://www.rte.ie/news/2026/1208/1602219-tui-public-sector-pay-deal/',
+  'data': '8 de dezembro de 2026',
+  'corpo': ["Os membros do Teachers' Union of Ireland (TUI) aprovaram o novo acordo salarial do setor público por 71% a 29%. Os professores universitários (IFUT) votaram 89,6% a favor, com "
+            'participação de quase 70%. O Fórsa já tinha aceitado na semana anterior.',
+            'O acordo dá 10,75% de aumento em 2 anos e 9 meses, até março de 2029: 9,75% em aumentos gerais e 1% de negociação local. Quem ganha menos pode receber até 18,3%.',
+            'O limite para as regras de salário baixo sobe de €50 mil para €60 mil. O custo total é de €5,2 bilhões ao longo de cinco orçamentos. Uma segunda greve do setor público foi suspensa no '
+            'mês passado.',
+            'O resultado final de todos os sindicatos sai em 18 de dezembro. Anthony Quinn, presidente do TUI: "Isso é especialmente importante na profissão docente."'],
+  'citacao': ('Isso é especialmente importante na profissão docente.', 'Anthony Quinn, presidente do TUI')},
+ {'slug': 'amigdala-memoria',
   'pagina': 'mente',
   'secao': 'Mente e ciência',
-  'titulo': 'Novas pistas para reparar os nervos na esclerose múltipla',
-  'linha_fina': 'Estudo compara dois modelos em camundongos para achar terapias que reconstruam a mielina.',
-  'fonte': 'ScienceDaily (University of Notre Dame)',
-  'url': 'https://www.sciencedaily.com/releases/2026/11/261129014732.htm',
-  'data': '5 de dezembro de 2026',
-  'corpo': ['Na esclerose múltipla, o corpo ataca a mielina, a capa que protege os nervos. A neurobióloga Katrina Adams, da University of Notre Dame, e sua equipe compararam dois modelos usados para '
-            'estudar a perda e a recuperação da mielina em camundongos. O estudo saiu na Nature Communications.',
-            'Um modelo, com cuprizona, causa perda ampla de mielina ao longo de semanas. O outro, com lisofosfatidilcolina, cria uma lesão local em poucos dias.',
-            'Com sequenciamento de RNA célula por célula, a equipe mapeou a atividade dos genes e comparou as lesões dos dois modelos com tecido humano de esclerose múltipla. As células afetadas '
-            'mostraram padrões diferentes em cada modelo.',
-            'A ideia é ajudar a escolher o modelo certo para criar terapias que reconstruam a mielina, e não só freiem o sistema imune.',
-            'Cuidado: é pesquisa pré-clínica, em camundongos. Ainda não se sabe se essas diferenças ajudam ou atrapalham a regeneração. Adams: "Precisamos entender melhor o próprio processo de perda '
-            'de mielina para tratar uma das causas de raiz."'],
-  'citacao': ('Precisamos entender melhor o próprio processo de perda de mielina para tratar uma das causas de raiz.', 'Katrina Adams, University of Notre Dame')},
+  'titulo': 'O cérebro tem um filtro escondido que decide quais memórias guardar',
+  'linha_fina': 'Estudo com 112 pacientes mostra que a amígdala marca algumas experiências para a memória de longo prazo.',
+  'fonte': 'ScienceDaily (Cedars-Sinai Medical Center)',
+  'url': 'https://www.sciencedaily.com/releases/2026/12/261202080920.htm',
+  'data': '8 de dezembro de 2026',
+  'corpo': ['Pesquisadores do Cedars-Sinai, em Los Angeles, descobriram que a amígdala, uma região do tamanho de uma noz conhecida pelas emoções, funciona como um filtro de memória. Ela marca uma '
+            'pequena parte das experiências do dia a dia para guardar a longo prazo. O estudo saiu na Nature Neuroscience.',
+            'É um estudo em humanos. A equipe registrou neurônios individuais em 112 pacientes que tinham eletrodos implantados para monitorar crises de epilepsia. Eles viram imagens novas e depois '
+            'foram testados no mesmo dia.',
+            'Quando os neurônios respondiam forte à categoria preferida de uma imagem (rostos, animais, paisagens), a pessoa lembrava melhor depois. O resultado se repetiu em dois conjuntos de dados '
+            'dentro do estudo.',
+            'Os autores sugerem que falhas nesse filtro podem contribuir para problemas de memória no Alzheimer e na epilepsia do lobo temporal. Mas tratamentos baseados nisso ainda não existem.',
+            'Ueli Rutishauser, autor principal, diz que a atividade de certos neurônios da amígdala prevê, já na primeira vez que a pessoa vê uma imagem, se ela vai ser lembrada.'],
+  'citacao': ('A atividade de tipos específicos de neurônios na amígdala prevê se a imagem será lembrada.', 'Ueli Rutishauser, Cedars-Sinai')},
  {'slug': 'xtool-c1-adesivos',
   'pagina': 'mente',
   'secao': 'Crafts e máquinas',
@@ -65,51 +65,51 @@ ARTIGOS = [{'slug': 'ministra-votacao',
             'sozinha; use pressão de pelo menos 220.',
             'Para corte só do adesivo (kiss-cut), ponha um retângulo de fundo com 0 mm de margem.',
             'Aviso: a máquina foi enviada para análise e o post tem links de afiliado.']},
- {'slug': 'hungria-estado-direito',
+ {'slug': 'ue-eleicoes',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Socialistas freiam o pedido da Hungria para encerrar o processo do Artigo 7',
-  'linha_fina': 'O PPE quer acabar com a fiscalização do Estado de direito; a decisão sai na quarta.',
-  'fonte': 'Euronews (Vincenzo Genovese e Sandor Zsiros)',
-  'url': 'https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny',
-  'data': '7 de dezembro de 2026',
-  'corpo': ['Em 2018, o Parlamento Europeu abriu contra a Hungria o processo do Artigo 7, que fiscaliza o Estado de direito. Agora o PPE quer encerrá-lo, mas os eurodeputados socialistas (S&D) '
-            'resistem.',
-            'Para os socialistas, o primeiro-ministro Péter Magyar, no cargo desde abril, ainda não fez o suficiente para desfazer os retrocessos da era Viktor Orbán. Fontes do Parlamento ligam a '
-            'mudança de posição às negociações da metade do mandato, incluindo a reeleição de Roberta Metsola.',
-            'A Conferência dos Presidentes decide na quarta sobre a resolução. Os Patriotas pela Europa pedem o fim imediato e sem condições.',
-            'O jurista Tamás Lattmann diz que não existe regra para encerrar o processo, e que só o Conselho pode fazê-lo. O eurodeputado Krzysztof Smiszek (S&D) diz que "o Parlamento deve respeitar '
-            'os procedimentos ao avaliar a evolução".'],
-  'citacao': ('O Parlamento deve respeitar os procedimentos ao avaliar a evolução.', 'Krzysztof Smiszek, eurodeputado do S&D')},
- {'slug': 'noruega-artico',
+  'titulo': 'A UE pode cancelar eleições nos países-membros, como dizem posts virais?',
+  'linha_fina': 'Checagem da Euronews: não há prova de que von der Leyen disse isso, e a lei da UE não permite.',
+  'fonte': 'Euronews Verify (James Thomas e Inês Trindade Pereira)',
+  'url': 'https://www.euronews.com/2026/12/08/can-the-eu-cancel-elections-in-member-states-as-viral-posts-claim',
+  'data': '8 de dezembro de 2026',
+  'corpo': ['Posts virais no X dizem que Ursula von der Leyen, presidente da Comissão Europeia, afirmou que qualquer provocação russa justificaria cancelar eleições na Europa. A Euronews Verify não '
+            'achou nenhuma prova: nenhum vídeo mostra isso e nenhum veículo sério noticiou.',
+            'As fotos dos posts são verdadeiras, mas fora de contexto. Uma busca reversa levou a uma delas ao discurso do Estado da União, em setembro, que falou de desinformação e interferência '
+            'estrangeira, mas não de cancelar eleições.',
+            'Pela lei da UE, os países-membros controlam totalmente as suas eleições e declaram os resultados. A UE pode sancionar um país que mine gravemente a democracia, ou suspender o seu voto '
+            'no Conselho, mas não pode cancelar uma eleição nacional.',
+            'A eleição presidencial da Romênia em 2024 foi anulada pelo Tribunal Constitucional do próprio país, e não por Bruxelas.'],
+  'citacao': ('Vimos repetidamente a desinformação e a interferência estrangeira tentando nos dividir.', 'Ursula von der Leyen, Estado da União, setembro')},
+ {'slug': 'ozonio-antartida',
   'pagina': 'ambiente',
   'secao': 'Meio ambiente',
-  'titulo': 'Noruega amplia a proibição de petróleo no Ártico, num acordo de orçamento',
-  'linha_fina': 'Os Verdes dizem que é a maior redução de áreas abertas ao petróleo; a indústria ficou furiosa.',
-  'fonte': 'Euronews (Gavin Blackburn)',
-  'url': 'https://www.euronews.com/2026/12/07/norway-expands-barents-sea-drilling-zone-ban-as-part-of-budget-compromise',
-  'data': '7 de dezembro de 2026',
-  'corpo': ['A Noruega vai ampliar a proibição de exploração de petróleo e gás no Ártico, levando o limite no mar de Barents mais para o sul. A medida faz parte de um acordo de orçamento anunciado '
-            'na segunda, horas antes do prazo do orçamento de 2027, e vale até 2029.',
-            'O acordo evita uma crise para o governo trabalhista minoritário de Jonas Gahr Støre, que depende de outros quatro partidos. Os Verdes tinham recusado um acordo anterior, de 25 de '
-            'novembro, porque cortes no imposto do diesel poderiam aumentar as emissões de CO2.',
-            'Agora o partido diz que conseguiu a maior redução de sempre nas áreas abertas ao petróleo. O projeto Wisting, da Equinor, não é afetado.',
-            'A Offshore Norge, que representa as petrolíferas, ficou muito desapontada, porque essas áreas já tinham sido abertas pelo Parlamento. A Noruega é o maior produtor de petróleo e gás da '
-            'Europa, sem contar a Rússia.'],
-  'citacao': ('Isto é simplesmente irresponsável.', 'Hildegunn Blindheim, Offshore Norge')},
- {'slug': 'google-ia-europa',
+  'titulo': 'O buraco na camada de ozônio da Antártida, um dos maiores já vistos, se fechou',
+  'linha_fina': 'O tamanho veio do tempo, não de poluentes; os cientistas veem um "sinal encorajador".',
+  'fonte': 'Euronews (Craig Sauers)',
+  'url': 'https://www.euronews.com/2026/12/08/encouraging-sign-antarcticas-near-record-ozone-hole-closes-as-the-polar-vortex-weakens',
+  'data': '8 de dezembro de 2026',
+  'corpo': ['O Copernicus, programa europeu de observação da Terra, confirmou que o buraco de ozônio da Antártida se fechou em 5 de dezembro. No pico, em setembro, ele cobria 27,44 milhões de km², '
+            'quase o dobro da Antártida. Foi o terceiro maior desde 1979, atrás de 2015 e 2000.',
+            'Segundo o Copernicus, o tamanho veio do tempo, não de produtos químicos: um vórtice polar forte manteve o frio até novembro, e o buraco fechou quando o vórtice enfraqueceu. A perda de '
+            'ozônio deste ano ficou perto da média, o que os cientistas leem como sinal de recuperação.',
+            'A NASA diz que o buraco se forma cada vez mais tarde, porque os químicos que destroem o ozônio estão diminuindo. Desde o Protocolo de Montreal, de 1987, 99% das substâncias controladas '
+            'foram eliminadas.',
+            'A Comissão Europeia espera a volta aos níveis de 1980 até 2040 na maior parte do mundo, 2045 no Ártico e 2066 na Antártida.'],
+  'citacao': ('Um sinal encorajador de recuperação contínua, possível graças à ação global coordenada.', 'Laurence Rouil, Copernicus (CAMS)')},
+ {'slug': 'ia-agua',
   'pagina': 'ambiente',
   'secao': 'Tecnologia',
-  'titulo': 'Chefe do Google na Europa: a IA vale €1,2 trilhão, mas as regras atrapalham',
-  'linha_fina': 'Debbie Weinstein diz que só cerca de 5% da capacidade de computação do mundo está na Europa.',
-  'fonte': 'Euronews (Hannah Brown e Angela Barnes)',
-  'url': 'https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech',
-  'data': '7 de dezembro de 2026',
-  'corpo': ['No programa The Big Question, da Euronews, Debbie Weinstein, presidente do Google para Europa, Oriente Médio e África, estima o potencial econômico da IA na Europa em €1,2 trilhão, o '
-            'tamanho da indústria automobilística do bloco.',
-            'Ela diz que a Europa precisa investir em IA, e que a regulação da UE torna isso mais difícil. Um exemplo: o AI Overviews do Google só chegou à França em julho de 2026, enquanto EUA e '
-            'Reino Unido o tiveram em 2024.',
-            'O Google tem oito centros de dados na UE. Uma obra na Bélgica foi parada por uma disputa de licença, e a Finlândia mandou pausar outra no outono por preocupações ambientais.',
-            'Segundo Weinstein, só cerca de 5% da capacidade de computação do mundo está na Europa, mas um terço das startups de computação quântica é europeu. É a visão de uma grande empresa '
-            'interessada na regulação.'],
-  'citacao': ('Este momento da IA é a transformação tecnológica mais profunda das nossas vidas.', 'Debbie Weinstein, Google')}]
+  'titulo': 'A expansão da IA na Europa esbarra na falta de investimento em água',
+  'linha_fina': 'Os centros de dados da UE usaram 76 bilhões de litros de água em 2025, e a UE quer triplicá-los.',
+  'fonte': 'Euronews (Doloresz Katanich)',
+  'url': 'https://www.euronews.com/2026/12/08/europes-ai-buildout-faces-growing-water-infrastructure-investment-gap',
+  'data': '8 de dezembro de 2026',
+  'corpo': ['A UE quer pelo menos triplicar a capacidade dos centros de dados em cinco a sete anos. Segundo a Comissão, eles usaram 76 bilhões de litros de água em 2025, e a UE precisa de mais €23 '
+            'bilhões por ano só para cumprir as leis de água que já existem.',
+            'Na Espanha, os centros de dados usaram em média 0,70 m³ de água por MWh em 2024, contra 0,58 na média da UE. A Amazon planeja investir €33,7 bilhões no país, e Aragão abriu consulta '
+            'sobre três campi da AWS.',
+            'Na UE, 23% da água potável tratada se perde na distribuição. Seca e calor causaram cerca de €40 bilhões em perdas em 2022. Itália, Países Baixos e Espanha ficaram por último num índice '
+            'de resiliência hídrica.',
+            'A Comissão redirecionou €3,1 bilhões para a resiliência hídrica, e o BEI prometeu €15 bilhões para 2025–27.'],
+  'citacao': ('A água está começando a determinar onde a Europa pode construir e o que pode produzir.', 'Monika Epenstein, Kemira')}]
