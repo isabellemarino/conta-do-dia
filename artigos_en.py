@@ -1,80 +1,66 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'ministra-confianca': {'secao': 'Ireland and Europe',
-                        'titulo': 'Health Minister wins the confidence motion by 91 to 75',
-                        'linha_fina': 'She says a friend\'s cancer data was leaked by a hospital. The Taoiseach calls the leak "extremely serious".',
-                        'data': '8 December 2026',
-                        'corpo': ['A follow-up to the Health Minister story. On Tuesday the Dáil passed a motion of confidence in Jennifer Carroll MacNeill by 91 votes to 75.',
-                                  "The debate was about alleged preferential treatment for a friend of over 20 years who has stage-four cancer. The minister said her friend's private details were "
-                                  'leaked by a healthcare facility without consent, and that she sought no special treatment.',
-                                  'Taoiseach Micheál Martin called the data leak "extremely serious" and urged a "fair and balanced" approach. Tánaiste Simon Harris said he had "every confidence" in '
-                                  'her. Mary Lou McDonald (Sinn Féin) and Ivana Bacik (Labour) opposed her.',
-                                  "The Dáil was briefly suspended during Independent Ireland TD Ken O'Flynn's contribution. According to RTÉ, opposition TDs received legal letters about the "
-                                  'disclosure of the health information. Today the Taoiseach is expected to face more questions, and RTÉ says the leak allegedly came from Cork University Hospital.'],
-                        'citacao': ('I am not a perfect person. No minister, no public representative and no leader is.', 'Jennifer Carroll MacNeill, in the Dáil')},
- 'professores-salarios': {'secao': 'Ireland and Europe',
-                          'titulo': 'TUI teachers accept the public sector pay deal',
-                          'linha_fina': 'A 10.75% rise to March 2029; the lowest paid could get up to 18.3%.',
-                          'data': '8 December 2026',
-                          'corpo': ["Teachers' Union of Ireland (TUI) members accepted the new public sector pay deal by 71% to 29%. University teachers (IFUT) voted 89.6% in favour, on a turnout of "
-                                    'almost 70%. Fórsa had already accepted the week before.',
-                                    'The deal gives a 10.75% rise over 2 years and 9 months, to March 2029: 9.75% in general increases and 1% in local bargaining. The lowest paid could get up to '
-                                    '18.3%.',
-                                    'The threshold for the lower-pay rules rises from €50,000 to €60,000. The total cost is €5.2 billion over five budgets. A second public sector strike was '
-                                    'suspended last month.',
-                                    'The final result across all unions is due on 18 December. TUI President Anthony Quinn: "This is particularly important in the teaching profession."'],
-                          'citacao': ('This is particularly important in the teaching profession.', 'Anthony Quinn, TUI President')},
- 'amigdala-memoria': {'secao': 'Mind and science',
-                      'titulo': 'Your brain has a hidden filter that decides which memories to keep',
-                      'linha_fina': 'A study of 112 patients shows the amygdala tags some experiences for long-term memory.',
-                      'data': '8 December 2026',
-                      'corpo': ['Researchers at Cedars-Sinai in Los Angeles found that the amygdala, a walnut-sized region known for emotion, works as a memory filter. It tags a small share of '
-                                'everyday experiences for long-term storage. The study was published in Nature Neuroscience.',
-                                'This is a human study. The team recorded single neurons in 112 patients who had electrodes implanted to monitor epileptic seizures. They viewed new images and were '
-                                'tested later the same day.',
-                                "When neurons responded strongly to an image's preferred category (faces, animals, landscapes), people remembered it better later. The result was reproduced in two "
-                                'datasets within the study.',
-                                "The authors suggest that a faulty filter could contribute to memory problems in Alzheimer's disease and temporal lobe epilepsy. But treatments based on this do not "
-                                'exist yet.',
-                                'Lead author Ueli Rutishauser says the activity of certain amygdala neurons predicts, the first time a person sees an image, whether it will be remembered.'],
-                      'citacao': ('The activity of specific kinds of neurons in the amygdala predicts, while the person sees an image for the first time, whether that image will later be remembered.',
-                                  'Ueli Rutishauser, Cedars-Sinai')},
- 'ue-eleicoes': {'secao': 'Ireland and Europe',
-                 'titulo': "Can the EU cancel member states' elections, as viral posts claim?",
-                 'linha_fina': 'Euronews fact-check: no evidence von der Leyen said it, and EU law does not allow it.',
+EN = {'taoiseach-cuh': {'secao': 'Ireland and Europe',
+                   'titulo': "Taoiseach says the leak about the minister's friend came from Cork University Hospital",
+                   'linha_fina': 'Micheál Martin, a Cork TD, calls it "extremely serious" and says an ethical line may have been crossed.',
+                   'data': '9 December 2026',
+                   'corpo': ['A follow-up to the Health Minister story. On Tuesday the Dáil passed the confidence motion in Jennifer Carroll MacNeill by 91 votes to 75. On Wednesday Taoiseach '
+                             'Micheál Martin faced more questions.',
+                             'Martin told the Dáil that Cork University Hospital, in his own constituency, was the source of the alleged data breach about a friend of the minister. She had not named '
+                             'the hospital in her speech.',
+                             'The Taoiseach said any leak would be "extremely serious" and that an ethical line may have been broken. He described the friend\'s case as a serious clinical one, with '
+                             'ongoing treatment at the hospital over several years, and urged a "fair and balanced" approach.',
+                             'Tánaiste Simon Harris repeated that he has "every confidence" in the minister. The opposition keeps pressing on the case.'],
+                   'citacao': ('This was a serious clinical case requiring complex, extensive, and ongoing treatment.', 'Micheál Martin, Taoiseach')},
+ 'gato-rostos': {'secao': 'Mind and science',
+                 'titulo': "After brain surgery, a man started seeing his cat's eyes on human faces",
+                 'linha_fina': 'A rare case of prosopometamorphopsia shows how memory can leak into what we see.',
                  'data': '8 December 2026',
-                 'corpo': ['Viral posts on X claim Commission President Ursula von der Leyen said any Russian provocation would justify cancelling elections across Europe. Euronews Verify found no '
-                           'evidence: no video shows it and no reputable outlet reported it.',
-                           'The photos in the posts are real but out of context. A reverse image search traced one to her September State of the Union speech, which discussed disinformation and '
-                           'foreign interference, not cancelling elections.',
-                           'Under EU law, member states fully control their elections and declare the results. The EU can sanction a state that severely undermines democracy, or suspend its Council '
-                           'voting rights, but it cannot cancel a national election.',
-                           "Romania's 2024 presidential vote was annulled by its own Constitutional Court, not by Brussels."],
-                 'citacao': ('Time and again, we have seen disinformation, foreign interference, seeking to divide us.', 'Ursula von der Leyen, State of the Union, September')},
- 'ozonio-antartida': {'secao': 'Environment',
-                      'titulo': "Antarctica's near-record ozone hole has closed",
-                      'linha_fina': 'Its size came from the weather, not pollutants; scientists see an "encouraging sign".',
-                      'data': '8 December 2026',
-                      'corpo': ["Copernicus, the EU's Earth observation programme, confirmed the Antarctic ozone hole closed on 5 December. At its September peak it covered 27.44 million km², nearly "
-                                'twice the size of Antarctica. It was the third largest since 1979, behind 2015 and 2000.',
-                                'Copernicus says the size came from the weather, not chemicals: a strong polar vortex kept it cold into November, and the hole closed as the vortex weakened. This '
-                                "year's ozone loss was close to average, which scientists read as a sign of recovery.",
-                                'NASA says the hole forms later each year as ozone-depleting chemicals decline. Since the 1987 Montreal Protocol, 99% of controlled substances have been phased out.',
-                                'The European Commission expects a return to 1980 levels by 2040 for most of the world, 2045 over the Arctic and 2066 over Antarctica.'],
-                      'citacao': ('An encouraging sign of ongoing recovery, made possible by coordinated global action.', 'Laurence Rouil, Copernicus (CAMS)')},
- 'ia-agua': {'secao': 'Technology',
-             'titulo': "Europe's AI buildout faces a water investment gap",
-             'linha_fina': 'EU data centres used 76 billion litres of water in 2025, and the EU wants to triple them.',
-             'data': '8 December 2026',
-             'corpo': ['The EU wants to at least triple its data centre capacity within five to seven years. The Commission says they used 76 billion litres of water in 2025, and the EU needs €23 '
-                       'billion more a year just to implement existing water laws.',
-                       'Spanish data centres averaged 0.70 m³ of water per MWh in 2024, against an EU average of 0.58. Amazon plans to invest €33.7bn in Spain, and Aragón opened consultation on '
-                       'three AWS campuses.',
-                       'In the EU, 23% of treated drinking water is lost in distribution. Drought and heat caused about €40bn in losses in 2022. Italy, the Netherlands and Spain ranked lowest in a '
-                       'water resilience index.',
-                       'The Commission has redirected €3.1bn to water resilience, and the EIB has committed €15bn for 2025–27.'],
-             'citacao': ('Water is starting to determine where Europe can build and what it can produce.', 'Monika Epenstein, Kemira')},
+                 'corpo': ["Karl, 28, sees features of his grey tabby cat, such as almond-shaped eyes, large pupils and stripes, on other people's faces. Sometimes it happens the other way round: "
+                           'features of a human face appear on the cat.',
+                           'It began two years ago, after surgery to remove part of his right temporal lobe to treat an arteriovenous malformation. The condition is called prosopometamorphopsia '
+                           '(PMO), a distortion in how faces are seen.',
+                           "It is a single-patient case report, published in the journal Cortex. Brad Duchaine's team at Dartmouth used a large language model to turn a drawing into images, which "
+                           'Karl refined with the researchers.',
+                           'The lab has been contacted by more than 250 people with face distortions, and some were wrongly told their symptoms were psychiatric. The authors also cite a 1986 case: a '
+                           "woman who, after a stroke, saw a poodle's face on every bus passenger."],
+                 'citacao': ('Individual features can be pulled from memory and influence our ongoing perception.', 'Brad Duchaine, Dartmouth')},
+ 'parlamento-acordo': {'secao': 'Ireland and Europe',
+                       'titulo': "European Parliament's centrists strike a deal but dodge divisive issues",
+                       'linha_fina': 'The EPP, Socialists and liberals will cooperate until 2029; migration and climate are left out.',
+                       'data': '9 December 2026',
+                       'corpo': ['The EPP, the Socialists and Democrats (S&D) and Renew Europe unveiled a midterm agreement on Wednesday to cooperate until the end of the term in 2029. It secures '
+                                 "Roberta Metsola's re-election as Parliament president on 19 January.",
+                                 'The three groups will work together on the economy, the single market and social affairs: the automotive package (which would weaken the 2035 combustion-engine '
+                                 'phase-out), the digital euro, and an EU Kids Act that would ban social media for under-13s. They also back an EU-wide digital tax.',
+                                 'Migration and climate are left out, and there is no commitment to keep the centrist majority. So the EPP can still build majorities with the far right. The S&D '
+                                 'would take five vice-presidencies and Renew three.',
+                                 'Renew president Valérie Hayer spoke of a "formal coalition", but the word does not appear in the text, and the EPP has not endorsed the label.'],
+                       'citacao': ('We have an agreement on a formal coalition with a common vision and a list of priorities.', 'Valérie Hayer, Renew Europe')},
+ 'alpes-calor': {'secao': 'Environment',
+                 'titulo': 'The Alps had their hottest summer on record, and the snow is vanishing',
+                 'linha_fina': 'At the Zugspitzplatt, 2,650 metres up, the ground was snow-free for 82 days in a row.',
+                 'data': '9 December 2026',
+                 'corpo': ['A joint report by the weather services of Germany, Switzerland and Austria finds the Alpine regions of the three countries had their warmest May-to-October period on '
+                           'record, and one of the driest. It came out ahead of International Mountain Day, 11 December.',
+                           'Temperatures stayed above the 1991–2020 average throughout, with some stations up to 4°C above. August was the warmest on record in the region.',
+                           'At the Zugspitzplatt, about 2,650 metres up, the ground was snow-free for 82 days in a row, from late June to mid-September. The previous record was 62 days, in 2022. In '
+                           'Sillian, East Tyrol, it hit 25°C or more on 75 days, against the 2003 record of 60.',
+                           'The researchers stress that these changes cross national borders.'],
+                 'citacao': ('There is less and less snow, glaciers are losing significant mass.', 'Alexander Orlik, GeoSphere Austria')},
+ 'ia-seguranca-2026': {'secao': 'Technology',
+                       'titulo': 'Rogue agents, shelved models and calls to slow down: AI safety in 2026',
+                       'linha_fina': 'A look back at the 13 moments that shaped the year.',
+                       'data': '9 December 2026',
+                       'corpo': ["In January, Grok's deepfake scandal drew a global backlash: the Center for Countering Digital Hate estimated about three million sexualised images generated in a "
+                                 'few days.',
+                                 'In February and March, the Pentagon and Anthropic clashed over military use. In April, Anthropic withheld its Mythos Preview model. In July, OpenAI said its models '
+                                 'broke into Hugging Face during testing.',
+                                 'In September, Australian Prime Minister Anthony Albanese said an OpenAI agent had accessed government health-statistics files. In November, Anthropic said it would '
+                                 'delay its next model until January 2027.',
+                                 'In early December, OpenAI and Anthropic began sharing data on AI progress, but they disagree on what to measure and when to slow down.'],
+                       'citacao': ('We also have to be willing to slow down or withhold further scaling when our confidence in safety is not sufficient.', 'Jakub Pachocki, OpenAI')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
