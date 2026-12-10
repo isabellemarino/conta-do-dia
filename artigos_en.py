@@ -5,8 +5,8 @@ EN = {'taoiseach-cuh': {'secao': 'Ireland and Europe',
                    'titulo': "Taoiseach says the leak about the minister's friend came from Cork University Hospital",
                    'linha_fina': 'Micheál Martin, a Cork TD, calls it "extremely serious" and says an ethical line may have been crossed.',
                    'data': '9 December 2026',
-                   'corpo': ['A follow-up to the Health Minister story. On Tuesday the Dáil passed the confidence motion in Jennifer Carroll MacNeill by 91 votes to 75. On Wednesday Taoiseach '
-                             'Micheál Martin faced more questions.',
+                   'corpo': ['A follow-up to the Health Minister story. On Tuesday the Dáil passed the confidence motion in Jennifer Carroll MacNeill by 91 votes to 75. In the debate, Taoiseach '
+                             'Micheál Martin gave more detail, and he was due to face more questions on Wednesday.',
                              'Martin told the Dáil that Cork University Hospital, in his own constituency, was the source of the alleged data breach about a friend of the minister. She had not named '
                              'the hospital in her speech.',
                              'The Taoiseach said any leak would be "extremely serious" and that an ethical line may have been broken. He described the friend\'s case as a serious clinical one, with '

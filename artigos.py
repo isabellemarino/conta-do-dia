@@ -12,8 +12,8 @@ ARTIGOS = [{'slug': 'taoiseach-cuh',
   'fonte': 'RTÉ (Barry Lenihan)',
   'url': 'https://www.rte.ie/news/politics/2026/1209/1602235-politics-health-ireland/',
   'data': '9 de dezembro de 2026',
-  'corpo': ['Continuação do caso da ministra da Saúde. Na terça, o Dáil aprovou a moção de confiança em Jennifer Carroll MacNeill por 91 votos a 75. Na quarta, o Taoiseach Micheál Martin voltou a '
-            'responder perguntas.',
+  'corpo': ['Continuação do caso da ministra da Saúde. Na terça, o Dáil aprovou a moção de confiança em Jennifer Carroll MacNeill por 91 votos a 75. No debate, o Taoiseach Micheál Martin deu mais '
+            'detalhes, e na quarta ele voltaria a responder perguntas.',
             'Martin contou ao Dáil que o Cork University Hospital, no seu próprio distrito eleitoral, foi a origem do suposto vazamento de dados sobre uma amiga da ministra. Ela não tinha citado o '
             'hospital no seu discurso.',
             'O Taoiseach disse que qualquer vazamento seria "extremamente grave" e que uma linha ética pode ter sido cruzada. Ele descreveu o caso da amiga como clínico e sério, com tratamento '
