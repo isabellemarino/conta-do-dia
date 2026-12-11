@@ -2,41 +2,39 @@
 # Campos: slug, pagina (âncora da página do jornal), secao, titulo, linha_fina,
 # fonte (nome), url, data, corpo (lista de parágrafos), citacao (opcional: (texto, autor)).
 
-EDICAO = "2026-12-10"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
+EDICAO = "2026-12-11"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
 
-ARTIGOS = [{'slug': 'taoiseach-cuh',
+ARTIGOS = [{'slug': 'comissao-adiada',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Taoiseach diz que o vazamento de dados da amiga da ministra saiu do Cork University Hospital',
-  'linha_fina': 'Micheál Martin, deputado por Cork, chama o caso de "extremamente grave" e diz que uma linha ética pode ter sido cruzada.',
-  'fonte': 'RTÉ (Barry Lenihan)',
-  'url': 'https://www.rte.ie/news/politics/2026/1209/1602235-politics-health-ireland/',
+  'titulo': 'Adiada a ida da ministra da Saúde à comissão do Oireachtas',
+  'linha_fina': 'A sessão de quinta, em que Jennifer Carroll MacNeill seria questionada, ainda não tem nova data.',
+  'fonte': 'TheJournal.ie (Andrew Walsh e Jane Matthews)',
+  'url': 'https://www.thejournal.ie/jennifer-carroll-macneill-health-committee-postponed-7253234-Dec2026/',
   'data': '9 de dezembro de 2026',
-  'corpo': ['Continuação do caso da ministra da Saúde. Na terça, o Dáil aprovou a moção de confiança em Jennifer Carroll MacNeill por 91 votos a 75. No debate, o Taoiseach Micheál Martin deu mais '
-            'detalhes, e na quarta ele voltaria a responder perguntas.',
-            'Martin contou ao Dáil que o Cork University Hospital, no seu próprio distrito eleitoral, foi a origem do suposto vazamento de dados sobre uma amiga da ministra. Ela não tinha citado o '
-            'hospital no seu discurso.',
-            'O Taoiseach disse que qualquer vazamento seria "extremamente grave" e que uma linha ética pode ter sido cruzada. Ele descreveu o caso da amiga como clínico e sério, com tratamento '
-            'contínuo no hospital ao longo de vários anos, e pediu uma abordagem "justa e equilibrada".',
-            'O Tánaiste Simon Harris repetiu ter "total confiança" na ministra. A oposição continua a fazer perguntas sobre o caso.'],
-  'citacao': ('Era um caso clínico sério, que exigia um tratamento complexo, extenso e contínuo.', 'Micheál Martin, Taoiseach')},
- {'slug': 'gato-rostos',
+  'corpo': ['Continuação do caso da ministra da Saúde. A reunião da Comissão de Saúde do Oireachtas em que Jennifer Carroll MacNeill seria questionada, marcada para quinta (10 de dezembro), foi '
+            'adiada.',
+            'O presidente da comissão, Pádraig Rice, ofereceu o adiamento por causa de um assunto familiar pessoal da ministra. Um porta-voz do governo disse que o assunto não tem relação com o '
+            'debate da moção de confiança, que ela venceu por 91 a 75.',
+            'Na próxima semana, a comissão deve ouvir o diretor interino do HSE, Damien McCallion, sobre a preparação para o inverno, na última reunião antes do recesso de Natal.',
+            "O caso inclui a demissão da diretora do HSE Anne O'Connor e a conversa da ministra com Jennifer Kearney, diretora do Cork University Hospital, que disse à Comissão de Contas Públicas "
+            'que se sentiu ameaçada. Rice: "A sessão será remarcada no devido tempo."'],
+  'citacao': ('A sessão será remarcada no devido tempo.', 'Pádraig Rice, presidente da Comissão de Saúde')},
+ {'slug': 'estimulacao-tempo',
   'pagina': 'mente',
   'secao': 'Mente e ciência',
-  'titulo': 'Depois de uma cirurgia no cérebro, ele começou a ver os olhos do seu gato no rosto das pessoas',
-  'linha_fina': 'Um caso raro de prosopometamorfopsia mostra como a memória pode invadir o que vemos.',
-  'fonte': 'ScienceDaily (Dartmouth College)',
-  'url': 'https://www.sciencedaily.com/releases/2026/12/261208005142.htm',
-  'data': '8 de dezembro de 2026',
-  'corpo': ['Karl, de 28 anos, vê traços do seu gato tigrado cinza, como olhos amendoados, pupilas grandes e listras, no rosto de outras pessoas. Às vezes acontece o contrário: traços de um rosto '
-            'humano aparecem no gato.',
-            'O problema começou há dois anos, depois de uma cirurgia para retirar parte do lobo temporal direito, necessária para tratar uma malformação arteriovenosa. A condição se chama '
-            'prosopometamorfopsia (PMO), uma distorção na percepção de rostos.',
-            'É o relato de um único paciente, publicado na revista Cortex. A equipe de Brad Duchaine, em Dartmouth, usou um modelo de linguagem para transformar um desenho em imagens, que Karl '
-            'ajustou junto com os pesquisadores.',
-            'O laboratório já foi procurado por mais de 250 pessoas com distorções de rostos, e algumas ouviram, por engano, que os sintomas eram psiquiátricos. Os autores citam ainda um caso de '
-            '1986: uma mulher que, depois de um AVC, via o rosto de um poodle em todos os passageiros de um ônibus.'],
-  'citacao': ('Traços individuais podem ser puxados da memória e influenciar a nossa percepção.', 'Brad Duchaine, Dartmouth')},
+  'titulo': 'O segredo de uma estimulação cerebral melhor pode estar na hora certa',
+  'linha_fina': 'A mesma dose pode dar respostas muito diferentes, conforme o estado do cérebro no momento.',
+  'fonte': 'ScienceDaily (EBRAINS)',
+  'url': 'https://www.sciencedaily.com/releases/2026/12/261208005153.htm',
+  'data': '10 de dezembro de 2026',
+  'corpo': ['Pesquisadores queriam saber quanto da variação nas respostas à estimulação cerebral vem do estado do cérebro logo antes do estímulo. O estudo saiu na revista Brain Stimulation.',
+            'É um estudo em humanos, uma nova análise de dados já existentes da plataforma EBRAINS. Foram usados registros feitos ao mesmo tempo dentro do cérebro e no couro cabeludo de 36 pessoas '
+            'com epilepsia: cerca de 320 sessões e mais de 10 mil estímulos.',
+            'A equipe avaliou 125 medidas da atividade cerebral antes do estímulo. Os padrões do cérebro inteiro previram as respostas melhor do que um único ponto, e a previsão funcionou nos dois '
+            'tipos de registro.',
+            'Quando o estímulo foi sincronizado com certos padrões de atividade, a variação nas respostas caiu até 24%. Os autores sugerem que acertar o momento pode tornar mais consistentes os '
+            'tratamentos para depressão, Parkinson e epilepsia. Ainda é uma análise, não um tratamento testado.']},
  {'slug': 'xtool-c1-adesivos',
   'pagina': 'mente',
   'secao': 'Crafts e máquinas',
@@ -50,49 +48,45 @@ ARTIGOS = [{'slug': 'taoiseach-cuh',
             'sozinha; use pressão de pelo menos 220.',
             'Para corte só do adesivo (kiss-cut), ponha um retângulo de fundo com 0 mm de margem.',
             'Aviso: a máquina foi enviada para análise e o post tem links de afiliado.']},
- {'slug': 'parlamento-acordo',
+ {'slug': 'von-der-leyen-saida',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Os centristas do Parlamento Europeu fecham acordo, mas fogem dos temas que dividem',
-  'linha_fina': 'PPE, socialistas e liberais vão cooperar até 2029; migração e clima ficaram de fora.',
-  'fonte': 'Euronews (Vincenzo Genovese)',
-  'url': 'https://www.euronews.com/2026/12/09/european-parliaments-centrists-strike-deal-but-dodge-divisive-issues',
-  'data': '9 de dezembro de 2026',
-  'corpo': ['O PPE, os Socialistas e Democratas (S&D) e o Renew Europe apresentaram na quarta um acordo de meio de mandato para cooperar até o fim da legislatura, em 2029. Ele garante a reeleição de '
-            'Roberta Metsola como presidente do Parlamento em 19 de janeiro.',
-            'Os três grupos vão trabalhar juntos em economia, mercado único e temas sociais: o pacote automotivo (que enfraqueceria o fim dos motores a combustão em 2035), o euro digital e uma lei '
-            'europeia para crianças que proibiria redes sociais para menores de 13 anos. Também apoiam um imposto digital europeu.',
-            'Migração e clima ficaram de fora, e não há compromisso de manter a maioria centrista. Assim, o PPE ainda pode formar maiorias com a extrema direita. O S&D ficaria com cinco '
-            'vice-presidências e o Renew com três.',
-            'Valérie Hayer, presidente do Renew, falou em "coalizão formal", mas a palavra não aparece no texto, e o PPE não aceita o rótulo.'],
-  'citacao': ('Temos um acordo de coalizão formal, com uma visão comum e uma lista de prioridades.', 'Valérie Hayer, Renew Europe')},
- {'slug': 'alpes-calor',
+  'titulo': 'Von der Leyen diz que não vai tentar um terceiro mandato na Comissão Europeia',
+  'linha_fina': 'Ela fica até novembro de 2029 e quer mais tempo com os filhos e os netos.',
+  'fonte': 'Euronews (Nela Heidner)',
+  'url': 'https://www.euronews.com/2026/12/10/von-der-leyen-says-she-will-not-seek-re-election-as-european-commission-president',
+  'data': '10 de dezembro de 2026',
+  'corpo': ['A presidente da Comissão Europeia, Ursula von der Leyen, disse na quinta que não vai buscar a reeleição quando o seu mandato terminar, em novembro de 2029. O anúncio foi num evento do '
+            'Politico em Bruxelas. Segundo a matéria, ela quer passar mais tempo com os filhos e os netos.',
+            'Ela foi eleita em 2019, reeleita pelo Parlamento Europeu em julho de 2024 e é a primeira mulher a liderar a Comissão. Diferente do presidente do Conselho Europeu, o presidente da '
+            'Comissão não tem limite de dois mandatos.',
+            'Von der Leyen já enfrentou quatro moções de censura, e nenhuma chegou à maioria de dois terços necessária para derrubar a Comissão.',
+            'Ainda faltam desafios grandes, como a negociação do próximo orçamento de sete anos da UE. O sucessor será indicado pelos líderes da UE e precisa ser aprovado pelo Parlamento Europeu.']},
+ {'slug': 'el-nino-2027',
   'pagina': 'ambiente',
   'secao': 'Meio ambiente',
-  'titulo': 'Os Alpes tiveram o verão mais quente já registrado, e a neve está sumindo',
-  'linha_fina': 'No Zugspitzplatt, a 2.650 metros, o chão ficou 82 dias seguidos sem neve.',
-  'fonte': 'Euronews (Nela Heidner, com AFP)',
-  'url': 'https://www.euronews.com/2026/12/09/alps-endure-hottest-summer-half-year-on-record-as-snow-cover-dwindles',
-  'data': '9 de dezembro de 2026',
-  'corpo': ['Um relatório conjunto dos serviços meteorológicos da Alemanha, Suíça e Áustria mostra que as regiões alpinas dos três países tiveram o período de maio a outubro mais quente já '
-            'registrado, e um dos mais secos. O relatório saiu antes do Dia Internacional das Montanhas, 11 de dezembro.',
-            'As temperaturas ficaram acima da média de 1991–2020 o tempo todo, com algumas estações até 4°C acima. Agosto foi o mais quente já registrado na região.',
-            'No Zugspitzplatt, a cerca de 2.650 metros, o chão ficou 82 dias seguidos sem neve, entre o fim de junho e meados de setembro. O recorde anterior era de 62 dias, em 2022. Em Sillian, no '
-            'Tirol Oriental, fez 25°C ou mais em 75 dias, contra o recorde de 60 dias de 2003.',
-            'Os pesquisadores lembram que essas mudanças não respeitam fronteiras.'],
-  'citacao': ('Há cada vez menos neve, e as geleiras estão perdendo muita massa.', 'Alexander Orlik, GeoSphere Austria')},
- {'slug': 'ia-seguranca-2026',
+  'titulo': '2027 deve ser o ano mais quente já registrado, e não só por causa do El Niño',
+  'linha_fina': 'O Met Office prevê cerca de 1,7°C acima do nível pré-industrial.',
+  'fonte': 'Euronews (Liam Gilliver)',
+  'url': 'https://www.euronews.com/2026/12/10/el-nino-is-peaking-so-why-is-2027-very-likely-to-become-the-hottest-year-on-record',
+  'data': '10 de dezembro de 2026',
+  'corpo': ['O Met Office, serviço meteorológico do Reino Unido, prevê que 2027 será o ano mais quente já registrado, com temperatura média global cerca de 1,7°C acima do nível pré-industrial '
+            '(1850–1900). Isso fica 0,2°C acima do limite do Acordo de Paris.',
+            'Segundo a matéria, a previsão vale mesmo sem o El Niño, que deve atingir o pico em dezembro ou janeiro. Cada grau de El Niño acrescenta até 0,1°C à média global do ano seguinte.',
+            'Pelo Copernicus, novembro de 2026 ficou 2,05°C acima do nível pré-industrial, e 62 países tiveram o novembro mais quente da sua história, afetando mais de um bilhão de pessoas.',
+            'Zeke Hausfather, da Berkeley Earth, diz que 2026 disputa com 2024 o título de ano mais quente.'],
+  'citacao': ('Talvez ainda não tenhamos visto o pior.', 'Zeke Hausfather, Berkeley Earth')},
+ {'slug': 'nuvem-empresas',
   'pagina': 'ambiente',
   'secao': 'Tecnologia',
-  'titulo': 'Agentes rebeldes, modelos engavetados e pedidos para ir mais devagar: a segurança da IA em 2026',
-  'linha_fina': 'Uma retrospectiva dos 13 momentos que marcaram o ano.',
-  'fonte': 'Euronews (Servet Yanatma, com AFP)',
-  'url': 'https://www.euronews.com/2026/12/09/rogue-agents-shelved-models-and-calls-to-slow-down-what-happened-in-ai-safety-in-2026',
-  'data': '9 de dezembro de 2026',
-  'corpo': ['Em janeiro, o escândalo de deepfakes do Grok gerou reação mundial: o Center for Countering Digital Hate estimou cerca de três milhões de imagens sexualizadas geradas em poucos dias.',
-            'Em fevereiro e março, o Pentágono e a Anthropic entraram em conflito sobre o uso militar. Em abril, a Anthropic segurou o modelo Mythos Preview. Em julho, a OpenAI disse que os seus '
-            'modelos invadiram o Hugging Face durante testes.',
-            'Em setembro, o primeiro-ministro australiano, Anthony Albanese, disse que um agente da OpenAI acessou arquivos de estatísticas de saúde do governo. Em novembro, a Anthropic disse que '
-            'vai adiar o próximo modelo para janeiro de 2027.',
-            'No início de dezembro, OpenAI e Anthropic começaram a compartilhar dados sobre o avanço da IA, mas discordam sobre o que medir e quando desacelerar.'],
-  'citacao': ('Também precisamos estar dispostos a desacelerar quando a nossa confiança na segurança não for suficiente.', 'Jakub Pachocki, OpenAI')}]
+  'titulo': 'Onde as empresas europeias mais pagam por serviços de nuvem',
+  'linha_fina': 'A Irlanda está entre as líderes, com 73%; a Finlândia vem em primeiro, com 79%.',
+  'fonte': 'Euronews (Servet Yanatma)',
+  'url': 'https://www.euronews.com/2026/12/10/where-in-europe-do-businesses-rely-most-on-paid-cloud-services',
+  'data': '10 de dezembro de 2026',
+  'corpo': ['Segundo o Eurostat, 53% das empresas da UE com pelo menos 10 funcionários pagaram por serviços de nuvem em 2025. Eram 45% em 2023 e 18% em 2014.',
+            'A Finlândia lidera com 79%, seguida da Itália (76%), Malta (75%), Irlanda (73%) e Suécia (72%). A Bulgária tem a menor taxa, 18%. A Lituânia subiu 20 pontos, para 58%, entre 2023 e '
+            '2025.',
+            'O e-mail é o serviço mais usado (85% de quem usa nuvem), seguido de programas de escritório e armazenamento de arquivos (72% cada) e segurança (65%).',
+            'Amazon, Microsoft e Google tinham cerca de 70% do mercado europeu de infraestrutura de nuvem em 2024. A fatia das empresas europeias caiu de 29% em 2017 para 15% em 2022. Em junho, a '
+            'Comissão propôs uma lei para desenvolver a nuvem e a IA na Europa.']}]
