@@ -1,62 +1,74 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'comissao-adiada': {'secao': 'Ireland and Europe',
-                     'titulo': "Health Minister's Oireachtas committee appearance postponed",
-                     'linha_fina': "Thursday's session, where Jennifer Carroll MacNeill was to be questioned, has no new date yet.",
-                     'data': '9 December 2026',
-                     'corpo': ['A follow-up to the Health Minister story. The Oireachtas Health Committee meeting where Jennifer Carroll MacNeill was due to be questioned on Thursday (10 December) '
-                               'has been postponed.',
-                               'Committee chair Pádraig Rice offered the postponement because of a personal family matter for the minister. A government spokesperson said it was unrelated to the '
-                               'confidence debate, which she won by 91 to 75.',
-                               'Next week the committee is due to hear acting HSE chief executive Damien McCallion on winter preparedness, its last meeting before the Christmas recess.',
-                               "The background includes the dismissal of HSE chief executive Anne O'Connor and the minister's exchange with Cork University Hospital chief executive Jennifer Kearney, "
-                               'who told the Public Accounts Committee she felt threatened. Rice: "The session will be rescheduled in due course."'],
-                     'citacao': ('The session will be rescheduled in due course.', 'Pádraig Rice, Health Committee chair')},
- 'estimulacao-tempo': {'secao': 'Mind and science',
-                       'titulo': 'The secret to better brain stimulation may be all in the timing',
-                       'linha_fina': "The same dose can trigger very different responses, depending on the brain's state at that moment.",
-                       'data': '10 December 2026',
-                       'corpo': ["Researchers asked how much of the variation in brain-stimulation responses comes from the brain's state just before the stimulus. The study was published in Brain "
-                                 'Stimulation.',
-                                 'It is a human study, a new analysis of an existing EBRAINS dataset. It used simultaneous recordings inside the brain and on the scalp from 36 people with epilepsy: '
-                                 'about 320 sessions and more than 10,000 stimulations.',
-                                 'The team assessed 125 measures of brain activity before stimulation. Whole-brain patterns predicted responses better than a single location, and the prediction held '
-                                 'for both kinds of recording.',
-                                 'When stimulation was timed to specific activity patterns, response variability fell by up to 24%. The authors suggest better timing could make treatments for '
-                                 "depression, Parkinson's and epilepsy more consistent. This is still an analysis, not a tested treatment."]},
- 'von-der-leyen-saida': {'secao': 'Ireland and Europe',
-                         'titulo': 'Von der Leyen says she will not seek a third term as Commission president',
-                         'linha_fina': 'She stays until November 2029 and wants more time with her children and grandchildren.',
-                         'data': '10 December 2026',
-                         'corpo': ['European Commission President Ursula von der Leyen said on Thursday she will not seek re-election when her term ends in November 2029. She announced it at a '
-                                   'Politico event in Brussels. According to the article, she wants more time with her children and grandchildren.',
-                                   'She was elected in 2019, re-elected by the European Parliament in July 2024, and is the first woman to lead the Commission. Unlike the European Council president, '
-                                   'the Commission president has no two-term limit.',
-                                   'Von der Leyen has faced four motions of censure, and none reached the two-thirds majority needed to topple the Commission.',
-                                   'Big challenges remain, such as negotiating the next seven-year EU budget. Her successor will be nominated by EU leaders and must be approved by the European '
-                                   'Parliament.']},
- 'el-nino-2027': {'secao': 'Environment',
-                  'titulo': '2027 is set to be the hottest year on record, and not only because of El Niño',
-                  'linha_fina': 'The Met Office forecasts about 1.7°C above pre-industrial levels.',
-                  'data': '10 December 2026',
-                  'corpo': ['The UK Met Office predicts 2027 will be the hottest year on record, with global average temperature about 1.7°C above pre-industrial levels (1850–1900). That is 0.2°C '
-                            'above the Paris Agreement threshold.',
-                            'According to the article, the forecast holds even without El Niño, which is expected to peak in December or January. Each degree of El Niño adds up to 0.1°C to the '
-                            "following year's global mean.",
-                            'Copernicus put November 2026 at 2.05°C above pre-industrial levels, and 62 countries had their hottest November on record, affecting over a billion people.',
-                            'Zeke Hausfather of Berkeley Earth says 2026 is neck and neck with 2024 to be the warmest year.'],
-                  'citacao': ('We may not have seen the worst of it yet.', 'Zeke Hausfather, Berkeley Earth')},
- 'nuvem-empresas': {'secao': 'Technology',
-                    'titulo': 'Where European businesses pay most for cloud services',
-                    'linha_fina': 'Ireland is among the leaders at 73%; Finland comes first at 79%.',
-                    'data': '10 December 2026',
-                    'corpo': ['According to Eurostat, 53% of EU enterprises with at least 10 employees paid for cloud services in 2025. It was 45% in 2023 and 18% in 2014.',
-                              'Finland leads at 79%, followed by Italy (76%), Malta (75%), Ireland (73%) and Sweden (72%). Bulgaria is lowest at 18%. Lithuania rose 20 points to 58% between 2023 and '
-                              '2025.',
-                              'E-mail is the most used service (85% of cloud users), followed by office software and file storage (72% each) and security software (65%).',
-                              "Amazon, Microsoft and Google held about 70% of the EU cloud infrastructure market in 2024. European providers' share fell from 29% in 2017 to 15% in 2022. In June, the "
-                              'Commission proposed a Cloud and AI Development Act.']},
+EN = {'aer-lingus-cork': {'secao': 'Ireland and Europe',
+                     'titulo': 'Aer Lingus threatens to close its Cork pilot base, and pilots ask the Taoiseach for help',
+                     'linha_fina': '32 pilots would be affected; the airline wants to cut costs before summer 2027.',
+                     'data': '11 December 2026',
+                     'corpo': ["Aer Lingus says it will close its Cork pilot base unless operating costs are cut. The pilots' union (Ialpa) says 32 pilots would be affected. The airline is already "
+                               'reducing its Cork-based aircraft from three to two.',
+                               'In a letter to pilots, flight operations director Evan Cullen said closure ahead of the summer 2027 schedule is the only viable option unless a solution is found, '
+                               'possibly involving transatlantic flying from Shannon. Cork pilots would have to move to Dublin or take severance.',
+                               'Separately, Fórsa is balloting cabin crew and office staff on strike, with the result due next Tuesday. The airline wants to cut 290 head-office roles, 140 cabin crew '
+                               'and 70 pilots.',
+                               'Ialpa has asked Taoiseach Micheál Martin to intervene. The Minister for Enterprise had declined to do so.'],
+                     'citacao': ('Regional employment, economic development and connectivity in Ireland should not be dictated by corporate greed.', "Ialpa, pilots' union")},
+ 'hiqa-laois': {'secao': 'Ireland and Europe',
+                'titulo': 'Hiqa inspection finds risks to children at a Laois respite home',
+                'linha_fina': 'Children with intellectual disabilities played with sockets; privacy also fell short.',
+                'data': '11 December 2026',
+                'corpo': ["Hiqa, Ireland's health quality authority, inspected the Breffni Beag respite centre in Co Laois over two days. It takes up to seven children with intellectual disabilities "
+                          'for short breaks; five were there during the inspection.',
+                          'Inspectors saw children playing with plug sockets and cables and drinking from a toilet brush holder. A staff member only acted after a Hiqa representative intervened. '
+                          'Staff entered bathrooms without knocking three times, and leaving doors ajar during intimate care was standard practice.',
+                          'Parents praised the service. The home is run by Galro, which is being bought by Cardinal Capital and two Belgian investment firms.',
+                          'Of 30 centres inspected in the period, most were fully or largely compliant, but staffing problems recurred.'],
+                'citacao': ('Evident that improvements were required to the governance and management arrangements.', 'Hiqa report')},
+ 'ultraprocessados-criancas': {'secao': 'Mind and science',
+                               'titulo': 'Ultra-processed foods in early childhood linked to anxiety, aggression and hyperactivity',
+                               'linha_fina': 'A study of more than 2,000 Canadian children shows a link, not a cause.',
+                               'data': '10 December 2026',
+                               'corpo': ['A University of Toronto study, published in JAMA Network Open, used data from the CHILD Cohort Study, which has followed Canadian families since pregnancy '
+                                         '(2009 to 2012), at four sites.',
+                                         'Researchers recorded the diet of more than 2,000 children at age three and assessed their emotional and behavioural health at age five.',
+                                         'Each 10-percentage-point rise in the share of calories from ultra-processed foods was linked to more internalizing problems (such as anxiety and '
+                                         'fearfulness) and externalizing problems (such as aggression and hyperactivity). Sugary or sweetened drinks and convenience foods, such as French fries and '
+                                         'mac and cheese, showed the strongest links.',
+                                         'In a model, swapping 10% of calories from ultra-processed foods for minimally processed foods was associated with fewer difficulties. The authors note the '
+                                         'study does not show that ultra-processed foods cause these problems.'],
+                               'citacao': ('The goal is to provide evidence that can help families make informed choices.', 'Kozeta Miliku, University of Toronto')},
+ 'ets-italia': {'secao': 'Ireland and Europe',
+                'titulo': 'EU fails to clinch a carbon market deal as Italy digs in',
+                'linha_fina': "Four attempts under the Irish presidency were not enough; Darragh O'Brien warned the alternative was no deal.",
+                'data': '12 December 2026',
+                'corpo': ['EU environment ministers failed to agree a reform of the Emissions Trading System (ETS), after four attempts by the Irish presidency to bridge the gaps.',
+                          'According to two diplomats, Italy rejected the compromise, backed by the Visegrad Group, Greece and Romania. Italy wants a rethink and a slower phase-out of free '
+                          'allowances, and says its heavy industry is halted until 15 January because of high electricity prices.',
+                          'Greece opposes extending the ETS to smaller vessels. Poland and others want the timetable pushed towards 2050. France and the Netherlands oppose more free allowances.',
+                          'Lithuania, the next presidency, inherits the talks. A European Parliament vote set for 16 December was postponed after a centre-right rebellion.'],
+                'citacao': ('The alternative is no agreement.', "Darragh O'Brien, Irish Climate Minister")},
+ 'arvores-natal-belgica': {'secao': 'Environment',
+                           'titulo': 'In Belgium, cutting your own Christmas tree helps nature',
+                           'linha_fina': 'At a reserve in Herentals, more than 300 pines came out, and the heathland gained space.',
+                           'data': '11 December 2026',
+                           'corpo': ['On the weekend of 5 and 6 December, hundreds of people went to the Heiberg nature reserve in Herentals, Belgium, to cut their own Christmas pine. The initiative '
+                                     'is run by the nature group Natuurpunt and has been going for more than 15 years.',
+                                     'Organisers estimate 300 to 400 visitors over the two days, and more than 300 trees were removed. Each person pays a voluntary contribution, which goes to '
+                                     'conservation.',
+                                     'Conservationist Herman Puls says removing the trees keeps the heathland partly open. That helps rare lichens, insects such as bees and sand wasps, and birds '
+                                     'such as the European nightjar and the woodlark.',
+                                     'Heiberg is part of the Kempense Heuvelrug, a 15 km ridge of forest, dunes, heathland and fens.'],
+                           'citacao': ('These are very rare habitats in Europe.', 'Herman Puls, Natuurpunt')},
+ 'acoes-tecnologia': {'secao': 'Technology',
+                      'titulo': 'Tech stocks fall again as anxiety grows over the future of AI',
+                      'linha_fina': 'Nvidia fell 5.5%; in Asia, the Korean and Taiwanese markets lost more than 5%.',
+                      'data': '11 December 2026',
+                      'corpo': ['Tech shares fell across Asia and Europe on Friday after a US inflation report. Consumer prices rose 3.7% in November, as expected, but reinforced expectations of '
+                                'more rate rises. The Fed raised rates on Wednesday and projects two more rises in 2027.',
+                                "On Thursday the S&P 500 fell 2.9%, leaving it 9.9% below its record. The Nasdaq lost 3%. In Asia, South Korea's Kospi and Taiwan's Taiex each fell 5.3%.",
+                                'Nvidia fell 5.5% as its CEO, Jensen Huang, faces US congressional questions over AI chips that may have reached China. Broadcom rose 2%.',
+                                'Mizuho Bank said tighter financial conditions and doubts over AI infrastructure funding triggered another broad sell-off.'],
+                      'citacao': ('Together, tighter financial conditions and doubts over AI infrastructure funding triggered another broad equity sell-off.', 'Mizuho Bank')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
