@@ -1,73 +1,71 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'cuh-desculpas': {'secao': 'Ireland and Europe',
-                   'titulo': "Cork University Hospital chief accepts the Health Minister's apology",
-                   'linha_fina': 'Jennifer Kearney had said she felt intimidated in a conversation with Jennifer Carroll MacNeill in Cork.',
-                   'data': '12 December 2026',
-                   'corpo': ['A follow-up to the Health Minister story. Cork University Hospital (CUH) chief executive Jennifer Kearney has accepted an apology from Health Minister Jennifer Carroll '
-                             'MacNeill, the Department of Health said.',
-                             'Earlier in December, Kearney told the Public Accounts Committee she felt intimidated during a private conversation with the minister in Cork last September.',
-                             "The minister wrote to apologise fully, said she accepts Kearney's account of the meeting and asked to meet again. The meeting is to be arranged in the New Year.",
-                             "The apology follows the minister's win in this week's Dáil confidence motion. According to the minister's spokeswoman, Kearney accepted the apology and looks forward to "
-                             'moving forward and working together.']},
- 'ploughing-prejuizo': {'secao': 'Ireland and Europe',
-                        'titulo': 'National Ploughing Championships operator sees losses double to over €400,000',
-                        'linha_fina': 'Attendance reached 243,000, but events-industry costs weighed.',
-                        'data': '12 December 2026',
-                        'corpo': ["The National Ploughing Association of Ireland (NPAI), which runs the National Ploughing Championships, the country's big farming show, lost €412,483 in the 12 "
-                                  'months to the end of January 2026. The year before, it lost €150,926.',
-                                  'Revenue rose slightly, from €5.96 million to €6.08 million, but costs went from €6.67 million to €6.83 million. A non-cash gain of €364,409 on investments limited '
-                                  'the loss.',
-                                  'The event at Screggan, near Tullamore, Co Offaly, drew 243,000 people after tickets rose by €5. The NPAI is non-profit and gets no grant aid.',
-                                  'Assistant managing director Anna Marie McHugh said a 2026 profit is doubtful. Cash fell from €1.7 million to €1.04 million.'],
-                        'citacao': ('We are always concerned about our losses because we are hugely impacted by pricing in the events industry.', 'Anna Marie McHugh, NPAI')},
- 'cannabis-sono': {'secao': 'Mind and science',
-                   'titulo': 'Cannabis may be ruining your sleep without you realising it',
-                   'linha_fina': 'A study following 1,266 adults for nearly 35 years measured more fragmented sleep in users.',
-                   'data': '11 December 2026',
-                   'corpo': ['Northwestern University researchers used data from the CARDIA study, which has followed Black and white adults in the US since 1985–86. They analysed 1,266 people and '
-                             'recorded their cannabis use at several points over nearly 35 years. The study was published in JAMA Network Open.',
-                             'In middle age, participants wore a wrist sleep monitor for a week and completed questionnaires. Recent use and greater lifetime exposure were linked to poorer sleep: '
-                             'less time asleep in bed, more fragmented sleep and more time awake after falling asleep.',
-                             'But self-rated sleep quality showed no link to cannabis. In other words, users generally did not notice the disruption.',
-                             'The link held after accounting for age, sex, tobacco, alcohol, exercise, depression and other conditions. It is an observational study: it cannot show that cannabis '
-                             'causes the problem.'],
-                   'citacao': ('Our data do not support the belief that cannabis is helpful as a sleep aid.', 'Mercedes R. Carnethon, Northwestern University')},
- 'tregua-natal': {'secao': 'Ireland and Europe',
-                  'titulo': 'EU backs a Christmas and New Year ceasefire in the Ukraine war',
-                  'linha_fina': 'Trump says Putin agreed to pauses at the turn of the year and in early January; 24–26 December is still under discussion.',
-                  'data': '12 December 2026',
-                  'corpo': ['European Council President António Costa on Saturday welcomed the prospect of a Russia-Ukraine ceasefire over Christmas and New Year. He said EU support for Ukraine is '
-                            'unchanged and invited Zelenskyy to Brussels next Thursday to meet Ursula von der Leyen.',
-                            'On Friday, Trump wrote that Putin agreed to a truce from 31 December to 2 January and from 6 to 8 January, plus a major prisoner exchange. Zelenskyy said Ukraine backs '
-                            'three windows: 24–26 December, 31 December–2 January and 6–8 January.',
-                            'According to Axios, Putin agreed only to the year-end and January periods; the 24–26 December truce is still being considered.',
-                            "On Friday, Russian strikes on Zaporizhzhia hit a bus and a minibus, killing 27 and wounding more than 70. The article says Ukraine's air defence lacks Patriot systems."],
-                  'citacao': ('We will take stock of current work across all areas and define the next steps for the new year.', 'António Costa, European Council President')},
- 'powell-jobs-clima': {'secao': 'Environment',
-                       'titulo': "Steve Jobs' widow pledges over €3 billion for climate. Are the super-rich doing enough?",
-                       'linha_fina': 'The money goes to clean energy, sustainable farming and environmental protection over the next decade.',
-                       'data': '12 December 2026',
-                       'corpo': ['Laurene Powell Jobs announced on 7 December that she will put more than €3 billion over the next ten years into the clean-energy transition, sustainable farming and '
-                                 'environmental protection. The money sits in her Waverley Street Foundation. From April, it will be led by Lisa Jackson, a former Apple executive who ran the US EPA '
-                                 'under Obama.',
-                                 "The article compares this with Western European billionaire wealth, up 23.2% to about €3.3 trillion. The Institute for Climate Economics puts the EU's annual "
-                                 'climate investment gap at €344 billion.',
-                                 'Copernicus says November 2026 was the first month with global temperatures averaging more than 2°C above pre-industrial levels.',
-                                 "Oxfam says someone in the EU's richest 0.1% emits in a week what someone in the poorest half emits in a year."],
-                       'citacao': ('I hope they change their minds back.', 'Laurene Powell Jobs, on philanthropists pulling back from climate')},
- 'kai-fu-lee-ia': {'secao': 'Technology',
-                   'titulo': "'Stop being obsessed' with the two AI superpowers, says former Google China president",
-                   'linha_fina': 'Kai-Fu Lee says middle powers should use existing models, and calls European companies inefficient.',
-                   'data': '12 December 2026',
-                   'corpo': ['Kai-Fu Lee, founder of 01.AI and former president of Google China, spoke at the Doha Forum and in an interview with Euronews. He says middle powers and developing '
-                             'nations should not try to build frontier AI models, but use existing ones for growth.',
-                             'Lee says the US and China will lead for the foreseeable future. He calls European companies "entrenched" and "grossly inefficient", and says they must change their '
-                             'business models or lose to AI-agent competitors.',
-                             'He predicts a wipeout of many knowledge-worker jobs and suggests a universal basic income.',
-                             'The article also covers cyber risks, such as hackers hitting hundreds of European supermarket refrigerators in October and November.'],
-                   'citacao': ("The US and China are going to be the best for the foreseeable future. That's not a battle that's worth fighting.", 'Kai-Fu Lee, 01.AI')},
+EN = {'ministra-registro': {'secao': 'Ireland and Europe',
+                       'titulo': 'A friend of 20 years or nine months? Call for the Health Minister to correct the Dáil record',
+                       'linha_fina': 'Aontú\'s Peadar Tóibín says the minister\'s story "keeps changing".',
+                       'data': '13 December 2026',
+                       'corpo': ['A follow-up to the Health Minister story. Aontú leader Peadar Tóibín has asked Jennifer Carroll MacNeill to correct the Dáil record. According to the Irish Mail on '
+                                 'Sunday, the patient she called a friend of more than 20 years had known her for only nine months.',
+                                 "The patient is at the centre of the case in which former HSE chief Bernard Gloster reportedly contacted a hospital chief executive on the minister's behalf. Carroll "
+                                 'MacNeill denies seeking preferential treatment.',
+                                 'Children\'s Minister Norma Foley said there had been "extensive discussions" before the confidence vote. The HSE is investigating the patient-data leak that appears '
+                                 'to underpin the stories.',
+                                 'Labour\'s Marie Sherlock called the allegations "dangerous", and Sinn Féin\'s Rose Conway-Walsh called the confidence vote result "absolutely astounding".'],
+                       'citacao': ('I believe the Minister has a responsibility now to actually correct the record of the Dáil in terms of this.', 'Peadar Tóibín, Aontú leader')},
+ 'trinity-ciberataque': {'secao': 'Ireland and Europe',
+                         'titulo': 'Trinity College systems disrupted after a "cybersecurity incident"',
+                         'linha_fina': 'Students could not reach exam timetables; the university says exams go ahead.',
+                         'data': '13 December 2026',
+                         'corpo': ['Trinity College Dublin had a partial IT outage on Sunday. Students trying to reach exam timetables and other information were affected.',
+                                   'The college called it an "external cybersecurity incident" and said it contained it by taking some systems offline. Access is being restored step by step.',
+                                   "Trinity says there is no evidence that data has been compromised, and this week's exams go ahead as planned. Updates will be posted on tcd.ie."],
+                         'citacao': ('There is no evidence that data has been compromised.', 'Trinity College Dublin')},
+ 'rete-ovarii': {'secao': 'Mind and science',
+                 'titulo': 'A forgotten part of the female body may hold clues to infertility and cancer',
+                 'linha_fina': 'The cells that support eggs come from two origins, one of them the little-known rete ovarii.',
+                 'data': '12 December 2026',
+                 'corpo': ['Researchers at the University of Geneva, led by Serge Nef, studied how ovaries form. The work was published in PNAS.',
+                           'They found that granulosa cells, which surround and support developing eggs in follicles, come from two separate cell populations, not one. One is linked to the rete '
+                           'ovarii, a small duct structure first described in 1870 and little studied since.',
+                           'Using cell tracing, microscopy and computational analysis, the team examined nearly 200,000 human and mouse cells. A similar early cell organisation also appeared in '
+                           'humans.',
+                           'The authors say this could help fertility and gynaecological cancer research, because the gene PAX8 is found both in rete ovarii cells and in some ovarian cancer cells. '
+                           'This is lab research, mainly in mice.']},
+ 'atreju-direita': {'secao': 'Ireland and Europe',
+                    'titulo': "Atreju: Europe's right seeks common ground, but Meloni, Le Pen and Abascal stay divided",
+                    'linha_fina': "Meloni's party festival closed in Rome with splits over Ukraine, Brussels and alliances for 2027.",
+                    'data': '13 December 2026',
+                    'corpo': ["Atreju, the annual youth festival of Giorgia Meloni's Brothers of Italy, closed in Rome after ten days. It gathered figures from the nationalist right but exposed "
+                              'splits over Ukraine, Brussels and EU alliances ahead of 2027.',
+                              'Marine Le Pen spoke the previous Sunday, introduced by Matteo Salvini; Meloni did not share the stage with her. Forza Italia\'s Antonio Tajani said he was "worried" '
+                              'about EU stability if Le Pen wins in France.',
+                              'Santiago Abascal of Vox, which has 52 MPs in Spain (19 more than in 2023), called for a Rome–Madrid–Paris axis. Vox is still negotiating a government deal with the '
+                              'Partido Popular.',
+                              'According to the article, David Lisnard now seems to be overtaking Le Pen in French polls. Italy is expected to vote in 2027.'],
+                    'citacao': ('There is no event in Europe comparable to Atreju.', 'Giorgia Meloni, closing the event')},
+ 'pfas-liguria': {'secao': 'Environment',
+                  'titulo': "'We avoid it even to brush our teeth': forever chemicals on the Italian Riviera",
+                  'linha_fina': 'Two Ligurian towns have been unable to use tap water for nearly three months.',
+                  'data': '13 December 2026',
+                  'corpo': ['In late September, PFAS, the so-called "forever chemicals", were found in the drinking-water wells of Borgio Verezzi and Pietra Ligure, two seaside towns in Liguria. '
+                            'Tens of thousands of residents have relied on water tankers for nearly three months, and cannot use tap water even for cooking.',
+                            'On 13 November, the regional agency ARPAL measured PFOA more than 300 times the legal limit in a well at Finale Ligure. By 23 November, PFAS had been found in all ten of '
+                            "Pietra Ligure's wells.",
+                            'Activated-carbon filters are expected to cost about €3 million and will only be ready in March. Two former landfills and illegal dumping from the 1980s are suspected, '
+                            'but nothing has been proven.',
+                            'The Forever Pollution Project counts about 23,000 contaminated sites in Europe, 2,300 of them high-risk. Clean-up could cost up to €2 trillion over 20 years.'],
+                  'citacao': ('We avoid using it even to brush our teeth.', 'Raimonda Tatti, Borgio Verezzi resident')},
+ 'meta-fora-do-ar': {'secao': 'Technology',
+                     'titulo': 'Instagram, WhatsApp and Facebook down in a major global Meta outage',
+                     'linha_fina': 'Problem reports surged at about 4:40am Irish time today.',
+                     'data': '14 December 2026',
+                     'corpo': ["A global outage hit Meta's services on Monday morning: Instagram, WhatsApp, Facebook, Messenger and the Muse AI assistant.",
+                               'On Downdetector, reports surged at about 5:43 Central European Time. In the US, more than 34,630 people reported Instagram problems in the first half hour, and '
+                               'thousands more in Spain, the UK, India and Australia.',
+                               'Instagram showed an error on refresh, Facebook logins failed and WhatsApp messages stalled.',
+                               'When the article was published, Meta had not explained the cause or given a recovery estimate. Its business status page showed "high disruptions" for the WhatsApp '
+                               'Business Platform and Facebook Ads Manager.']},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
