@@ -1,71 +1,72 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'ministra-registro': {'secao': 'Ireland and Europe',
-                       'titulo': 'A friend of 20 years or nine months? Call for the Health Minister to correct the Dáil record',
-                       'linha_fina': 'Aontú\'s Peadar Tóibín says the minister\'s story "keeps changing".',
-                       'data': '13 December 2026',
-                       'corpo': ['A follow-up to the Health Minister story. Aontú leader Peadar Tóibín has asked Jennifer Carroll MacNeill to correct the Dáil record. According to the Irish Mail on '
-                                 'Sunday, the patient she called a friend of more than 20 years had known her for only nine months.',
-                                 "The patient is at the centre of the case in which former HSE chief Bernard Gloster reportedly contacted a hospital chief executive on the minister's behalf. Carroll "
-                                 'MacNeill denies seeking preferential treatment.',
-                                 'Children\'s Minister Norma Foley said there had been "extensive discussions" before the confidence vote. The HSE is investigating the patient-data leak that appears '
-                                 'to underpin the stories.',
-                                 'Labour\'s Marie Sherlock called the allegations "dangerous", and Sinn Féin\'s Rose Conway-Walsh called the confidence vote result "absolutely astounding".'],
-                       'citacao': ('I believe the Minister has a responsibility now to actually correct the record of the Dáil in terms of this.', 'Peadar Tóibín, Aontú leader')},
- 'trinity-ciberataque': {'secao': 'Ireland and Europe',
-                         'titulo': 'Trinity College systems disrupted after a "cybersecurity incident"',
-                         'linha_fina': 'Students could not reach exam timetables; the university says exams go ahead.',
-                         'data': '13 December 2026',
-                         'corpo': ['Trinity College Dublin had a partial IT outage on Sunday. Students trying to reach exam timetables and other information were affected.',
-                                   'The college called it an "external cybersecurity incident" and said it contained it by taking some systems offline. Access is being restored step by step.',
-                                   "Trinity says there is no evidence that data has been compromised, and this week's exams go ahead as planned. Updates will be posted on tcd.ie."],
-                         'citacao': ('There is no evidence that data has been compromised.', 'Trinity College Dublin')},
- 'rete-ovarii': {'secao': 'Mind and science',
-                 'titulo': 'A forgotten part of the female body may hold clues to infertility and cancer',
-                 'linha_fina': 'The cells that support eggs come from two origins, one of them the little-known rete ovarii.',
-                 'data': '12 December 2026',
-                 'corpo': ['Researchers at the University of Geneva, led by Serge Nef, studied how ovaries form. The work was published in PNAS.',
-                           'They found that granulosa cells, which surround and support developing eggs in follicles, come from two separate cell populations, not one. One is linked to the rete '
-                           'ovarii, a small duct structure first described in 1870 and little studied since.',
-                           'Using cell tracing, microscopy and computational analysis, the team examined nearly 200,000 human and mouse cells. A similar early cell organisation also appeared in '
-                           'humans.',
-                           'The authors say this could help fertility and gynaecological cancer research, because the gene PAX8 is found both in rete ovarii cells and in some ovarian cancer cells. '
-                           'This is lab research, mainly in mice.']},
- 'atreju-direita': {'secao': 'Ireland and Europe',
-                    'titulo': "Atreju: Europe's right seeks common ground, but Meloni, Le Pen and Abascal stay divided",
-                    'linha_fina': "Meloni's party festival closed in Rome with splits over Ukraine, Brussels and alliances for 2027.",
-                    'data': '13 December 2026',
-                    'corpo': ["Atreju, the annual youth festival of Giorgia Meloni's Brothers of Italy, closed in Rome after ten days. It gathered figures from the nationalist right but exposed "
-                              'splits over Ukraine, Brussels and EU alliances ahead of 2027.',
-                              'Marine Le Pen spoke the previous Sunday, introduced by Matteo Salvini; Meloni did not share the stage with her. Forza Italia\'s Antonio Tajani said he was "worried" '
-                              'about EU stability if Le Pen wins in France.',
-                              'Santiago Abascal of Vox, which has 52 MPs in Spain (19 more than in 2023), called for a Rome–Madrid–Paris axis. Vox is still negotiating a government deal with the '
-                              'Partido Popular.',
-                              'According to the article, David Lisnard now seems to be overtaking Le Pen in French polls. Italy is expected to vote in 2027.'],
-                    'citacao': ('There is no event in Europe comparable to Atreju.', 'Giorgia Meloni, closing the event')},
- 'pfas-liguria': {'secao': 'Environment',
-                  'titulo': "'We avoid it even to brush our teeth': forever chemicals on the Italian Riviera",
-                  'linha_fina': 'Two Ligurian towns have been unable to use tap water for nearly three months.',
-                  'data': '13 December 2026',
-                  'corpo': ['In late September, PFAS, the so-called "forever chemicals", were found in the drinking-water wells of Borgio Verezzi and Pietra Ligure, two seaside towns in Liguria. '
-                            'Tens of thousands of residents have relied on water tankers for nearly three months, and cannot use tap water even for cooking.',
-                            'On 13 November, the regional agency ARPAL measured PFOA more than 300 times the legal limit in a well at Finale Ligure. By 23 November, PFAS had been found in all ten of '
-                            "Pietra Ligure's wells.",
-                            'Activated-carbon filters are expected to cost about €3 million and will only be ready in March. Two former landfills and illegal dumping from the 1980s are suspected, '
-                            'but nothing has been proven.',
-                            'The Forever Pollution Project counts about 23,000 contaminated sites in Europe, 2,300 of them high-risk. Clean-up could cost up to €2 trillion over 20 years.'],
-                  'citacao': ('We avoid using it even to brush our teeth.', 'Raimonda Tatti, Borgio Verezzi resident')},
- 'meta-fora-do-ar': {'secao': 'Technology',
-                     'titulo': 'Instagram, WhatsApp and Facebook down in a major global Meta outage',
-                     'linha_fina': 'Problem reports surged at about 4:40am Irish time today.',
-                     'data': '14 December 2026',
-                     'corpo': ["A global outage hit Meta's services on Monday morning: Instagram, WhatsApp, Facebook, Messenger and the Muse AI assistant.",
-                               'On Downdetector, reports surged at about 5:43 Central European Time. In the US, more than 34,630 people reported Instagram problems in the first half hour, and '
-                               'thousands more in Spain, the UK, India and Australia.',
-                               'Instagram showed an error on refresh, Facebook logins failed and WhatsApp messages stalled.',
-                               'When the article was published, Meta had not explained the cause or given a recovery estimate. Its business status page showed "high disruptions" for the WhatsApp '
-                               'Business Platform and Facebook Ads Manager.']},
+EN = {'mcentee-vazamento': {'secao': 'Ireland and Europe',
+                       'titulo': "Leak of patient details a 'new low' in Irish politics, McEntee says",
+                       'linha_fina': 'The Foreign Affairs Minister says it may be a crime, and the HSE is investigating.',
+                       'data': '14 December 2026',
+                       'corpo': ['Helen McEntee, Minister for Foreign Affairs, said the leaking of confidential details about a patient\'s hospital treatment to "get at" Health Minister Jennifer '
+                                 'Carroll MacNeill was a "new low" in Irish politics.',
+                                 'Speaking to reporters in Brussels on Monday, she called the leak a "serious breach" and said the Opposition had not treated it seriously.',
+                                 'McEntee said "there is a potential for this to be a criminal offence", depending on the type of information and how it was shared. The HSE has opened an '
+                                 'investigation into the leak, first reported by the Irish Daily Mail and the Mail on Sunday.',
+                                 'She also noted it is public that the Minister\'s office engaged directly with "a very senior person" in a hospital about the patient.',
+                                 "The Minister survived a Dáil confidence vote after weeks of controversy that began with Anne O'Connor's removal as HSE chief and grew when Cork University Hospital "
+                                 'chief executive Jennifer Kearney told a committee she felt "threatened" in a conversation with the Minister.'],
+                       'citacao': ("Unfortunately it's not been treated seriously by the Opposition.", 'Helen McEntee, Minister for Foreign Affairs')},
+ 'taoiseach-g20': {'secao': 'Ireland and Europe',
+                   'titulo': "'This war must end': Taoiseach urges a united Europe on Russia at the G20",
+                   'linha_fina': 'Micheál Martin arrived at the Florida summit, which did not invite Zelenskiy.',
+                   'data': '14 December 2026',
+                   'corpo': ['At the opening of the G20 summit in Florida, Taoiseach Micheál Martin condemned the invasion of Ukraine and called on Vladimir Putin to "stop the indiscriminate killing '
+                             'of innocent civilians".',
+                             'The absence of Ukrainian president Volodymyr Zelenskiy from the invitation list drawn up by Donald Trump was the most controversial aspect of the gathering.',
+                             'Martin said it was important that the European Union is united, and that he had spoken to Ursula von der Leyen and UN Secretary General Antonio Guterres.',
+                             'On trade, he said he believed the EU and the US had reached a deal and that it is "very important" to keep it. To Irish companies in Miami, he said some are facing '
+                             'higher prices, particularly for construction materials.'],
+                   'citacao': ('They have fundamentally violated the UN charter in invading Ukraine.', 'Micheál Martin, Taoiseach')},
+ 'cte-nfl': {'secao': 'Mind and science',
+             'titulo': 'Nearly 3 in 4 deceased NFL players had a degenerative brain disease',
+             'linha_fina': 'A Boston study estimates how common CTE, the disease linked to repeated head impacts, really is.',
+             'data': '13 December 2026',
+             'corpo': ['Boston University researchers estimate that nearly three in four NFL players who died between 2008 and 2023 had brain changes typical of CTE, chronic traumatic '
+                       'encephalopathy. The study was published in JAMA Network Open.',
+                       "Of 387 former players' brains examined, 362 (94%) showed some degree of CTE. But families of players with cognitive symptoms were about five times as likely to donate, so the "
+                       'team adjusted the figure.',
+                       'Using records of all 2,362 NFL players who died in the period, the estimate for the whole group was 74.5%.',
+                       'For comparison, CTE is found in fewer than 1% of donors to community brain banks in the US, Australia, Austria and Brazil. Earlier research found former NFL players develop '
+                       'dementia four times as often as the general population.',
+                       'The estimate applies only to former players who have died, not to living or current players.']},
+ 'vistos-russos': {'secao': 'Ireland and Europe',
+                   'titulo': 'Denmark and Italy clash over a visa ban for Russian tourists',
+                   'linha_fina': 'The split surfaced at a meeting of EU foreign ministers on Monday.',
+                   'data': '14 December 2026',
+                   'corpo': ['Danish Foreign Minister Lars Løkke Rasmussen called for a ban on non-essential visas for Russians. He called it a "paradox" that Russian tourists travel "freely" across '
+                             'Schengen while Moscow carries out sabotage.',
+                             'Last year the EU issued 477,478 visas to Russian tourists, mostly for Italy, Spain and France. Denmark tried, without success, to add the ban to the sanctions package '
+                             'approved on Friday.',
+                             'Finland, Sweden, Estonia, Latvia, Lithuania, Poland and the Netherlands back the idea. Italy\'s Antonio Tajani said a ban would be "problematic" because it would treat '
+                             'everyone as a suspect.',
+                             'EU foreign policy chief Kaja Kallas said the bloc must be "creative". France has pledged to halve visas for Russian tourists in 2027.'],
+                   'citacao': ('Banning everything seems a bit complicated to me.', 'Antonio Tajani, Italian Foreign Minister')},
+ 'portugal-renovaveis': {'secao': 'Environment',
+                         'titulo': 'Portugal generated almost 77% of its electricity from renewables in November',
+                         'linha_fina': 'Wind led, and the country avoided €189 million in gas imports.',
+                         'data': '14 December 2026',
+                         'corpo': ["According to the APREN association's bulletin, renewables produced 76.9% of mainland Portugal's electricity in November: 3,091 GWh out of 4,021 GWh.",
+                                   'Wind led with 38.9%, followed by hydropower at 25.1%, solar at 7.8% and bioenergy at 5.1%.',
+                                   'The month had 105 hours of 100% renewable supply, and the country avoided €189.3 million in natural gas imports.',
+                                   'From January to November, 73.7% of electricity was renewable, 1.4 points less than a year earlier. Portugal ranks fourth in Europe, behind Norway, Denmark and '
+                                   'Austria.']},
+ 'ue-ia-industrial': {'secao': 'Technology',
+                      'titulo': 'Europe has 12 to 18 months to catch up with the US and China in industrial AI',
+                      'linha_fina': "The EU holds less than 5% of the world's AI computing capacity.",
+                      'data': '14 December 2026',
+                      'corpo': ['The EU has less than 5% of global AI computing capacity. China has 15% and the US 75%. Europe also has only 6% of AI companies and 3% of AI patents.',
+                                'EU Special Envoy Jim Hagemann Snabe warned the European Commission that Europe has 12 to 18 months to catch up.',
+                                'His plan brings AI to sectors such as healthcare, transport, manufacturing, agri-food and robotics. Priorities include domain-specific AI models, more computing '
+                                'capacity and chip design.',
+                                'He also calls for shared industrial data, less red tape without losing safety, faster certification and more funding for high-risk projects.']},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
