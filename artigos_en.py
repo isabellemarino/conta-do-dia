@@ -1,75 +1,72 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'cidadania-lei': {'secao': 'Ireland and Europe',
-                   'titulo': "Citizenship changes 'constitutionally sound', says Justice Minister",
-                   'linha_fina': 'The Bill raises the residence period for naturalisation from five to eight years.',
-                   'data': '15 December 2026',
-                   'corpo': ["Justice Minister Jim O'Callaghan defended the new nationality and citizenship Bill, approved by Cabinet last week, on RTÉ radio. He said he had received advice on its "
-                             'constitutionality.',
-                             'The Bill raises the residence period required for naturalisation from five to eight years. For spouses and civil partners of Irish citizens, it rises from three to five '
-                             'years.',
-                             'It also adds English or Irish language and civic knowledge requirements. Time spent on temporary permissions, such as the protection given to Ukrainian refugees, will '
-                             'not count; the Minister said a scheme would be set up for those cases.',
-                             'Research by the Migrant Rights Centre of Ireland, published this week, found 63% of immigrant health and social care workers would consider leaving Ireland.',
-                             'O\'Callaghan said the State has a responsibility to have "certain tests" for people becoming citizens.'],
-                   'citacao': ('At present, Ireland has the most lax laws regulating citizenship in the EU.', "Jim O'Callaghan, Justice Minister")},
- 'triplo-bloqueio-carta': {'secao': 'Ireland and Europe',
-                           'titulo': "No Opposition party backs Independent Ireland's triple lock letter to the President",
-                           'linha_fina': 'The party wants Catherine Connolly to consult the Council of State on the troop deployment law.',
-                           'data': '15 December 2026',
-                           'corpo': ['Independent Ireland leader Michael Collins plans to write to President Catherine Connolly asking her to consult the Council of State on the Defence (Amendment) '
-                                     'Bill 2026, which overhauls the triple lock on overseas troop deployments.',
-                                     'So far, the only Opposition politician to agree to sign is Kerry Independent Danny Healy-Rae.',
-                                     'The Bill has passed the Dáil and advanced in the Seanad by 27 votes to 12. Under it, peacekeeping missions could be approved by the Government and Dáil without '
-                                     'a UN Security Council mandate.',
-                                     'Aontú\'s Peadar Tóibín said the party had not decided. Sinn Féin said the initiative could be "letting the Government off the hook".'],
-                           'citacao': ("I'm not sure if a letter from Aontú or Independent Ireland would make any difference to the President's approach to this.", 'Peadar Tóibín, Aontú')},
- 'matematica-criancas': {'secao': 'Mind and science',
-                         'titulo': 'A surprising reason why some children struggle with math',
-                         'linha_fina': 'Vocabulary and reasoning matter as much as numbers, an analysis of 122 test batteries shows.',
-                         'data': '13 December 2026',
-                         'corpo': ['Researchers at Texas A&M University combined results from 122 different cognitive and academic test batteries in a single analysis. The work was published in the '
-                                   'Journal of Intelligence.',
-                                   'Two abilities emerged as the most consistent predictors of math skill: comprehension knowledge (vocabulary, language and verbal reasoning to understand '
-                                   'information) and fluid reasoning (drawing logical conclusions and recognising patterns).',
-                                   'Number sense was also "just as important" and a strong foundation for later skills, so general abilities do not explain everything.',
-                                   'According to professor Daniel Hajovsky, these abilities develop inside and outside the math classroom and can be strengthened with practice.',
-                                   "The authors suggest teachers look at each student's pattern of errors, not just the score, to tell whether difficulties come from language, reasoning or speed."],
-                         'citacao': ("Instead of looking at a student's scores, we can pay attention to the pattern of errors they make.", 'Daniel Hajovsky, Texas A&M University')},
- 'hungria-artigo7': {'secao': 'Ireland and Europe',
-                     'titulo': 'Hungary edges closer to shedding Orbán-era Article 7 procedure',
-                     'linha_fina': 'The European Parliament voted to end the disciplinary procedure.',
-                     'data': '15 December 2026',
-                     'corpo': ['The European Parliament adopted a resolution in Strasbourg calling for the Article 7 procedure against Hungary to be dropped, by 293 votes to 178, with 166 '
-                               'abstentions.',
-                               'The procedure was triggered in 2018, when Viktor Orbán was in power, and can ultimately lead to a country losing its voting rights.',
-                               "The vote split the centrist coalition one week after a new EPP, S&D and Renew agreement. The EPP led the call, seen as a political win for Péter Magyar's Tisza party.",
-                               'Hungary still pays a daily €1 million fine over migration policy, and the Commission has not validated changes to the "child protection law", criticised as '
-                               'anti-LGBTI. Lithuania, which takes over the Council presidency on 1 January, is ready to discuss it.'],
-                     'citacao': ("I've seen that Hungary definitely has done quite a lot.", 'Anna Tenje, Swedish EU affairs minister')},
- 'esqui-calor-asia': {'secao': 'Environment',
-                      'titulo': 'Warm weather and rain shut ski slopes in Japan and South Korea',
-                      'linha_fina': "Resorts delayed the season's opening in a winter shaped by El Niño.",
-                      'data': '15 December 2026',
-                      'corpo': ['Warm weather and heavy rain forced ski resorts in Japan and South Korea to close slopes or delay opening at the start of winter.',
-                                'In South Korea, Muju Deogyusan suspended skiing on 6 December: 72 mm of rain fell in two days and temperatures reached 15.3°C. Vivaldi Park in Hongcheon also closed '
-                                'its slopes temporarily.',
-                                'In Japan, Hakuba Happo-one in Nagano stopped from 8 to 11 December. Fujimi Panorama and Kuju delayed opening by a week.',
-                                'The World Meteorological Organization said El Niño is expected to last into March 2027.'],
-                      'citacao': ('We have to get through the year on winter business, so we are very worried.', 'Muju Ski Rental Association, to Yonhap')},
- 'ia-empregos-risco': {'secao': 'Technology',
-                       'titulo': 'Which jobs are most at risk from AI, and which are safer?',
-                       'linha_fina': 'Only 3.3% of jobs worldwide could be fully automated, says the ILO.',
-                       'data': '15 December 2026',
-                       'corpo': ['A 2025 International Labour Organization report estimated that 24% of the global workforce, around 834 million jobs, is directly exposed to generative AI, which '
-                                 'does not mean those posts will disappear.',
-                                 'According to the ILO, only 3.3% of jobs could be fully automated, or 6.2% in richer countries. Anthropic chief Dario Amodei predicted up to half of white-collar '
-                                 'jobs could vanish within five years.',
-                                 'The consultancy Coface saw fewer administrative, accounting, IT and marketing vacancies in France, Germany and Sweden.',
-                                 'In Europe and Central Asia, 38% of jobs where women are a majority are threatened, against 32% overall. Manual work such as crafts, construction, restaurants, '
-                                 'agriculture and healthcare is harder to replace.'],
-                       'citacao': ('What matters most is the degree of information manipulation.', 'Yann Ferguson, sociologist')},
+EN = {'plano-clima-irlanda': {'secao': 'Ireland and Europe',
+                         'titulo': "Ireland's overdue climate plan criticised for lacking new actions",
+                         'linha_fina': 'The document restates existing policies, and the 2030 target remains far off.',
+                         'data': '16 December 2026',
+                         'corpo': ["Ireland's 2026 climate action plan arrived a year late and now also covers 2027. It proposes no new actions to close the gap to emissions targets; its focus is "
+                                   'removing barriers to implementing what already exists.',
+                                   'According to the Irish Times, many actions listed as "new" had already been announced or agreed in the past year or earlier. The plan lists 18 "climate '
+                                   'priorities".',
+                                   'The legal target is a 51% emissions cut by 2030 compared with 2018. Projections show that, at best, the country will reach about half of that.',
+                                   'Green Party leader Roderic O\'Gorman said the plan would not deliver the step-change needed. Social Democrats TD Jennifer Whitmore called it a "damp squib".',
+                                   "Climate Minister Darragh O'Brien argued that earlier plans had already set out the main policies and technologies needed to reduce emissions."],
+                         'citacao': ('That is not what has been delivered.', 'Deirdre Duffy, Friends of the Earth')},
+ 'renda-artistas': {'secao': 'Ireland and Europe',
+                    'titulo': "'The language was wrong': Minister apologises for artist scheme rejection emails",
+                    'linha_fina': 'More than 10,000 people applied for 2,000 places on the Basic Income for the Arts.',
+                    'data': '16 December 2026',
+                    'corpo': ['Minister of State Charlie McConalogue apologised in the Dáil, on behalf of the Department of Culture, for emails sent to artists who did not get into the Basic Income '
+                              'for the Arts scheme.',
+                              'The emails said applications fell "below the threshold for assessment". The Minister said this referred to randomised numbers, not quality: each applicant got a random '
+                              'number, and assessment stopped once 2,000 met the criteria.',
+                              'There were more than 10,000 applications for 2,000 places. Those selected get €325 a week for three years; the scheme costs €34.4 million a year.',
+                              'The first 644 artists were paid on 11 December. Sinn Féin criticised a "botched process", and the Government says the process is under review.'],
+                    'citacao': ('Language and words matter and the language was wrong in this instance.', 'Charlie McConalogue, Minister of State')},
+ 'arginina-alzheimer': {'secao': 'Mind and science',
+                        'titulo': "A simple amino acid reduces Alzheimer's damage in mice",
+                        'linha_fina': 'Arginine lowered amyloid plaques in the brains of lab animals.',
+                        'data': '15 December 2026',
+                        'corpo': ['Researchers at Kindai University in Japan reported that oral arginine, an amino acid, reduced the build-up of toxic amyloid proteins in two animal models of '
+                                  "Alzheimer's: fruit flies and mice. The study was published in Neurochemistry International.",
+                                  'In lab tests, arginine stopped Aβ42 aggregates from forming, and higher concentrations gave a stronger effect.',
+                                  'In mice, treatment significantly reduced amyloid plaques, and the animals did better on behavioural tests. Activity of inflammation-related genes also fell.',
+                                  'Note: the doses were designed for research and do not match supplements on the market. The results do not show that taking arginine prevents or treats the disease; '
+                                  'more animal and human studies are needed.',
+                                  'Because arginine is already used clinically in Japan and is cheap, it could be repurposed as a drug, shortening development.'],
+                        'citacao': ('Our study demonstrates that arginine can suppress Aβ aggregation both in vitro and in vivo.', 'Yoshitaka Nagai, Kindai University')},
+ 'ue-india-acordo': {'secao': 'Ireland and Europe',
+                     'titulo': 'EU seals landmark trade deal with India',
+                     'linha_fina': 'After almost 20 years of talks, the pact creates a market of two billion people.',
+                     'data': '16 December 2026',
+                     'corpo': ['The European Union and India struck a free trade agreement after nearly two decades of negotiations. Together they form a market of two billion people.',
+                               'Brussels expects the deal to save European exporters €4 billion a year in tariffs and to double EU exports to India. Ursula von der Leyen called it the "mother of all '
+                               'deals".',
+                               'Indian Prime Minister Narendra Modi travelled to Brussels to dine with EU leaders before the European Council summit, which also covers competitiveness, European '
+                               'Central Bank appointments and support for Ukraine.',
+                               'On the same day, Volodymyr Zelenskyy criticised delays in US air-defence missile deliveries and repeated that he would step down if that secured an end to the war.']},
+ 'amazonia-para-fogo': {'secao': 'Environment',
+                        'titulo': 'The Amazon keeps burning in Pará, with most fires blamed on people',
+                        'linha_fina': 'The state accounts for about 60% of the area burned in the Amazon this year.',
+                        'data': '16 December 2026',
+                        'corpo': ['Pará accounts for about 60% of all the area burned in the Amazon in 2026: more than 3.4 million hectares, 43% above the historical median, according to Federal '
+                                  'University of Rio de Janeiro satellite data.',
+                                  "In just the first six days of December, Brazil's space institute INPE recorded 758 fire hotspots in the state.",
+                                  'The federal government sent about 1,400 personnel, joined by 516 state professionals and 1,048 volunteer firefighters. Ibama has embargoed about 150,000 hectares.',
+                                  'El Niño reduced rainfall in the Amazon this year, leaving vegetation drier and more flammable.'],
+                        'citacao': ('Someone lit this fire, someone started the countless fires that have been taking place here in Pará.', 'Márcio Yule, Prevfogo/Ibama, to AFP')},
+ 'hackers-servicos': {'secao': 'Technology',
+                      'titulo': "'It's easy and it hurts': why hackers target Europe's essential services",
+                      'linha_fina': 'Hospitals, supermarkets and a Norwegian energy giant are among recent targets.',
+                      'data': '16 December 2026',
+                      'corpo': ['Cyberattacks on essential services are becoming more frequent across Europe. A recent wave hit healthcare facilities, supermarkets and a major Norwegian energy '
+                                'company.',
+                                "Suspicion falls on hacking groups linked to Russia, Iran and China. But according to expert Jérémy Grandclaudon, of Wallonia's digital agency, identifying attackers "
+                                'is very hard, and even strong evidence should be treated with caution.',
+                                'He says the biggest mistake European governments make is a lack of sustained investment. Businesses can take months to fix known vulnerabilities.',
+                                "He singles out Europe's power grid as especially vulnerable in winter."],
+                      'citacao': ("It's easy and it hurts, and it's very, very visible.", 'Jérémy Grandclaudon, cybersecurity expert')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
