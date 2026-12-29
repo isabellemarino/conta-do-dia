@@ -1,75 +1,83 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'presentes-revenda': {'secao': 'Ireland and Europe',
-                       'titulo': 'Reselling unwanted Christmas gifts soars as online marketplaces grow',
-                       'linha_fina': '7% of Irish consumers plan to sell unwanted presents online. Among young adults, 17%.',
-                       'data': '26 December 2026',
-                       'corpo': ['Research suggests the number of people selling unwanted Christmas presents will jump 700 per cent compared with 2024.',
-                                 'According to the CCPC, the consumer watchdog, 7% of consumers plan to sell presents online. Among young adults it is 17%. Two years ago it was just 1%, and last '
-                                 'year 3%.',
-                                 'Regifting remains the most likely fate. 10% will leave the gift unopened at home.',
-                                 '43% rarely or never include a gift receipt, and only 6% would ask for one to return or exchange.',
-                                 'The CCPC notes shops are not legally obliged to accept change-of-mind returns for in-store purchases, but many have returns policies, some extended into January.']},
- 'vibecessao': {'secao': 'Ireland and Europe',
-                'titulo': "Ireland's 'vibecession': the economy is fine, the mood is not",
-                'linha_fina': 'Opinion column: strong growth and low unemployment, but ever more expensive homes.',
-                'data': '26 December 2026',
-                'corpo': ['This is an opinion column. The ESRI raised its forecast for domestic growth: 3.1% in 2026 and 3.5% in 2027.',
-                          'Unemployment remains under 5%.',
-                          'Still, people feel low. Between 2020 and 2025, the median price first-time buyers paid for a new home rose 26.5%, while median earnings rose only 14.1%.',
-                          "The columnist expects a 2027 of 'more of the same', with risks such as an AI bubble bursting and the French presidential election."],
-                'citacao': ("Some people have said it's like a 'vibecession', and the vibe isn't good out there.", 'Micheál Martin, Taoiseach')},
- 'autismo-genes-conexao': {'secao': 'Mind and science',
-                           'titulo': "Autism's many genetic causes may share a surprising biological connection",
-                           'linha_fina': 'In mice, different genes affected the same cells, and many changes looked like temporary delays.',
-                           'data': '26 December 2026',
-                           'corpo': ['A team at the Institute of Science and Technology Austria, led by Gaia Novarino, analysed more than 250 brain samples from male and female mice at several '
-                                     'stages of development.',
-                                     'Mutations in different autism-linked genes affected many of the same cell types and processes, especially early in brain development. Each model also had its '
-                                     'own signature.',
-                                     'Many changes looked like temporary delays in how cells mature and connect, not permanent defects. By about two weeks after birth, many differences had begun to '
-                                     'fade.',
-                                     'Females responded differently from males, so biological sex matters in these processes.',
-                                     'The study is in mice and was published in Nature.'],
-                           'citacao': ('Our findings advocate for therapeutic approaches that are stage-specific, sex-specific, and trajectory-specific.', 'Gaia Novarino, ISTA')},
- 'servia-eleicao': {'secao': 'Ireland and Europe',
-                    'titulo': "Serbia's student-backed Radomir Saičić claims decisive election victory",
-                    'linha_fina': "Vučić's party boycotted the vote. The figures are still preliminary.",
-                    'data': '27 December 2026',
-                    'corpo': ["Radomir Saičić, a 65-year-old chemistry academic running for the Student List, claimed victory in Serbia's presidential election.",
-                              "According to the Student List's own preliminary results, he won 86.6% of the vote. This is not yet the official result.",
-                              "Aleksandar Vučić's Serbian Progressive Party boycotted the vote after detentions and investigations into alleged abuses of power. More than 6.4 million people were "
-                              'eligible, and turnout was around 30%.',
-                              "The role is largely ceremonial, with a five-year term, but the president nominates the prime minister. The vote came two months after the Student List's landslide in "
-                              'parliamentary elections.'],
-                    'citacao': ('wanted a better and more beautiful Serbia', 'Radomir Saičić, on those who voted')},
- 'cazaquistao-data-center': {'secao': 'Environment',
-                             'titulo': 'Kazakhstan pushes ahead with a coal-powered data centre valley',
-                             'linha_fina': 'The 1 GW project sits in a coal town, and the environment ministry says it has received no documents.',
-                             'data': '27 December 2026',
-                             'corpo': ["Kazakhstan plans Central Asia's largest data centre campus in Ekibastuz, a coal hub. The government says it could reach 1 GW by 2029.",
-                                       'The first phase is three data centres totalling 304 MW by end-2027. Power will cost 2.5 US cents per kWh, fixed for five years.',
-                                       "The local power plant already accounts for about 34% of the region's industrial air pollution. At 1 GW, the campus could need 3-5 million tonnes of coal a "
-                                       'year, according to an air-quality group.',
-                                       'Planned water use is about 839,500 cubic metres a year. The Ministry of Ecology says it has not received any project documents.'],
-                             'citacao': ('We live in an interesting time when Big Tech and artificial intelligence have extended the life of coal power.',
-                                         'Zhuldyz Saulebekova, Almaty Air Initiative')},
- 'dolar-ia-euro': {'secao': 'Economy and technology',
-                   'titulo': "The 'AI dollar' is crushing the euro. Could parity be next in 2027?",
-                   'linha_fina': 'The euro lost about 9% against the dollar in 2026, its worst year since 2015.',
-                   'data': '26 December 2026',
-                   'corpo': ['The euro fell about 9.1% against the dollar in 2026. In January it was above $1.20; on 16 December it hit $1.0662.',
-                             'The AI boom has helped the US economy: it grew 4.3% annualised in the third quarter, against about 1.6% in the eurozone.',
-                             'Interest rates matter too: the ECB raised rates three times in 2026, to 2.75%, but US rates remain much higher.',
-                             'For end-2027, banks forecast between $1.05 and $1.16 per euro. None has parity (one to one) as its central case.'],
-                   'citacao': ('The Euro looks unable to recover recent losses until there is resolution in French politics.', 'Deutsche Bank')},
+EN = {'pobreza-infantil': {'secao': 'Ireland and Europe',
+                      'titulo': '€180m earmarked to tackle child poverty in 2027',
+                      'linha_fina': 'Most goes to low-income families, with another rise in the Child Support Payment.',
+                      'data': '28 December 2026',
+                      'corpo': ['The Government has earmarked more than €180m in extra Budget 2027 funding for the most vulnerable children and families. A '
+                                "Taoiseach's department report puts it at €184m.",
+                                'The bulk, €138m, is a social welfare package for children in low-income households, including a further increase in the Child '
+                                'Support Payment.',
+                                'The goal is to cut consistent child poverty to around 3% by 2030. The latest CSO figure, for 2025, is 7.8% of children, down '
+                                'from 8.5% in 2024.',
+                                'Since 2018, the weekly Child Support Payment has risen 82% for under-12s and 145% for those aged 12 and over. Ten new family '
+                                'resource centres will open.'],
+                      'citacao': ('Targeted spending to support families and children at risk of poverty has a positive long-term impact.',
+                                  'Simon Harris, Tánaiste')},
+ 'fiv-cork': {'secao': 'Ireland and Europe',
+              'titulo': 'Fertility clinic operators question plans to locate national IVF centre in Cork',
+              'linha_fina': 'The HSE wants to open the centre in 2027, in rented premises on Lee Road.',
+              'data': '28 December 2026',
+              'corpo': ['The owners of the Waterstone and Sims IVF clinics wrote to the Health Minister opposing the HSE plan to put the national assisted '
+                        'reproduction centre in Cork. The letter was released under FOI.',
+                        'The centre is due to open in 2027, in small rented premises on Lee Road, Cork.',
+                        'The two clinics say they already do more than 1,200 treatment cycles a year in Cork. The new centre would do about 500 a year, five '
+                        'days a week.',
+                        'Public IVF began in September 2023 with a €30m annual budget. More than 4,500 couples have been referred: about 50% from Dublin and '
+                        '35% from Munster. The HSE says there are no waiting lists.'],
+              'citacao': ('Cork is not geographically central nationally.', 'Dr John Waterstone, Waterstone Clinic')},
+ 'guterres-portugal': {'secao': 'Ireland and Europe',
+                       'titulo': "Guterres, longing for a 'normal life', rules out return to public life in Portugal",
+                       'linha_fina': 'His second UN term ends on 31 December.',
+                       'data': '28 December 2026',
+                       'corpo': ['António Guterres ruled out a return to public life in Portugal after two terms as UN Secretary-General, in an interview with '
+                                 'the Lusa agency in New York.',
+                                 'His term ends on 31 December 2026. He returns to Portugal early in 2027 and has not decided what he will do next.',
+                                 'The US owes the UN about $3 billion. Guterres said the organisation avoided financial collapse by saving early.',
+                                 'He noted 49 Security Council vetoes between 2016 and 2025, against 19 in the previous decade. A public tribute is set for 25 '
+                                 'January in Lisbon.'],
+                       'citacao': ('No, I am not going to get involved in public life in Portugal. I think I have already given enough to that cause.',
+                                   'António Guterres')},
+ 'peru-energia-el-nino': {'secao': 'Environment',
+                          'titulo': 'Peru declares nationwide electricity emergency until May 2027 over El Niño risks',
+                          'linha_fina': 'Heat could overload the grid and push up power demand.',
+                          'data': '28 December 2026',
+                          'corpo': ["Peru's government has declared an electricity emergency across the whole country from 1 January to 31 May 2027.",
+                                    'The aim is to head off supply problems linked to El Niño: higher demand, heat strain on infrastructure and overload risk '
+                                    'on networks.',
+                                    "Special rules apply where maximum temperatures exceed the same month's previous-year average by more than 2°C.",
+                                    'Suppliers get more leeway on voltage between 11:00 and 17:00 and will not be penalised for heat-caused cuts. The '
+                                    'government will urge people to use non-essential appliances outside peak hours.']},
+ 'chamadas-holograficas': {'secao': 'Technology',
+                           'titulo': 'How close are we to making holographic calls from home?',
+                           'linha_fina': 'Trials exist, but they are expensive or still in the lab.',
+                           'data': '28 December 2026',
+                           'corpo': ['Meta began rolling out WhatsApp Hologram in December to adults in the US, with Ray-Ban Display glasses. In practice, the '
+                                     'other caller sees a 2D video of an avatar.',
+                                     'Researchers at KAIST in South Korea recorded objects with a laser and could refocus after the shot, at about 28 frames '
+                                     'per second. But the images were grainy, single-colour, and no real call was made.',
+                                     'Google already sells its Beam system, with HP, in France, Germany and the UK. Each unit costs about €35,000, so about '
+                                     '€70,000 for both ends of a call.',
+                                     'In a study of 50 people, 3D calls felt more enjoyable and closer, but most still preferred ordinary video because it is '
+                                     'more convenient.']},
+ 'ia-muda-opiniao': {'secao': 'Mind and science',
+                     'titulo': "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
+                     'linha_fina': 'The chatbot was most persuasive when people thought they were talking to a human expert.',
+                     'data': '24 December 2026',
+                     'corpo': ['A study of 1,730 Americans asked each person to talk for about five minutes about a false belief, such as widespread fraud in '
+                               'the 2020 election or the idea that nuclear power is dangerous.',
+                               'Everyone talked to the same GPT-4o chatbot, told to persuade them. But some were told it was ChatGPT, others an expert, others '
+                               'another participant.',
+                               'Nearly a third, 29%, fully dropped the false belief. In general, people became less sure of their original view.',
+                               'The chatbot was most persuasive when people thought a human expert was on the other end. The authors say this shows people '
+                               'give AI itself little credibility.']},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
                        'data': '5 November 2026 (updated 16 November)',
                        'corpo': ['Emy Flint shows how to make stickers on the xTool C1, the machine that prints and cuts.',
-                                 'The steps: choose stickers mode; make the design 3 to 3.5 inches; use print and cut with a die-cut outline; let the machine auto-scan; use a pressure of at least '
-                                 '220.',
+                                 'The steps: choose stickers mode; make the design 3 to 3.5 inches; use print and cut with a die-cut outline; let the machine '
+                                 'auto-scan; use a pressure of at least 220.',
                                  'For a kiss-cut (only the sticker is cut), add a background rectangle with a 0 mm margin.',
                                  'Note: the machine was sent for review and the post has affiliate links.']}}
