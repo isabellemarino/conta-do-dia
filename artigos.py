@@ -2,56 +2,56 @@
 # Campos: slug, pagina (âncora da página do jornal), secao, titulo, linha_fina,
 # fonte (nome), url, data, corpo (lista de parágrafos), citacao (opcional: (texto, autor)).
 
-EDICAO = "2026-12-29"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
+EDICAO = "2026-12-30"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
 
-ARTIGOS = [{'slug': 'pobreza-infantil',
+ARTIGOS = [{'slug': 'reforma-casas-energia',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Governo reserva 180 milhões de euros para combater a pobreza infantil em 2027',
-  'linha_fina': 'A maior parte vai para famílias de baixa renda, com aumento no auxílio por criança.',
-  'fonte': 'The Irish Times (Harry McGee)',
-  'url': 'https://www.irishtimes.com/politics/2026/12/28/funding-totalling-180m-earmarked-to-tackle-child-poverty-in-2027/',
-  'data': '28 de dezembro de 2026',
-  'corpo': ['O governo reservou mais de 180 milhões de euros extras no Orçamento de 2027 para as crianças e famílias mais vulneráveis. Um relatório do '
-            'gabinete do Taoiseach fala em 184 milhões.',
-            'A maior parte, 138 milhões, é um pacote de assistência social para crianças de famílias de baixa renda, com mais um aumento no Child Support '
-            'Payment.',
-            'A meta é reduzir a pobreza infantil persistente para cerca de 3% até 2030. O dado mais recente do CSO, de 2025, é 7,8% das crianças, contra 8,5% '
-            'em 2024.',
-            'Desde 2018, o auxílio semanal por criança subiu 82% para menores de 12 anos e 145% para quem tem 12 ou mais. Dez novos centros de apoio às '
-            'famílias vão abrir.'],
-  'citacao': ('Gastos direcionados para apoiar famílias e crianças em risco de pobreza têm um impacto positivo a longo prazo.', 'Simon Harris, Tánaiste')},
- {'slug': 'fiv-cork',
+  'titulo': 'Pedidos de apoio para reformar casas e economizar energia mais que dobram em 2026',
+  'linha_fina': 'Com a energia cara, mais famílias pedem ajuda para isolamento, painéis solares e bombas de calor.',
+  'fonte': "The Irish Times (Caroline O'Doherty)",
+  'url': 'https://www.irishtimes.com/ireland/housing-planning/2026/12/29/applications-for-home-retrofitting-and-energy-efficiency-grants-more-than-double-in-2026/',
+  'data': '29 de dezembro de 2026',
+  'corpo': ['Os pedidos de subsídio para reformas de eficiência energética passaram de 156 mil até meados de dezembro, contra 65 mil em todo o ano passado: '
+            'uma alta de 135%.',
+            'A alta vem depois de o preço do óleo de aquecimento, do gás e da eletricidade subir muito.',
+            'Foram feitas 79.800 reformas, 9% acima da meta. Painéis solares chegaram a 39.703 casas, e bombas de calor a 5.653, 15% acima da meta.',
+            '42.279 casas chegaram à classificação energética B depois da reforma, bem acima da meta de 26.378. O programa gratuito para famílias de baixa '
+            'renda ficou só 1% acima da meta.',
+            'O departamento do Clima diz que o orçamento de 2027 deve receber reforço, como aconteceu em 2026.'],
+  'citacao': ('Esses números mostram que o nosso plano nacional de reformas está funcionando.', "Darragh O'Brien, ministro do Clima")},
+ {'slug': 'burke-salarios',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Clínicas de fertilidade questionam plano de pôr o centro nacional de FIV em Cork',
-  'linha_fina': 'O HSE quer abrir o centro em 2027, num prédio alugado na Lee Road.',
-  'fonte': 'The Irish Times (Barry Roche)',
-  'url': 'https://www.irishtimes.com/health/your-wellness/2026/12/28/fertility-clinic-operators-question-plans-to-locate-national-ivf-centre-in-cork/',
-  'data': '28 de dezembro de 2026',
-  'corpo': ['Os donos das clínicas Waterstone e Sims IVF escreveram à ministra da Saúde contra o plano do HSE de instalar em Cork o centro nacional de '
-            'reprodução assistida. A carta foi obtida pela lei de acesso à informação.',
-            'O centro deve abrir em 2027, num pequeno prédio alugado na Lee Road, em Cork.',
-            'As duas clínicas dizem que já fazem mais de 1.200 ciclos de tratamento por ano em Cork. O novo centro faria cerca de 500 por ano, cinco dias por '
-            'semana.',
-            'A FIV pública começou em setembro de 2023, com orçamento de 30 milhões de euros por ano. Mais de 4.500 casais foram encaminhados: cerca de 50% de '
-            'Dublin e 35% de Munster. O HSE diz que não há fila.'],
-  'citacao': ('Cork não fica no centro do país.', 'Dr John Waterstone, Waterstone Clinic')},
- {'slug': 'ia-muda-opiniao',
+  'titulo': '"Longe demais, rápido demais": ministro diz que aumentos salariais da era Varadkar foram "suicídio econômico"',
+  'linha_fina': 'Peter Burke também falou sobre a RTÉ e a fábrica de Aughinish.',
+  'fonte': 'The Irish Times (Jack Horgan-Jones)',
+  'url': 'https://www.irishtimes.com/politics/2026/12/29/too-far-too-quickly-wage-increases-under-varadkar-were-economic-suicide-burke-says/',
+  'data': '29 de dezembro de 2026',
+  'corpo': ['Numa entrevista, o ministro da Empresa, Peter Burke, disse que as ideias de Leo Varadkar sobre aumento de salários eram "suicídio econômico". '
+            'Para ele, medidas como licença médica paga e um feriado a mais foram longe demais, rápido demais, para pequenas empresas.',
+            'O salário mínimo sobe de 14,15 para 14,94 euros por hora em 1º de janeiro. O salário digno (living wage) é calculado em 16 euros, e o governo '
+            'desistiu da meta de chegar a ele.',
+            'Burke disse que a RTÉ está "muito atrás" na meta de demissões voluntárias.',
+            'Ele também disse que a Irlanda "nunca fez lobby" para tirar a fábrica de Aughinish Alumina das sanções contra a Rússia. No dia seguinte, a fala '
+            'sobre salários foi criticada como "insensível".'],
+  'citacao': ('Isso é suicídio econômico, do meu ponto de vista.', 'Peter Burke, ministro da Empresa')},
+ {'slug': 'meditacao-erros',
   'pagina': 'mente',
   'secao': 'Mente e ciência',
-  'titulo': 'Só 5 minutos com uma IA fizeram quase 1 em cada 3 pessoas mudar de ideia',
-  'linha_fina': 'O chatbot convenceu mais quando as pessoas achavam que falavam com um especialista humano.',
-  'fonte': 'ScienceDaily / PNAS Nexus',
-  'url': 'https://www.sciencedaily.com/releases/2026/12/261223070758.htm',
-  'data': '24 de dezembro de 2026',
-  'corpo': ['Um estudo com 1.730 americanos pediu que cada pessoa conversasse por cerca de cinco minutos sobre uma crença falsa, como fraude generalizada na '
-            'eleição de 2020 ou a ideia de que energia nuclear é perigosa.',
-            'Todos conversaram com o mesmo chatbot, baseado no GPT-4o, instruído a convencer a pessoa. Mas alguns ouviram que falavam com o ChatGPT, outros '
-            'com um especialista, outros com outro participante.',
-            'Quase um terço, 29%, abandonou totalmente a crença falsa. Em geral, as pessoas ficaram menos seguras da opinião original.',
-            'O chatbot convenceu mais quando as pessoas achavam que havia um especialista humano do outro lado. Para os autores, isso mostra que as pessoas '
-            'dão pouca credibilidade à própria IA.']},
+  'titulo': 'Como só 20 minutos de meditação podem ajudar o cérebro a notar os próprios erros',
+  'linha_fina': 'O cérebro de quem meditou reagiu mais forte aos erros, mas o desempenho no teste não melhorou.',
+  'fonte': 'ScienceDaily / Brain Sciences',
+  'url': 'https://www.sciencedaily.com/releases/2026/12/261221234333.htm',
+  'data': '28 de dezembro de 2026',
+  'corpo': ['O estudo, da Michigan State University, é de 2019 e voltou ao noticiário agora. Participaram 212 universitárias que nunca tinham meditado.',
+            'Metade fez 20 minutos de meditação guiada de "monitoramento aberto", em que a pessoa só observa pensamentos e sensações. A outra metade ouviu uma '
+            'palestra.',
+            'Com eletroencefalograma, os pesquisadores viram que um sinal do cérebro ligado a perceber conscientemente um erro, meio segundo depois dele, foi '
+            'mais forte em quem meditou.',
+            'Mas o efeito foi limitado: quem meditou não acertou mais no teste de concentração. Revisões mais recentes, com milhares de pessoas, mostram '
+            'ganhos pequenos de uma sessão só, e ganhos maiores com práticas de várias semanas.'],
+  'citacao': ('uma forte demonstração do que só 20 minutos de meditação podem fazer', 'Jason Moser, Michigan State University')},
  {'slug': 'xtool-c1-adesivos',
   'pagina': 'mente',
   'secao': 'Crafts e máquinas',
@@ -65,49 +65,45 @@ ARTIGOS = [{'slug': 'pobreza-infantil',
             '(die-cut); deixe a máquina escanear sozinha; use pressão de pelo menos 220.',
             'Para corte só do adesivo (kiss-cut), ponha um retângulo de fundo com 0 mm de margem.',
             'Aviso: a máquina foi enviada para análise e o post tem links de afiliado.']},
- {'slug': 'guterres-portugal',
+ {'slug': 'espanha-feijoo',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Guterres, com saudade de uma "vida normal", descarta voltar à vida pública em Portugal',
-  'linha_fina': 'O segundo mandato dele na ONU termina em 31 de dezembro.',
-  'fonte': 'Euronews (João Azevedo)',
-  'url': 'https://www.euronews.com/2026/12/28/guterres-longing-for-a-normal-life-rules-out-return-to-public-life-in-portugal-after-un-te',
-  'data': '28 de dezembro de 2026',
-  'corpo': ['António Guterres descartou voltar à vida pública em Portugal depois de dois mandatos como secretário-geral da ONU, numa entrevista à agência Lusa '
-            'em Nova York.',
-            'O mandato termina em 31 de dezembro de 2026. Ele volta a Portugal no começo de 2027 e ainda não decidiu o que vai fazer.',
-            'Os EUA devem cerca de 3 bilhões de dólares à ONU. Guterres disse que a organização escapou de um colapso financeiro porque começou a economizar '
-            'cedo.',
-            'Ele lembrou que houve 49 vetos no Conselho de Segurança entre 2016 e 2025, contra 19 na década anterior. Uma homenagem pública está marcada para '
-            '25 de janeiro em Lisboa.'],
-  'citacao': ('Não, não vou me envolver na vida pública em Portugal. Acho que já dei o suficiente a essa causa.', 'António Guterres')},
- {'slug': 'peru-energia-el-nino',
+  'titulo': 'Rei da Espanha pede a Feijóo que tente formar o governo',
+  'linha_fina': 'O PP ganhou a eleição, mas sem maioria, e depende do Vox.',
+  'fonte': 'Euronews (Marina Neila)',
+  'url': 'https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government',
+  'data': '29 de dezembro de 2026',
+  'corpo': ['O rei Felipe VI pediu ao líder do PP, Alberto Núñez Feijóo, que tente formar um governo depois da eleição de novembro.',
+            'O PP ganhou 132 das 350 cadeiras, abaixo das 176 necessárias para a maioria. O Vox, de extrema direita, ficou em terceiro, com 52.',
+            'O único caminho realista de Feijóo para a maioria passa pelo Vox, que ainda não decidiu se entra no governo ou só apoia de fora.',
+            'O PP espera que a votação no parlamento aconteça na semana de 11 de janeiro, mas ainda não há data.'],
+  'citacao': ('A Espanha não pode continuar com um governo interino.', 'Cayetana Álvarez de Toledo, presidente do Congresso')},
+ {'slug': 'baterias-mochila',
   'pagina': 'ambiente',
   'secao': 'Meio ambiente',
-  'titulo': 'Peru declara emergência elétrica em todo o país até maio de 2027 por causa do El Niño',
-  'linha_fina': 'O calor pode sobrecarregar a rede e aumentar o consumo de energia.',
-  'fonte': 'Euronews (Marina Neila)',
-  'url': 'https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks',
-  'data': '28 de dezembro de 2026',
-  'corpo': ['O governo do Peru declarou emergência elétrica em todo o país de 1º de janeiro a 31 de maio de 2027.',
-            'O objetivo é evitar problemas de abastecimento ligados ao El Niño: mais consumo, calor que desgasta a infraestrutura e risco de sobrecarga nas '
-            'redes.',
-            'Regras especiais valem onde a temperatura máxima passar mais de 2°C da média do mesmo mês no ano anterior.',
-            'As distribuidoras ganham mais margem na voltagem entre 11h e 17h e não serão multadas por cortes causados pelo calor. O governo vai pedir que as '
-            'pessoas usem aparelhos não essenciais fora dos horários de pico.']},
- {'slug': 'chamadas-holograficas',
+  'titulo': 'Baterias do tamanho de uma mochila podem ajudar pequenos negócios a pagar menos energia?',
+  'linha_fina': 'Em Nova York, cafés e bares guardam energia barata da noite para usar no horário de pico.',
+  'fonte': 'Euronews (Angela Symons, com AP)',
+  'url': 'https://www.euronews.com/2026/12/29/how-backpack-sized-batteries-are-helping-businesses-save-on-electricity-bills',
+  'data': '29 de dezembro de 2026',
+  'corpo': ['Um café no bairro do Queens, em Nova York, tem seis baterias do tamanho de uma mochila, instaladas de graça pela empresa David Energy.',
+            'Elas carregam quando a energia está barata, como à noite, e descarregam no pico. Isso importa porque a conta das empresas depende em parte do '
+            'momento de maior consumo.',
+            'A empresa diz que as baterias cortam a conta de luz em 3% a 5% por mês, duram mais de 16 anos, e que já levou cerca de 3 mil delas para a cidade.',
+            'Um bar no Brooklyn economizou quase 700 dólares desde abril. Para defensores da ideia, isso também deixa a rede mais confiável.'],
+  'citacao': ('Precisamos de soluções mais baratas e que deixem a nossa rede mais confiável.', 'Mary Rafferty, Common Charge')},
+ {'slug': 'grecia-redes-sociais',
   'pagina': 'ambiente',
   'secao': 'Tecnologia',
-  'titulo': 'Quão perto estamos de fazer chamadas em holograma em casa?',
-  'linha_fina': 'Já existem testes, mas ainda são caros ou ficam no laboratório.',
-  'fonte': 'Euronews (Mohamed Elashi)',
-  'url': 'https://www.euronews.com/2026/12/28/could-holograms-replace-video-calls-what-is-already-possible-and-what-is-still-in-the-lab',
-  'data': '28 de dezembro de 2026',
-  'corpo': ['A Meta começou a liberar em dezembro o recurso WhatsApp Hologram para adultos nos EUA, com os óculos Ray-Ban Display. Na prática, quem recebe a '
-            'chamada vê um vídeo 2D de um avatar.',
-            'Pesquisadores do KAIST, na Coreia do Sul, gravaram objetos com laser e conseguiram mudar o foco depois da foto, a cerca de 28 quadros por '
-            'segundo. Mas as imagens eram granuladas, de uma cor só, e não houve chamada de verdade.',
-            'O Google já vende o sistema Beam, com a HP, na França, na Alemanha e no Reino Unido. Cada aparelho custa cerca de 35 mil euros, então são 70 mil '
-            'para os dois lados da chamada.',
-            'Num estudo com 50 pessoas, as chamadas em 3D pareceram mais agradáveis e próximas, mas a maioria ainda preferiu o vídeo comum, por ser mais '
-            'prático.']}]
+  'titulo': 'Grécia proíbe redes sociais para menores de 15 anos a partir de janeiro de 2027',
+  'linha_fina': 'São as plataformas, e não os pais, que terão de encontrar e desativar as contas.',
+  'fonte': 'Euronews (Ioannis Karagiorgas e Greta Ruffino)',
+  'url': 'https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027',
+  'data': '29 de dezembro de 2026',
+  'corpo': ['A proibição começa em 1º de janeiro de 2027 e faz parte da iniciativa GEN FREE.',
+            'As plataformas, e não os pais, precisam identificar e desativar contas que claramente sejam de menores de 15 anos. Entram Instagram, Facebook, '
+            'TikTok, YouTube Shorts e Snapchat Spotlight.',
+            'A verificação de idade usa o aplicativo Kids Wallet, com um QR code. O governo vai acompanhar o número de contas desativadas a cada duas semanas.',
+            'O primeiro-ministro Kyriakos Mitsotakis diz que mais de 80% da população apoia a medida e que a Grécia foi o primeiro país europeu a receber '
+            'aprovação da UE para isso.'],
+  'citacao': ('Essas plataformas ganham dinheiro com a nossa atenção e, acima de tudo, com a atenção das nossas crianças.', 'Kyriakos Mitsotakis')}]

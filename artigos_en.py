@@ -1,77 +1,77 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'pobreza-infantil': {'secao': 'Ireland and Europe',
-                      'titulo': '€180m earmarked to tackle child poverty in 2027',
-                      'linha_fina': 'Most goes to low-income families, with another rise in the Child Support Payment.',
-                      'data': '28 December 2026',
-                      'corpo': ['The Government has earmarked more than €180m in extra Budget 2027 funding for the most vulnerable children and families. A '
-                                "Taoiseach's department report puts it at €184m.",
-                                'The bulk, €138m, is a social welfare package for children in low-income households, including a further increase in the Child '
-                                'Support Payment.',
-                                'The goal is to cut consistent child poverty to around 3% by 2030. The latest CSO figure, for 2025, is 7.8% of children, down '
-                                'from 8.5% in 2024.',
-                                'Since 2018, the weekly Child Support Payment has risen 82% for under-12s and 145% for those aged 12 and over. Ten new family '
-                                'resource centres will open.'],
-                      'citacao': ('Targeted spending to support families and children at risk of poverty has a positive long-term impact.',
-                                  'Simon Harris, Tánaiste')},
- 'fiv-cork': {'secao': 'Ireland and Europe',
-              'titulo': 'Fertility clinic operators question plans to locate national IVF centre in Cork',
-              'linha_fina': 'The HSE wants to open the centre in 2027, in rented premises on Lee Road.',
-              'data': '28 December 2026',
-              'corpo': ['The owners of the Waterstone and Sims IVF clinics wrote to the Health Minister opposing the HSE plan to put the national assisted '
-                        'reproduction centre in Cork. The letter was released under FOI.',
-                        'The centre is due to open in 2027, in small rented premises on Lee Road, Cork.',
-                        'The two clinics say they already do more than 1,200 treatment cycles a year in Cork. The new centre would do about 500 a year, five '
-                        'days a week.',
-                        'Public IVF began in September 2023 with a €30m annual budget. More than 4,500 couples have been referred: about 50% from Dublin and '
-                        '35% from Munster. The HSE says there are no waiting lists.'],
-              'citacao': ('Cork is not geographically central nationally.', 'Dr John Waterstone, Waterstone Clinic')},
- 'guterres-portugal': {'secao': 'Ireland and Europe',
-                       'titulo': "Guterres, longing for a 'normal life', rules out return to public life in Portugal",
-                       'linha_fina': 'His second UN term ends on 31 December.',
-                       'data': '28 December 2026',
-                       'corpo': ['António Guterres ruled out a return to public life in Portugal after two terms as UN Secretary-General, in an interview with '
-                                 'the Lusa agency in New York.',
-                                 'His term ends on 31 December 2026. He returns to Portugal early in 2027 and has not decided what he will do next.',
-                                 'The US owes the UN about $3 billion. Guterres said the organisation avoided financial collapse by saving early.',
-                                 'He noted 49 Security Council vetoes between 2016 and 2025, against 19 in the previous decade. A public tribute is set for 25 '
-                                 'January in Lisbon.'],
-                       'citacao': ('No, I am not going to get involved in public life in Portugal. I think I have already given enough to that cause.',
-                                   'António Guterres')},
- 'peru-energia-el-nino': {'secao': 'Environment',
-                          'titulo': 'Peru declares nationwide electricity emergency until May 2027 over El Niño risks',
-                          'linha_fina': 'Heat could overload the grid and push up power demand.',
-                          'data': '28 December 2026',
-                          'corpo': ["Peru's government has declared an electricity emergency across the whole country from 1 January to 31 May 2027.",
-                                    'The aim is to head off supply problems linked to El Niño: higher demand, heat strain on infrastructure and overload risk '
-                                    'on networks.',
-                                    "Special rules apply where maximum temperatures exceed the same month's previous-year average by more than 2°C.",
-                                    'Suppliers get more leeway on voltage between 11:00 and 17:00 and will not be penalised for heat-caused cuts. The '
-                                    'government will urge people to use non-essential appliances outside peak hours.']},
- 'chamadas-holograficas': {'secao': 'Technology',
-                           'titulo': 'How close are we to making holographic calls from home?',
-                           'linha_fina': 'Trials exist, but they are expensive or still in the lab.',
-                           'data': '28 December 2026',
-                           'corpo': ['Meta began rolling out WhatsApp Hologram in December to adults in the US, with Ray-Ban Display glasses. In practice, the '
-                                     'other caller sees a 2D video of an avatar.',
-                                     'Researchers at KAIST in South Korea recorded objects with a laser and could refocus after the shot, at about 28 frames '
-                                     'per second. But the images were grainy, single-colour, and no real call was made.',
-                                     'Google already sells its Beam system, with HP, in France, Germany and the UK. Each unit costs about €35,000, so about '
-                                     '€70,000 for both ends of a call.',
-                                     'In a study of 50 people, 3D calls felt more enjoyable and closer, but most still preferred ordinary video because it is '
-                                     'more convenient.']},
- 'ia-muda-opiniao': {'secao': 'Mind and science',
-                     'titulo': "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
-                     'linha_fina': 'The chatbot was most persuasive when people thought they were talking to a human expert.',
-                     'data': '24 December 2026',
-                     'corpo': ['A study of 1,730 Americans asked each person to talk for about five minutes about a false belief, such as widespread fraud in '
-                               'the 2020 election or the idea that nuclear power is dangerous.',
-                               'Everyone talked to the same GPT-4o chatbot, told to persuade them. But some were told it was ChatGPT, others an expert, others '
-                               'another participant.',
-                               'Nearly a third, 29%, fully dropped the false belief. In general, people became less sure of their original view.',
-                               'The chatbot was most persuasive when people thought a human expert was on the other end. The authors say this shows people '
-                               'give AI itself little credibility.']},
+EN = {'reforma-casas-energia': {'secao': 'Ireland and Europe',
+                           'titulo': 'Applications for home retrofitting and energy efficiency grants more than double in 2026',
+                           'linha_fina': 'With energy so expensive, more families are asking for help with insulation, solar panels and heat pumps.',
+                           'data': '29 December 2026',
+                           'corpo': ['Grant applications for energy upgrades passed 156,000 by mid-December, against 65,000 for all of last year: a rise of '
+                                     '135%.',
+                                     'The surge follows steep rises in the cost of heating oil, gas and electricity.',
+                                     '79,800 upgrades were delivered, 9% above target. Solar panels reached 39,703 homes, and heat pumps 5,653, 15% above '
+                                     'target.',
+                                     '42,279 homes reached a B energy rating after upgrades, well above the target of 26,378. The free scheme for low-income '
+                                     'households was only 1% above target.',
+                                     'The Department of Climate says the 2027 budget is expected to be topped up, as happened in 2026.'],
+                           'citacao': ('These figures show that our National Retrofit Plan is working.', "Darragh O'Brien, Minister for Climate")},
+ 'burke-salarios': {'secao': 'Ireland and Europe',
+                    'titulo': "'Too far, too quickly': Wage increases under Varadkar were 'economic suicide', says Peter Burke",
+                    'linha_fina': 'Peter Burke also spoke about RTÉ and the Aughinish plant.',
+                    'data': '29 December 2026',
+                    'corpo': ["In an interview, Enterprise Minister Peter Burke said Leo Varadkar's views on wage growth amounted to 'economic suicide'. He "
+                              'said measures such as statutory sick pay and an extra bank holiday went too far, too quickly, for small firms.',
+                              'The minimum wage rises from €14.15 to €14.94 an hour on 1 January. The living wage is put at €16, and the Government has '
+                              'dropped the goal of reaching it.',
+                              "Burke said RTÉ is 'a long way behind' on its voluntary redundancy target.",
+                              "He also said Ireland 'never lobbied' to exclude Aughinish Alumina from Russia sanctions. The next day, his wage remarks were "
+                              "criticised as 'tone deaf'."],
+                    'citacao': ("That's economic suicide from my point of view.", 'Peter Burke, Minister for Enterprise')},
+ 'espanha-feijoo': {'secao': 'Ireland and Europe',
+                    'titulo': "Spain's King Felipe VI asks Feijóo to form government",
+                    'linha_fina': 'The PP won the election, but without a majority, and depends on Vox.',
+                    'data': '29 December 2026',
+                    'corpo': ["King Felipe VI asked PP leader Alberto Núñez Feijóo to try to form a government after November's election.",
+                              'The PP won 132 of 350 seats, short of the 176 needed for a majority. The far-right Vox came third with 52.',
+                              "Feijóo's only realistic route to a majority runs through Vox, which has not decided whether to join a coalition or support from "
+                              'outside.',
+                              'The PP hopes the parliamentary vote will take place the week of 11 January, but no date has been set.'],
+                    'citacao': ('Spain cannot remain under a caretaker government.', 'Cayetana Álvarez de Toledo, president of the Congress')},
+ 'baterias-mochila': {'secao': 'Environment',
+                      'titulo': 'Could backpack-sized batteries help businesses cut their energy bills?',
+                      'linha_fina': 'In New York, cafés and bars store cheap overnight power to use at peak times.',
+                      'data': '29 December 2026',
+                      'corpo': ['A café in Queens, New York, has six backpack-sized batteries, installed free by the company David Energy.',
+                                'They charge when power is cheap, such as overnight, and discharge at peak times. This matters because business bills depend '
+                                'partly on their highest moment of use.',
+                                'The company says the batteries cut electricity bills by 3-5% a month, last more than 16 years, and that it has brought about '
+                                '3,000 of them to the city.',
+                                'A Brooklyn bar has saved just under $700 since April. Supporters say it also makes the grid more reliable.'],
+                      'citacao': ('We need solutions that are cheaper and that can make our grid more reliable.', 'Mary Rafferty, Common Charge')},
+ 'grecia-redes-sociais': {'secao': 'Technology',
+                          'titulo': 'Greece to enforce social media ban for under-15s from January 2027',
+                          'linha_fina': 'Platforms, not parents, will have to find and deactivate the accounts.',
+                          'data': '29 December 2026',
+                          'corpo': ['The ban starts on 1 January 2027 and is part of the GEN FREE initiative.',
+                                    'Platforms, not parents, must identify and deactivate accounts that clearly belong to under-15s. Instagram, Facebook, '
+                                    'TikTok, YouTube Shorts and Snapchat Spotlight are included.',
+                                    'Age checks use the Kids Wallet app with a QR code. The government will track the number of deactivated accounts every two '
+                                    'weeks.',
+                                    'Prime Minister Kyriakos Mitsotakis says more than 80% of people support it and that Greece is the first European country '
+                                    'to get EU approval for such a ban.'],
+                          'citacao': ("These platforms make money out of our attention and above all out of our children's attention.", 'Kyriakos Mitsotakis')},
+ 'meditacao-erros': {'secao': 'Mind and science',
+                     'titulo': 'How just 20 minutes of meditation could help your brain notice its mistakes',
+                     'linha_fina': "Meditators' brains reacted more strongly to errors, but their test scores did not improve.",
+                     'data': '28 December 2026',
+                     'corpo': ['The Michigan State University study is from 2019 and is back in the news now. It involved 212 female students who had never '
+                               'meditated.',
+                               "Half did 20 minutes of guided 'open monitoring' meditation, simply observing thoughts and feelings. The other half listened to "
+                               'a talk.',
+                               'Using EEG, the researchers found that a brain signal linked to consciously noticing an error, about half a second after it, '
+                               'was stronger in the meditators.',
+                               'But the effect was limited: meditators did not score better on the concentration test. More recent reviews of thousands of '
+                               'people show small gains from one session, and larger gains from multi-week practice.'],
+                     'citacao': ('a strong demonstration of what just 20 minutes of meditation can do', 'Jason Moser, Michigan State University')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
