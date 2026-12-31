@@ -1,77 +1,76 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'reforma-casas-energia': {'secao': 'Ireland and Europe',
-                           'titulo': 'Applications for home retrofitting and energy efficiency grants more than double in 2026',
-                           'linha_fina': 'With energy so expensive, more families are asking for help with insulation, solar panels and heat pumps.',
-                           'data': '29 December 2026',
-                           'corpo': ['Grant applications for energy upgrades passed 156,000 by mid-December, against 65,000 for all of last year: a rise of '
-                                     '135%.',
-                                     'The surge follows steep rises in the cost of heating oil, gas and electricity.',
-                                     '79,800 upgrades were delivered, 9% above target. Solar panels reached 39,703 homes, and heat pumps 5,653, 15% above '
-                                     'target.',
-                                     '42,279 homes reached a B energy rating after upgrades, well above the target of 26,378. The free scheme for low-income '
-                                     'households was only 1% above target.',
-                                     'The Department of Climate says the 2027 budget is expected to be topped up, as happened in 2026.'],
-                           'citacao': ('These figures show that our National Retrofit Plan is working.', "Darragh O'Brien, Minister for Climate")},
- 'burke-salarios': {'secao': 'Ireland and Europe',
-                    'titulo': "'Too far, too quickly': Wage increases under Varadkar were 'economic suicide', says Peter Burke",
-                    'linha_fina': 'Peter Burke also spoke about RTÉ and the Aughinish plant.',
-                    'data': '29 December 2026',
-                    'corpo': ["In an interview, Enterprise Minister Peter Burke said Leo Varadkar's views on wage growth amounted to 'economic suicide'. He "
-                              'said measures such as statutory sick pay and an extra bank holiday went too far, too quickly, for small firms.',
-                              'The minimum wage rises from €14.15 to €14.94 an hour on 1 January. The living wage is put at €16, and the Government has '
-                              'dropped the goal of reaching it.',
-                              "Burke said RTÉ is 'a long way behind' on its voluntary redundancy target.",
-                              "He also said Ireland 'never lobbied' to exclude Aughinish Alumina from Russia sanctions. The next day, his wage remarks were "
-                              "criticised as 'tone deaf'."],
-                    'citacao': ("That's economic suicide from my point of view.", 'Peter Burke, Minister for Enterprise')},
- 'espanha-feijoo': {'secao': 'Ireland and Europe',
-                    'titulo': "Spain's King Felipe VI asks Feijóo to form government",
-                    'linha_fina': 'The PP won the election, but without a majority, and depends on Vox.',
-                    'data': '29 December 2026',
-                    'corpo': ["King Felipe VI asked PP leader Alberto Núñez Feijóo to try to form a government after November's election.",
-                              'The PP won 132 of 350 seats, short of the 176 needed for a majority. The far-right Vox came third with 52.',
-                              "Feijóo's only realistic route to a majority runs through Vox, which has not decided whether to join a coalition or support from "
-                              'outside.',
-                              'The PP hopes the parliamentary vote will take place the week of 11 January, but no date has been set.'],
-                    'citacao': ('Spain cannot remain under a caretaker government.', 'Cayetana Álvarez de Toledo, president of the Congress')},
- 'baterias-mochila': {'secao': 'Environment',
-                      'titulo': 'Could backpack-sized batteries help businesses cut their energy bills?',
-                      'linha_fina': 'In New York, cafés and bars store cheap overnight power to use at peak times.',
-                      'data': '29 December 2026',
-                      'corpo': ['A café in Queens, New York, has six backpack-sized batteries, installed free by the company David Energy.',
-                                'They charge when power is cheap, such as overnight, and discharge at peak times. This matters because business bills depend '
-                                'partly on their highest moment of use.',
-                                'The company says the batteries cut electricity bills by 3-5% a month, last more than 16 years, and that it has brought about '
-                                '3,000 of them to the city.',
-                                'A Brooklyn bar has saved just under $700 since April. Supporters say it also makes the grid more reliable.'],
-                      'citacao': ('We need solutions that are cheaper and that can make our grid more reliable.', 'Mary Rafferty, Common Charge')},
- 'grecia-redes-sociais': {'secao': 'Technology',
-                          'titulo': 'Greece to enforce social media ban for under-15s from January 2027',
-                          'linha_fina': 'Platforms, not parents, will have to find and deactivate the accounts.',
-                          'data': '29 December 2026',
-                          'corpo': ['The ban starts on 1 January 2027 and is part of the GEN FREE initiative.',
-                                    'Platforms, not parents, must identify and deactivate accounts that clearly belong to under-15s. Instagram, Facebook, '
-                                    'TikTok, YouTube Shorts and Snapchat Spotlight are included.',
-                                    'Age checks use the Kids Wallet app with a QR code. The government will track the number of deactivated accounts every two '
-                                    'weeks.',
-                                    'Prime Minister Kyriakos Mitsotakis says more than 80% of people support it and that Greece is the first European country '
-                                    'to get EU approval for such a ban.'],
-                          'citacao': ("These platforms make money out of our attention and above all out of our children's attention.", 'Kyriakos Mitsotakis')},
- 'meditacao-erros': {'secao': 'Mind and science',
-                     'titulo': 'How just 20 minutes of meditation could help your brain notice its mistakes',
-                     'linha_fina': "Meditators' brains reacted more strongly to errors, but their test scores did not improve.",
-                     'data': '28 December 2026',
-                     'corpo': ['The Michigan State University study is from 2019 and is back in the news now. It involved 212 female students who had never '
-                               'meditated.',
-                               "Half did 20 minutes of guided 'open monitoring' meditation, simply observing thoughts and feelings. The other half listened to "
-                               'a talk.',
-                               'Using EEG, the researchers found that a brain signal linked to consciously noticing an error, about half a second after it, '
-                               'was stronger in the meditators.',
-                               'But the effect was limited: meditators did not score better on the concentration test. More recent reviews of thousands of '
-                               'people show small gains from one session, and larger gains from multi-week practice.'],
-                     'citacao': ('a strong demonstration of what just 20 minutes of meditation can do', 'Jason Moser, Michigan State University')},
+EN = {'rtx-financas-irlanda': {'secao': 'Ireland and Europe',
+                          'titulo': "US weapons maker refuses to disclose Irish finances, citing threat from 'hostile actors'",
+                          'linha_fina': 'RTX, owner of Collins Aerospace in Cork and Shannon, used an exemption in new EU rules.',
+                          'data': '30 December 2026',
+                          'corpo': ['RTX, formerly Raytheon, has not given its Irish subsidiary the financial data required under new EU tax transparency '
+                                    'rules. In Ireland it operates through Collins Aerospace in Cork and Shannon.',
+                                    'The rules apply to companies with global revenues above €750 million and require disclosure of revenue, profit, staff '
+                                    'numbers and tax paid.',
+                                    'The Irish subsidiary has about 94 staff and had €16.6 million turnover last year, with a €1 million profit.',
+                                    "The company invoked a 'safeguard clause' that allows a delay, but the data must be published within five years. Few "
+                                    'companies have used the exemption so far.'],
+                          'citacao': ("is highly sensitive due to RTX's position as a national defence contractor",
+                                      'company filing to the Companies Registration Office')},
+ 'testes-direcao': {'secao': 'Ireland and Europe',
+                    'titulo': 'Raheny driving test centre to reopen as other Dublin learners wait six months for tests',
+                    'linha_fina': 'The national average wait is 12 weeks, above the 10-week target.',
+                    'data': '30 December 2026',
+                    'corpo': ['The Raheny test centre, closed for four months because of traffic from nearby construction, will gradually reopen from 4 '
+                              'January 2027.',
+                              'In Tallaght and Dún Laoghaire, the wait is 24 weeks: anyone applying now will only be invited to book in May, and may wait up '
+                              'to five more weeks for the test.',
+                              'The national average is 12.44 weeks. The 10-week target was reached in September 2025, but waits have risen again: 44 of 58 '
+                              'centres are above it.',
+                              'Since November, learners must have sat a test in the previous two years to renew their permit. In 2025, more than 9,000 '
+                              'learners missed their tests.']},
+ 'lituania-china-taiwan': {'secao': 'Ireland and Europe',
+                           'titulo': "Lithuania's China reset risks coming at Taiwan's expense",
+                           'linha_fina': 'Lithuania takes over the EU presidency from Ireland tomorrow.',
+                           'data': '30 December 2026',
+                           'corpo': ['On 1 January, Lithuania takes over the six-month rotating EU Council presidency from Ireland.',
+                                     'China has had no ambassador in Lithuania since 2021, when the country let Taiwan open an office under the name '
+                                     "'Taiwanese'. Lithuania's new government pledges to normalise relations with China.",
+                                     'In the dispute, Lithuanian exports to China almost vanished in 2022 and only returned to previous levels in March 2024. '
+                                     'Taiwanese investment in Lithuania rose from €530,000 in 2021 to €7.2 million in 2024.',
+                                     "Lithuanian officials have proposed renaming it the Taipei Representative Office. The office's head said Taiwan could "
+                                     "even withdraw if the environment became 'extremely toxic'."]},
+ 'fogos-artificio-europa': {'secao': 'Environment',
+                            'titulo': 'A quieter countdown: Why Europe is ditching fireworks',
+                            'linha_fina': 'The Netherlands and Switzerland have already approved bans. Animals, pollution and injuries weigh in.',
+                            'data': '30 December 2026 (updated; first published in October)',
+                            'corpo': ['The Netherlands banned the sale and use of most consumer fireworks in August. In Switzerland, nearly 60% voted at the '
+                                      'end of November to ban noisy private fireworks.',
+                                      'In the Netherlands, 1,239 people needed medical treatment for fireworks injuries last year. Almost 40% were under 16.',
+                                      "In Germany, fireworks release about 2,170 tonnes of fine particles a year, three-quarters of them on New Year's Eve.",
+                                      "There are alternatives: Amsterdam's Electric Fireworks show drew more than 60,000 people, and Vilnius will have its "
+                                      'seventh firework-free New Year in a row.']},
+ 'china-robos-identidade': {'secao': 'Technology',
+                            'titulo': 'China wants every robot to have its own digital ID',
+                            'linha_fina': 'A 20-character code will identify maker, type and serial number.',
+                            'data': '30 December 2026',
+                            'corpo': ["China's market regulator has announced a national standard giving every robot a unique digital identity. It takes "
+                                      'effect on 1 February 2027 and covers industrial and service robots.',
+                                      'Each robot gets a 20-character code with maker, product type and serial number, shown as text or a QR code, also on '
+                                      'packaging.',
+                                      'The standard is voluntary at first, but the industry ministry has proposed mandatory registration for China-made robots '
+                                      'on a national platform.',
+                                      'China installed a record 354,000 industrial robots in 2025, 59% of all new ones worldwide. The US installed about '
+                                      '38,500 and Germany fewer than 25,000.']},
+ 'resolucoes-ano-novo': {'secao': 'Mind and science',
+                         'titulo': "Do New Year's resolutions really work? Scientists have a surprising answer",
+                         'linha_fina': 'Nearly 6 in 10 people were still keeping their resolution after a year.',
+                         'data': '30 December 2026',
+                         'corpo': ["Stockholm University researchers followed people with New Year's resolutions for 12 months, with monthly questions. 453 "
+                                   'answered to the end.',
+                                   'By the end of January, 81% said they were keeping their resolution, fully or partly. By April, 67%. By December, 59.4%.',
+                                   'According to the authors, classic advice (asking a friend for support, setting intermediate goals, making the goal very '
+                                   'specific) worked no better than getting no advice at all.',
+                                   'People who set out to start something new did slightly better (61%) than those trying to stop a habit (56%). The most '
+                                   'common resolutions were exercise, weight loss and healthier eating.'],
+                         'citacao': ("New Year's resolutions have an undeservedly bad reputation.", 'Per Carlbring, Stockholm University')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
