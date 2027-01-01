@@ -1,76 +1,80 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'rtx-financas-irlanda': {'secao': 'Ireland and Europe',
-                          'titulo': "US weapons maker refuses to disclose Irish finances, citing threat from 'hostile actors'",
-                          'linha_fina': 'RTX, owner of Collins Aerospace in Cork and Shannon, used an exemption in new EU rules.',
-                          'data': '30 December 2026',
-                          'corpo': ['RTX, formerly Raytheon, has not given its Irish subsidiary the financial data required under new EU tax transparency '
-                                    'rules. In Ireland it operates through Collins Aerospace in Cork and Shannon.',
-                                    'The rules apply to companies with global revenues above €750 million and require disclosure of revenue, profit, staff '
-                                    'numbers and tax paid.',
-                                    'The Irish subsidiary has about 94 staff and had €16.6 million turnover last year, with a €1 million profit.',
-                                    "The company invoked a 'safeguard clause' that allows a delay, but the data must be published within five years. Few "
-                                    'companies have used the exemption so far.'],
-                          'citacao': ("is highly sensitive due to RTX's position as a national defence contractor",
-                                      'company filing to the Companies Registration Office')},
- 'testes-direcao': {'secao': 'Ireland and Europe',
-                    'titulo': 'Raheny driving test centre to reopen as other Dublin learners wait six months for tests',
-                    'linha_fina': 'The national average wait is 12 weeks, above the 10-week target.',
-                    'data': '30 December 2026',
-                    'corpo': ['The Raheny test centre, closed for four months because of traffic from nearby construction, will gradually reopen from 4 '
-                              'January 2027.',
-                              'In Tallaght and Dún Laoghaire, the wait is 24 weeks: anyone applying now will only be invited to book in May, and may wait up '
-                              'to five more weeks for the test.',
-                              'The national average is 12.44 weeks. The 10-week target was reached in September 2025, but waits have risen again: 44 of 58 '
-                              'centres are above it.',
-                              'Since November, learners must have sat a test in the previous two years to renew their permit. In 2025, more than 9,000 '
-                              'learners missed their tests.']},
- 'lituania-china-taiwan': {'secao': 'Ireland and Europe',
-                           'titulo': "Lithuania's China reset risks coming at Taiwan's expense",
-                           'linha_fina': 'Lithuania takes over the EU presidency from Ireland tomorrow.',
-                           'data': '30 December 2026',
-                           'corpo': ['On 1 January, Lithuania takes over the six-month rotating EU Council presidency from Ireland.',
-                                     'China has had no ambassador in Lithuania since 2021, when the country let Taiwan open an office under the name '
-                                     "'Taiwanese'. Lithuania's new government pledges to normalise relations with China.",
-                                     'In the dispute, Lithuanian exports to China almost vanished in 2022 and only returned to previous levels in March 2024. '
-                                     'Taiwanese investment in Lithuania rose from €530,000 in 2021 to €7.2 million in 2024.',
-                                     "Lithuanian officials have proposed renaming it the Taipei Representative Office. The office's head said Taiwan could "
-                                     "even withdraw if the environment became 'extremely toxic'."]},
- 'fogos-artificio-europa': {'secao': 'Environment',
-                            'titulo': 'A quieter countdown: Why Europe is ditching fireworks',
-                            'linha_fina': 'The Netherlands and Switzerland have already approved bans. Animals, pollution and injuries weigh in.',
-                            'data': '30 December 2026 (updated; first published in October)',
-                            'corpo': ['The Netherlands banned the sale and use of most consumer fireworks in August. In Switzerland, nearly 60% voted at the '
-                                      'end of November to ban noisy private fireworks.',
-                                      'In the Netherlands, 1,239 people needed medical treatment for fireworks injuries last year. Almost 40% were under 16.',
-                                      "In Germany, fireworks release about 2,170 tonnes of fine particles a year, three-quarters of them on New Year's Eve.",
-                                      "There are alternatives: Amsterdam's Electric Fireworks show drew more than 60,000 people, and Vilnius will have its "
-                                      'seventh firework-free New Year in a row.']},
- 'china-robos-identidade': {'secao': 'Technology',
-                            'titulo': 'China wants every robot to have its own digital ID',
-                            'linha_fina': 'A 20-character code will identify maker, type and serial number.',
+EN = {'plano-clima-social': {'secao': 'Ireland and Europe',
+                        'titulo': 'Households locked out of €663m in energy supports over delay in social climate plan',
+                        'linha_fina': 'Ireland has yet to send the EU the plan that unlocks Social Climate Fund money.',
+                        'data': '31 December 2026',
+                        'corpo': ["Ireland's social climate plan would unlock €663m from the EU's Social Climate Fund. With the national share, measures total "
+                                  '€884m.',
+                                  'The plan was due in Brussels by June 2025. The department now says a public event on the draft will only be held towards '
+                                  'the end of the first quarter of 2027.',
+                                  "Others have moved: Sweden's plan was approved a year ago with almost €400m, and the Dutch plan, approved two weeks ago, "
+                                  'offers interest-free retrofit loans.',
+                                  "Only 19% of Ireland's 2.1 million homes have a confirmed A or B energy rating, and 41.5% have no valid certificate."],
+                        'citacao': ('Ireland is unable to access funding that could support vulnerable households and businesses at a time when they need it '
+                                    'most.',
+                                    'Climate Change Advisory Council')},
+ 'financas-2027': {'secao': 'Ireland and Europe',
+                   'titulo': 'Seven things that will affect your finances in 2027',
+                   'linha_fina': 'Finance column: inflation near 4%, pricier energy bills and the risk of an AI bubble.',
+                   'data': '1 January 2027',
+                   'corpo': ['This is a personal finance column. The Central Bank expects Irish inflation of 3.8% in 2027, up from its earlier forecast of '
+                             '3.1%, because of expensive energy. That could outpace average wage growth.',
+                             'The big energy providers have signalled higher electricity and gas bills early in the year. In November, wholesale electricity '
+                             'costs were 120% above a year earlier.',
+                             'On AI and jobs, the OECD saw no general fall in employment due to AI in 2026, but graduate office hiring is slowing. The ESRI '
+                             "warns an AI bubble bursting would be 'painful' for Ireland.",
+                             "Other points: France's presidential election in April could move interest rates, and a new State investment scheme launches in "
+                             'July.']},
+ 'portugal-garrafas': {'secao': 'Ireland and Europe',
+                       'titulo': "Portugal's bottle return scheme has boosted recycling by 56% and saved the country €14m",
+                       'linha_fina': 'Each bottle or can costs 10 cents more, refunded when it is returned.',
+                       'data': '31 December 2026',
+                       'corpo': ["Portugal's Volta scheme started in April 2026. Each bottle or can carries a 10-cent charge, refunded when the container is "
+                                 'returned.',
+                                 'According to environmental NGO Zero, plastic bottle recycling rose 56%: about 40,000 tonnes in 2026, against 26,000 in 2025.',
+                                 'The state should save at least €11.6 million on an EU levy of €800 per tonne of unrecycled plastic packaging. Municipalities '
+                                 'should save another €2.4 million.',
+                                 'The figures do not yet include aluminium cans, and Zero expects bigger savings in 2027.']},
+ 'glitter-vegetal': {'secao': 'Environment',
+                     'titulo': 'Glitter is finding its way into coral reefs. Could a plant-based alternative stop the pollution?',
+                     'linha_fina': 'A Cambridge company makes cellulose glitter that breaks down in the sea.',
+                     'data': '31 December 2026',
+                     'corpo': ['Sparxell, founded by University of Cambridge scientists, makes cellulose glitter and says it is the first that biodegrades in '
+                               'the sea. In independent tests, 84% broke down in seawater within two months.',
+                               'The material passed the 70% threshold in the OECD marine biodegradation test.',
+                               'In the EU, selling loose plastic glitter for crafts and toys has been banned since 2023. For cosmetics, deadlines run from '
+                               'October 2027 to 2035. Glitter fixed in or on products is not covered.',
+                               'The global glitter market was valued at $353 million in 2020 and was forecast to reach $526 million by 2026.'],
+                     'citacao': ('People should not have to choose between enjoying festive products and a clean ocean.', 'Benjamin Droguet, Sparxell')},
+ 'banco-holandes-ciber': {'secao': 'Technology',
+                          'titulo': 'Dutch bank suspends new account applications amid cybercrime threat',
+                          'linha_fina': 'ASN Bank says it is a precaution and there is no sign of a breach.',
+                          'data': '31 December 2026',
+                          'corpo': ['ASN Bank, a state-owned Dutch lender, has temporarily stopped accepting applications for new accounts and insurance over '
+                                    'cybersecurity concerns.',
+                                    "The bank says it is a precaution against 'an ongoing threat of cybercrime' and that there is no evidence hackers got into "
+                                    'its systems. Existing customers can use services as normal.',
+                                    'Three other Dutch banks, Ayvens Bank, BNG and NIBC, restricted some online services the same week. In Italy, banking '
+                                    'technology firm CSE suspended services over New Year after an attack.',
+                                    'The European Central Bank warned in December that outside technology providers account for about 40% of major incidents '
+                                    'at large banks.'],
+                          'citacao': ('This measure unfortunately is needed because of the persistent threat of cyber criminality.', 'ASN Bank statement')},
+ 'alzheimer-exame-sangue': {'secao': 'Mind and science',
+                            'titulo': "A simple blood test catches 3 out of 4 Alzheimer's diagnostic errors",
+                            'linha_fina': 'When the doctor and the test agreed, the diagnosis was almost always right.',
                             'data': '30 December 2026',
-                            'corpo': ["China's market regulator has announced a national standard giving every robot a unique digital identity. It takes "
-                                      'effect on 1 February 2027 and covers industrial and service robots.',
-                                      'Each robot gets a 20-character code with maker, product type and serial number, shown as text or a QR code, also on '
-                                      'packaging.',
-                                      'The standard is voluntary at first, but the industry ministry has proposed mandatory registration for China-made robots '
-                                      'on a national platform.',
-                                      'China installed a record 354,000 industrial robots in 2025, 59% of all new ones worldwide. The US installed about '
-                                      '38,500 and Germany fewer than 25,000.']},
- 'resolucoes-ano-novo': {'secao': 'Mind and science',
-                         'titulo': "Do New Year's resolutions really work? Scientists have a surprising answer",
-                         'linha_fina': 'Nearly 6 in 10 people were still keeping their resolution after a year.',
-                         'data': '30 December 2026',
-                         'corpo': ["Stockholm University researchers followed people with New Year's resolutions for 12 months, with monthly questions. 453 "
-                                   'answered to the end.',
-                                   'By the end of January, 81% said they were keeping their resolution, fully or partly. By April, 67%. By December, 59.4%.',
-                                   'According to the authors, classic advice (asking a friend for support, setting intermediate goals, making the goal very '
-                                   'specific) worked no better than getting no advice at all.',
-                                   'People who set out to start something new did slightly better (61%) than those trying to stop a habit (56%). The most '
-                                   'common resolutions were exercise, weight loss and healthier eating.'],
-                         'citacao': ("New Year's resolutions have an undeservedly bad reputation.", 'Per Carlbring, Stockholm University')},
+                            'corpo': ['Researchers at WashU Medicine in the US and Lund University in Sweden tested a blood test in more than 3,300 people '
+                                      'with memory problems in the US, Sweden, Taiwan and South Korea.',
+                                      "In a group of 1,194 people, doctors' assessment alone was wrong in about 26% of cases on whether Alzheimer's caused the "
+                                      'symptoms. In those cases, the test pointed to the right diagnosis about 75% of the time.',
+                                      "Positive results were right 94% of the time, and negative results 92%. About 19% got a 'likely positive' result that "
+                                      'calls for more tests.',
+                                      'The test is not meant for people without symptoms. The authors note the participants were not very diverse, mostly '
+                                      'white and from high- or middle-income countries.'],
+                            'citacao': ("When the doctor's impression and the blood test agreed, the diagnosis was almost always correct.",
+                                        'Suzanne Schindler, WashU Medicine')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
