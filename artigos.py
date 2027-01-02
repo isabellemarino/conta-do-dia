@@ -2,57 +2,53 @@
 # Campos: slug, pagina (âncora da página do jornal), secao, titulo, linha_fina,
 # fonte (nome), url, data, corpo (lista de parágrafos), citacao (opcional: (texto, autor)).
 
-EDICAO = "2027-01-01"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
+EDICAO = "2027-01-02"  # data da edição (AAAA-MM-DD), usada nos votos 👍/👎
 
-ARTIGOS = [{'slug': 'plano-clima-social',
+ARTIGOS = [{'slug': 'esb-arvores-tempestades',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Famílias ficam sem 663 milhões de euros em apoio de energia por atraso num plano climático',
-  'linha_fina': 'A Irlanda ainda não entregou à UE o plano que libera o dinheiro do Fundo Social para o Clima.',
+  'titulo': 'Consumidores podem pagar pelo corte de árvores nos preparativos da ESB para tempestades',
+  'linha_fina': 'A empresa quer limpar cerca de 3.700 km de fios, e donos de florestas dizem que a proposta vai longe demais.',
   'fonte': "The Irish Times (Caroline O'Doherty)",
-  'url': 'https://www.irishtimes.com/ireland/2026/12/31/households-locked-out-of-663m-in-energy-supports-over-delay-in-social-climate-plan/',
-  'data': '31 de dezembro de 2026',
-  'corpo': ['O plano social para o clima da Irlanda liberaria 663 milhões de euros do Fundo Social para o Clima da UE. Com a parte do país, as medidas somam '
-            '884 milhões.',
-            'O plano deveria ter sido enviado a Bruxelas até junho de 2025. Agora o departamento diz que só haverá um evento público sobre o rascunho no fim '
-            'do primeiro trimestre de 2027.',
-            'Outros países andaram: o plano da Suécia foi aprovado há um ano, com quase 400 milhões de euros, e o da Holanda, há duas semanas, oferece '
-            'empréstimos sem juros para reformas.',
-            'Só 19% das 2,1 milhões de casas irlandesas têm classificação energética A ou B confirmada, e 41,5% não têm certificado válido.'],
-  'citacao': ('A Irlanda não consegue acessar um dinheiro que poderia apoiar famílias e empresas vulneráveis quando elas mais precisam.',
-              'Conselho Consultivo de Mudanças Climáticas')},
- {'slug': 'financas-2027',
+  'url': 'https://www.irishtimes.com/environment/2027/01/01/customers-could-be-made-pay-for-tree-clearing-in-esb-storm-preparations/',
+  'data': '1º de janeiro de 2027',
+  'corpo': ['A ESB Networks vai pedir ao regulador de energia para cobrar nas contas de luz o custo de cortar árvores perto da rede elétrica.',
+            'A empresa já pediu 28 milhões de euros para limpar 55 km de fios no próximo ano e indenizar os donos das terras. O plano é limpar cerca de 3.700 '
+            'km nos próximos anos.',
+            'Um especialista em florestas estima que só a indenização aos donos de florestas pode chegar a quase 600 milhões de euros.',
+            'Um projeto de lei prevê "corredores" de pelo menos 55 metros nas florestas, o que exigiria cortar de 14 mil a 20 mil hectares. Hoje a Irlanda '
+            'planta só 2 mil hectares por ano, contra uma meta de 8 mil.',
+            'Na tempestade Éowyn, 768 mil clientes ficaram sem luz no pico. Segundo produtores de madeira, só 8% das falhas vieram de árvores de florestas, e '
+            '50% de cercas vivas sem poda.'],
+  'citacao': ('O pêndulo está indo longe demais com essas propostas.', 'Derek McCabe, North East Forestry Group')},
+ {'slug': 'salario-minimo-2027',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Sete coisas que vão afetar o seu bolso em 2027',
-  'linha_fina': 'Coluna de finanças: inflação perto de 4%, contas de luz mais caras e o risco de uma bolha da IA.',
-  'fonte': 'The Irish Times (Cliff Taylor, coluna)',
-  'url': 'https://www.irishtimes.com/your-money/2027/01/01/seven-things-that-will-affect-your-finances-in-2027/',
+  'titulo': 'Aumento do salário mínimo entra em vigor no Dia de Ano-Novo',
+  'linha_fina': 'O valor sobe 79 cêntimos, para 14,94 euros por hora.',
+  'fonte': 'The Irish Times (Emmet Malone)',
+  'url': 'https://www.irishtimes.com/ireland/2027/01/01/national-minimum-wage-increases-to-come-into-effect-on-new-years-day/',
   'data': '1º de janeiro de 2027',
-  'corpo': ['Este texto é uma coluna de finanças pessoais. O Banco Central prevê inflação de 3,8% na Irlanda em 2027, acima da previsão anterior de 3,1%, por '
-            'causa da energia cara. Isso pode passar o aumento médio dos salários.',
-            'As grandes empresas de energia já sinalizaram contas de luz e gás mais caras no começo do ano. Em novembro, o custo da eletricidade no atacado '
-            'estava 120% acima de um ano antes.',
-            'Sobre IA e empregos, a OCDE não viu queda geral no emprego por causa da IA em 2026, mas a contratação de recém-formados em escritório está mais '
-            'lenta. O ESRI avisa que o estouro de uma bolha da IA seria "doloroso" para a Irlanda.',
-            'Outros pontos: a eleição presidencial na França em abril pode mexer com os juros, e um novo plano de investimento do Estado começa em julho.']},
- {'slug': 'alzheimer-exame-sangue',
+  'corpo': ['Desde 1º de janeiro, o salário mínimo na Irlanda subiu de 14,15 para 14,94 euros por hora, uma alta de 79 cêntimos (5,6%).',
+            'Para quem trabalha em tempo integral, isso dá 30.298,32 euros por ano.',
+            'Cerca de 200 mil trabalhadores ou mais são afetados diretamente.',
+            'Os sindicatos lembram que o salário digno (living wage) seria de 15,38 euros por hora, acima do novo mínimo.']},
+ {'slug': 'depressao-celulas-cerebro',
   'pagina': 'mente',
   'secao': 'Mente e ciência',
-  'titulo': 'Um exame de sangue simples corrige 3 de cada 4 erros no diagnóstico de Alzheimer',
-  'linha_fina': 'Quando o médico e o exame concordavam, o diagnóstico quase sempre estava certo.',
-  'fonte': 'ScienceDaily / JAMA Neurology',
-  'url': 'https://www.sciencedaily.com/releases/2026/12/261229020635.htm',
-  'data': '30 de dezembro de 2026',
-  'corpo': ['Pesquisadores da WashU Medicine, nos EUA, e da Universidade de Lund, na Suécia, testaram um exame de sangue em mais de 3.300 pessoas com '
-            'problemas de memória, nos EUA, Suécia, Taiwan e Coreia do Sul.',
-            'Num grupo de 1.194 pessoas, a avaliação médica sozinha errou em cerca de 26% dos casos sobre se o Alzheimer era a causa dos sintomas. Nesses '
-            'casos, o exame apontou o diagnóstico certo cerca de 75% das vezes.',
-            'Resultados positivos estavam certos em 94% das vezes, e negativos em 92%. Cerca de 19% tiveram um resultado "provavelmente positivo", que pede '
-            'mais exames.',
-            'O exame não é para quem não tem sintomas. Os autores lembram que os participantes eram pouco diversos, a maioria branca e de países de renda alta '
-            'ou média.'],
-  'citacao': ('Quando a impressão do médico e o exame de sangue concordavam, o diagnóstico quase sempre estava certo.', 'Suzanne Schindler, WashU Medicine')},
+  'titulo': 'Cientistas identificam dois tipos de células do cérebro ligados à depressão',
+  'linha_fina': 'Neurônios do humor e células de defesa do cérebro mostraram mudanças em quem teve depressão.',
+  'fonte': 'ScienceDaily / Nature Genetics',
+  'url': 'https://www.sciencedaily.com/releases/2026/12/261222040400.htm',
+  'data': '1º de janeiro de 2027',
+  'corpo': ['Pesquisadores da Universidade McGill e do Instituto Douglas, no Canadá, analisaram tecido cerebral doado de 100 pessoas: 59 tiveram depressão e '
+            '41 não. O estudo saiu na Nature Genetics em 2025 e voltou ao noticiário agora.',
+            'A equipe olhou o DNA e o RNA de milhares de células, uma por uma, para ver diferenças em cada tipo de célula.',
+            'Dois tipos se destacaram: um grupo de neurônios que ajudam a regular o humor e o estresse, e um tipo de micróglia, as células de defesa do '
+            'próprio cérebro.',
+            'Para os autores, isso mostra que a depressão envolve tanto as redes de comunicação do cérebro quanto o sistema imune. Nenhum tratamento foi '
+            'testado; o próximo passo é ver se remédios voltados a essas células podem ajudar.'],
+  'citacao': ('A depressão não é só emocional; ela reflete mudanças reais e mensuráveis no cérebro.', 'Gustavo Turecki, McGill')},
  {'slug': 'xtool-c1-adesivos',
   'pagina': 'mente',
   'secao': 'Crafts e máquinas',
@@ -66,48 +62,46 @@ ARTIGOS = [{'slug': 'plano-clima-social',
             '(die-cut); deixe a máquina escanear sozinha; use pressão de pelo menos 220.',
             'Para corte só do adesivo (kiss-cut), ponha um retângulo de fundo com 0 mm de margem.',
             'Aviso: a máquina foi enviada para análise e o post tem links de afiliado.']},
- {'slug': 'portugal-garrafas',
+ {'slug': 'ue-gnl-russia',
   'pagina': 'irlanda',
   'secao': 'Irlanda e Europa',
-  'titulo': 'Sistema de devolução de garrafas em Portugal aumenta a reciclagem em 56% e economiza 14 milhões de euros',
-  'linha_fina': 'Cada garrafa ou lata custa 10 cêntimos a mais, devolvidos quando a pessoa entrega a embalagem.',
-  'fonte': 'Euronews (Ana Filipa Palma)',
-  'url': 'https://www.euronews.com/2026/12/31/portugals-bottle-return-scheme-has-boosted-recycling-by-56-and-saved-the-country-14m',
-  'data': '31 de dezembro de 2026',
-  'corpo': ['O sistema Volta começou em Portugal em abril de 2026. Cada garrafa ou lata tem 10 cêntimos a mais no preço, devolvidos quando a embalagem volta.',
-            'Segundo a ONG ambiental Zero, a reciclagem de garrafas de plástico subiu 56%: foram cerca de 40 mil toneladas em 2026, contra 26 mil em 2025.',
-            'O Estado deve economizar pelo menos 11,6 milhões de euros numa taxa da UE que cobra 800 euros por tonelada de embalagem de plástico não '
-            'reciclada. As câmaras municipais devem poupar mais 2,4 milhões.',
-            'Os números ainda não incluem as latas de alumínio, e a Zero espera economias maiores em 2027.']},
- {'slug': 'glitter-vegetal',
+  'titulo': 'Proibição do gás liquefeito russo marca ruptura histórica da UE com Moscou, mas contas continuam altas',
+  'linha_fina': 'A proibição vale desde 1º de janeiro. O gás por gasoduto sai até setembro.',
+  'fonte': 'Euronews (Marta Pacheco)',
+  'url': 'https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high',
+  'data': '1º de janeiro de 2027',
+  'corpo': ['A proibição da UE às importações de gás natural liquefeito (GNL) da Rússia entrou totalmente em vigor em 1º de janeiro de 2027.',
+            'Em 2025, a Rússia ainda fornecia cerca de 14% do GNL importado pela UE. Os EUA forneciam 58%.',
+            'O gás por gasoduto em contratos longos precisa ser cortado até 30 de setembro de 2027, data que vale para Hungria e Eslováquia, com possível '
+            'extensão até novembro.',
+            'Mesmo com a ruptura, as contas de energia devem continuar altas.'],
+  'citacao': ('A infraestrutura alternativa já existe, e reduzir o consumo de gás teria pago boa parte da troca.', 'Isaac Levi, CREA')},
+ {'slug': 'cervos-bukhara',
   'pagina': 'ambiente',
   'secao': 'Meio ambiente',
-  'titulo': 'O glitter está chegando aos recifes de coral. Uma alternativa vegetal pode acabar com essa poluição?',
-  'linha_fina': 'Uma empresa de Cambridge faz glitter de celulose que se desfaz no mar.',
-  'fonte': 'Euronews (Angela Symons)',
-  'url': 'https://www.euronews.com/2026/12/31/your-party-glitter-could-end-up-in-the-ocean-is-this-plant-based-alternative-the-solution',
-  'data': '31 de dezembro de 2026',
-  'corpo': ['A Sparxell, fundada por cientistas da Universidade de Cambridge, faz glitter de celulose e diz que ele é o primeiro biodegradável no mar. Em '
-            'testes independentes, 84% se desfez na água do mar em dois meses.',
-            'O material passou do limite de 70% no teste de biodegradação marinha da OCDE.',
-            'Na UE, a venda de glitter de plástico solto para artesanato e brinquedos está proibida desde 2023. Para cosméticos, os prazos vão de outubro de '
-            '2027 a 2035. Glitter colado ou fixo em produtos não entra na regra.',
-            'O mercado mundial de glitter foi avaliado em 353 milhões de dólares em 2020 e deve chegar a 526 milhões em 2026.'],
-  'citacao': ('As pessoas não deveriam ter que escolher entre aproveitar produtos festivos e um oceano limpo.', 'Benjamin Droguet, Sparxell')},
- {'slug': 'banco-holandes-ciber',
+  'titulo': 'Florestas à beira do rio ajudam a salvar o cervo-de-bukhara da extinção no Uzbequistão',
+  'linha_fina': 'De poucas centenas em 2002, a população selvagem passou de 4 mil.',
+  'fonte': 'Euronews (Ruxshona Raxmatullayeva)',
+  'url': 'https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction',
+  'data': '1º de janeiro de 2027',
+  'corpo': ['Em 1976, três cervos-de-bukhara foram levados do Tajiquistão para uma pequena reserva no Uzbequistão, a Badai-Tugai. Hoje essa floresta tem a '
+            'maior população do mundo.',
+            'Por volta de 2002, restavam só 350 a 450 cervos na natureza em toda a Ásia Central. Em 2024, uma avaliação da ONU contou de 4.320 a 4.600.',
+            'Em dezembro de 2026, 20 cervos foram levados para dois parques novos, a 60-70 km de distância.',
+            'Um plano de setembro de 2026 quer reconectar trechos de floresta ao longo do rio Amu Darya, para os cervos circularem entre o Uzbequistão e o '
+            'Turcomenistão.'],
+  'citacao': ('O principal animal daqui é o cervo-de-bukhara, que chamamos de khongul.', 'Nurali Rakhmov, Reserva Estadual de Kyzylkum')},
+ {'slug': 'ia-luz-alemanha',
   'pagina': 'ambiente',
   'secao': 'Tecnologia',
-  'titulo': 'Banco holandês suspende novas contas por ameaça de crime cibernético',
-  'linha_fina': 'O ASN Bank diz que é precaução e que não há sinal de invasão.',
-  'fonte': 'Euronews (Greta Ruffino)',
-  'url': 'https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat',
-  'data': '31 de dezembro de 2026',
-  'corpo': ['O ASN Bank, banco estatal da Holanda, parou temporariamente de aceitar pedidos de novas contas e seguros por causa de preocupações com segurança '
-            'digital.',
-            'O banco diz que é uma precaução contra "uma ameaça contínua de crime cibernético" e que não há provas de que hackers entraram nos sistemas. Os '
-            'clientes atuais continuam usando tudo normalmente.',
-            'Outros três bancos holandeses, Ayvens Bank, BNG e NIBC, limitaram alguns serviços online na mesma semana. Na Itália, a empresa de tecnologia '
-            'bancária CSE suspendeu serviços no Ano-Novo depois de um ataque.',
-            'O Banco Central Europeu avisou em dezembro que fornecedores externos de tecnologia respondem por cerca de 40% dos incidentes graves nos grandes '
-            'bancos.'],
-  'citacao': ('Essa medida infelizmente é necessária por causa da ameaça persistente de crime cibernético.', 'ASN Bank, em comunicado')}]
+  'titulo': 'IA mais rápida e mais verde? Cientistas alemães apostam na luz',
+  'linha_fina': 'Um novo centro do Instituto Max Planck quer fazer cálculos de IA com luz, gastando menos energia.',
+  'fonte': 'Euronews (Nela Heidner)',
+  'url': 'https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light',
+  'data': '1º de janeiro de 2027',
+  'corpo': ['Em 23 de dezembro, o Instituto Max Planck da Ciência da Luz, em Erlangen, anunciou o Luminous Intelligence Labs, um centro de IA baseada em luz.',
+            'Segundo estimativas do instituto, treinar um modelo de IA de ponta pode gastar tanta eletricidade quanto cerca de 100 mil casas alemãs num ano.',
+            'A Agência Internacional de Energia diz que o consumo dos data centers de IA subiu 50% em 2025 e que o consumo total dos data centers deve quase '
+            'dobrar até 2030.',
+            'Chips fotônicos já funcionam em laboratório: um chip do MIT, de 2024, fez cálculos em menos de meio bilionésimo de segundo. A Europa tem um '
+            'programa de 400 milhões de euros para esses chips.']}]

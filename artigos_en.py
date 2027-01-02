@@ -1,80 +1,74 @@
 # English versions of the articles. Same slugs as artigos.py; only the text changes.
 # Fields: secao, titulo, linha_fina, data, corpo, citacao (optional), fonte (optional override).
 
-EN = {'plano-clima-social': {'secao': 'Ireland and Europe',
-                        'titulo': 'Households locked out of €663m in energy supports over delay in social climate plan',
-                        'linha_fina': 'Ireland has yet to send the EU the plan that unlocks Social Climate Fund money.',
-                        'data': '31 December 2026',
-                        'corpo': ["Ireland's social climate plan would unlock €663m from the EU's Social Climate Fund. With the national share, measures total "
-                                  '€884m.',
-                                  'The plan was due in Brussels by June 2025. The department now says a public event on the draft will only be held towards '
-                                  'the end of the first quarter of 2027.',
-                                  "Others have moved: Sweden's plan was approved a year ago with almost €400m, and the Dutch plan, approved two weeks ago, "
-                                  'offers interest-free retrofit loans.',
-                                  "Only 19% of Ireland's 2.1 million homes have a confirmed A or B energy rating, and 41.5% have no valid certificate."],
-                        'citacao': ('Ireland is unable to access funding that could support vulnerable households and businesses at a time when they need it '
-                                    'most.',
-                                    'Climate Change Advisory Council')},
- 'financas-2027': {'secao': 'Ireland and Europe',
-                   'titulo': 'Seven things that will affect your finances in 2027',
-                   'linha_fina': 'Finance column: inflation near 4%, pricier energy bills and the risk of an AI bubble.',
+EN = {'esb-arvores-tempestades': {'secao': 'Ireland and Europe',
+                             'titulo': 'Customers could be made pay for tree clearing in ESB storm preparations',
+                             'linha_fina': 'The company wants to clear around 3,700km of wires, and forest owners say the plan goes too far.',
+                             'data': '1 January 2027',
+                             'corpo': ['ESB Networks will ask the energy regulator to let it recover the cost of clearing trees near the grid through '
+                                       "customers' bills.",
+                                       'It has already sought €28 million to clear 55km of wires next year and compensate landowners. The plan is to clear '
+                                       'around 3,700km over the coming years.',
+                                       'A forestry expert estimates that compensation for forest owners alone could reach almost €600 million.',
+                                       "Draft legislation would create 'corridors' at least 55m wide through forests, requiring clearance of 14,000-20,000 "
+                                       'hectares. Ireland currently plants only 2,000 hectares a year, against a target of 8,000.',
+                                       'In Storm Éowyn, 768,000 customers lost power at the peak. According to timber growers, only 8% of faults came from '
+                                       'forest trees, and 50% from overgrown hedgerows.'],
+                             'citacao': ('The pendulum is swinging too far with these proposals.', 'Derek McCabe, North East Forestry Group')},
+ 'salario-minimo-2027': {'secao': 'Ireland and Europe',
+                         'titulo': "Minimum wage increases come into effect on New Year's Day",
+                         'linha_fina': 'The rate rises 79 cent to €14.94 an hour.',
+                         'data': '1 January 2027',
+                         'corpo': ["Since 1 January, Ireland's minimum wage has risen from €14.15 to €14.94 an hour, up 79 cent (5.6%).",
+                                   'For a full-time worker, that comes to €30,298.32 a year.',
+                                   'About 200,000 or more workers are directly affected.',
+                                   'Unions note the living wage would be €15.38 an hour, above the new minimum.']},
+ 'ue-gnl-russia': {'secao': 'Ireland and Europe',
+                   'titulo': "EU's Russian LNG ban marks historic break with Moscow but energy bills will remain high",
+                   'linha_fina': 'The ban applies from 1 January. Pipeline gas goes by September.',
                    'data': '1 January 2027',
-                   'corpo': ['This is a personal finance column. The Central Bank expects Irish inflation of 3.8% in 2027, up from its earlier forecast of '
-                             '3.1%, because of expensive energy. That could outpace average wage growth.',
-                             'The big energy providers have signalled higher electricity and gas bills early in the year. In November, wholesale electricity '
-                             'costs were 120% above a year earlier.',
-                             'On AI and jobs, the OECD saw no general fall in employment due to AI in 2026, but graduate office hiring is slowing. The ESRI '
-                             "warns an AI bubble bursting would be 'painful' for Ireland.",
-                             "Other points: France's presidential election in April could move interest rates, and a new State investment scheme launches in "
-                             'July.']},
- 'portugal-garrafas': {'secao': 'Ireland and Europe',
-                       'titulo': "Portugal's bottle return scheme has boosted recycling by 56% and saved the country €14m",
-                       'linha_fina': 'Each bottle or can costs 10 cents more, refunded when it is returned.',
-                       'data': '31 December 2026',
-                       'corpo': ["Portugal's Volta scheme started in April 2026. Each bottle or can carries a 10-cent charge, refunded when the container is "
-                                 'returned.',
-                                 'According to environmental NGO Zero, plastic bottle recycling rose 56%: about 40,000 tonnes in 2026, against 26,000 in 2025.',
-                                 'The state should save at least €11.6 million on an EU levy of €800 per tonne of unrecycled plastic packaging. Municipalities '
-                                 'should save another €2.4 million.',
-                                 'The figures do not yet include aluminium cans, and Zero expects bigger savings in 2027.']},
- 'glitter-vegetal': {'secao': 'Environment',
-                     'titulo': 'Glitter is finding its way into coral reefs. Could a plant-based alternative stop the pollution?',
-                     'linha_fina': 'A Cambridge company makes cellulose glitter that breaks down in the sea.',
-                     'data': '31 December 2026',
-                     'corpo': ['Sparxell, founded by University of Cambridge scientists, makes cellulose glitter and says it is the first that biodegrades in '
-                               'the sea. In independent tests, 84% broke down in seawater within two months.',
-                               'The material passed the 70% threshold in the OECD marine biodegradation test.',
-                               'In the EU, selling loose plastic glitter for crafts and toys has been banned since 2023. For cosmetics, deadlines run from '
-                               'October 2027 to 2035. Glitter fixed in or on products is not covered.',
-                               'The global glitter market was valued at $353 million in 2020 and was forecast to reach $526 million by 2026.'],
-                     'citacao': ('People should not have to choose between enjoying festive products and a clean ocean.', 'Benjamin Droguet, Sparxell')},
- 'banco-holandes-ciber': {'secao': 'Technology',
-                          'titulo': 'Dutch bank suspends new account applications amid cybercrime threat',
-                          'linha_fina': 'ASN Bank says it is a precaution and there is no sign of a breach.',
-                          'data': '31 December 2026',
-                          'corpo': ['ASN Bank, a state-owned Dutch lender, has temporarily stopped accepting applications for new accounts and insurance over '
-                                    'cybersecurity concerns.',
-                                    "The bank says it is a precaution against 'an ongoing threat of cybercrime' and that there is no evidence hackers got into "
-                                    'its systems. Existing customers can use services as normal.',
-                                    'Three other Dutch banks, Ayvens Bank, BNG and NIBC, restricted some online services the same week. In Italy, banking '
-                                    'technology firm CSE suspended services over New Year after an attack.',
-                                    'The European Central Bank warned in December that outside technology providers account for about 40% of major incidents '
-                                    'at large banks.'],
-                          'citacao': ('This measure unfortunately is needed because of the persistent threat of cyber criminality.', 'ASN Bank statement')},
- 'alzheimer-exame-sangue': {'secao': 'Mind and science',
-                            'titulo': "A simple blood test catches 3 out of 4 Alzheimer's diagnostic errors",
-                            'linha_fina': 'When the doctor and the test agreed, the diagnosis was almost always right.',
-                            'data': '30 December 2026',
-                            'corpo': ['Researchers at WashU Medicine in the US and Lund University in Sweden tested a blood test in more than 3,300 people '
-                                      'with memory problems in the US, Sweden, Taiwan and South Korea.',
-                                      "In a group of 1,194 people, doctors' assessment alone was wrong in about 26% of cases on whether Alzheimer's caused the "
-                                      'symptoms. In those cases, the test pointed to the right diagnosis about 75% of the time.',
-                                      "Positive results were right 94% of the time, and negative results 92%. About 19% got a 'likely positive' result that "
-                                      'calls for more tests.',
-                                      'The test is not meant for people without symptoms. The authors note the participants were not very diverse, mostly '
-                                      'white and from high- or middle-income countries.'],
-                            'citacao': ("When the doctor's impression and the blood test agreed, the diagnosis was almost always correct.",
-                                        'Suzanne Schindler, WashU Medicine')},
+                   'corpo': ['The EU ban on Russian liquefied natural gas (LNG) imports took full effect on 1 January 2027.',
+                             "In 2025, Russia still supplied about 14% of the EU's LNG imports. The US supplied 58%.",
+                             'Pipeline gas under long-term contracts must be phased out by 30 September 2027, a date that applies to Hungary and Slovakia, '
+                             'with a possible extension to November.',
+                             'Despite the break, energy bills are expected to stay high.'],
+                   'citacao': ('Alternative infrastructure already exists, and lowering gas demand would have largely paid for the switch.',
+                               'Isaac Levi, CREA')},
+ 'cervos-bukhara': {'secao': 'Environment',
+                    'titulo': "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+                    'linha_fina': 'From a few hundred in 2002, the wild population has passed 4,000.',
+                    'data': '1 January 2027',
+                    'corpo': ['In 1976, three Bukhara deer were brought from Tajikistan to a small reserve in Uzbekistan, Badai-Tugai. Today that forest holds '
+                              "the world's largest population.",
+                              'Around 2002, only 350-450 deer remained in the wild across Central Asia. In 2024, a UN assessment counted 4,320-4,600.',
+                              'In December 2026, 20 deer were moved to two new parks, 60-70km away.',
+                              'A plan from September 2026 aims to reconnect forest stretches along the Amu Darya river so the deer can move between Uzbekistan '
+                              'and Turkmenistan.'],
+                    'citacao': ('The main animal found here is the Bukhara deer, locally known as the khongul.', 'Nurali Rakhmov, Kyzylkum State Reserve')},
+ 'ia-luz-alemanha': {'secao': 'Technology',
+                     'titulo': 'Faster, greener AI? German scientists harness the power of light',
+                     'linha_fina': 'A new Max Planck centre wants to do AI calculations with light, using less energy.',
+                     'data': '1 January 2027',
+                     'corpo': ['On 23 December, the Max Planck Institute for the Science of Light in Erlangen announced Luminous Intelligence Labs, a centre '
+                               'for light-based AI.',
+                               "According to the institute's estimates, training one cutting-edge AI model can use as much electricity as about 100,000 German "
+                               'households in a year.',
+                               'The International Energy Agency says electricity use by AI data centres rose 50% in 2025, and total data-centre use should '
+                               'nearly double by 2030.',
+                               'Photonic chips already work in the lab: a 2024 MIT chip did calculations in under half a billionth of a second. Europe has a '
+                               '€400 million programme for these chips.']},
+ 'depressao-celulas-cerebro': {'secao': 'Mind and science',
+                               'titulo': 'Scientists pinpoint two types of brain cells linked to depression',
+                               'linha_fina': "Mood neurons and the brain's own immune cells showed changes in people who had depression.",
+                               'data': '1 January 2027',
+                               'corpo': ['Researchers at McGill University and the Douglas Institute in Canada analysed donated brain tissue from 100 people: '
+                                         '59 had depression and 41 did not. The study appeared in Nature Genetics in 2025 and is back in the news now.',
+                                         'The team looked at DNA and RNA in thousands of cells, one by one, to find differences in each cell type.',
+                                         "Two types stood out: a group of neurons that help regulate mood and stress, and a type of microglia, the brain's own "
+                                         'immune cells.',
+                                         "The authors say this shows depression involves both the brain's signalling networks and the immune system. No "
+                                         'treatment was tested; the next step is to see whether drugs aimed at these cells could help.'],
+                               'citacao': ("Depression isn't just emotional; it reflects real, measurable changes in the brain.", 'Gustavo Turecki, McGill')},
  'xtool-c1-adesivos': {'secao': 'Crafts and machines',
                        'titulo': 'Step by step: stickers on the xTool C1',
                        'linha_fina': 'A tutorial for cut-out stickers, with the Belle Creates packaging in mind.',
